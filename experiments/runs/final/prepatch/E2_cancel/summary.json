@@ -1,0 +1,273 @@
+{
+  "client": "acp-exp-client",
+  "context_mode": "c1",
+  "decision": "cancelled",
+  "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws\\marker.txt",
+  "started_at": 1797609886.6830802,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.449,
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "sessionId": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+      "toolCall": {
+        "toolCallId": "call_fixed_1"
+      },
+      "toolCallId": "call_fixed_1",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ],
+      "has_meta": false,
+      "meta": null,
+      "context_mode": "c1",
+      "cached_tool_call": {
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      },
+      "c1_tool_name": "course_write_marker",
+      "c1_raw_input": {
+        "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws\\marker.txt",
+        "content": "COURSE_MARKER_V1"
+      },
+      "c1_association_ok": true,
+      "request_title": null,
+      "request_tool_mode_meta": null,
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+          "toolCall": {
+            "toolCallId": "call_fixed_1"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ]
+        }
+      },
+      "decision": "cancelled",
+      "responded_at": 1797609889.0286286
+    }
+  ],
+  "updates": [
+    {
+      "sessionId": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "failed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "Error: approval for tool \"course_write_marker\" was cancelled"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "0942e3c3-efad-4410-8a87-70278d73f4d3",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "target_exists": false,
+  "target_sha256": null,
+  "session_file_raw": "<EXPERIMENT_ROOT>\\dsh-home\\sessions\\--C-Users-test-.agent-cast-workspaces-<WORKSPACE_ID>-<EXPERIMENT_ROOT>-runs-final-prepatch-E2_cancel-ws--\\62b133b1-bdee-4894-92db-23930c4f6bd8\\session.v4.jsonl",
+  "session_file_copy": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\session.jsonl",
+  "session_file_sha256": "30adf510e0e38df8d325d358bc3ffd39047c8c8a074c853989e8bbdd6edce68c",
+  "session_event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609889026,
+      "data": {
+        "id": "1b681763-d132-4450-a4e3-c2d869f3774a",
+        "toolName": "course_write_marker",
+        "callId": "call_fixed_1",
+        "reason": "course fixture: needs approval to write marker.txt"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609889029,
+      "data": {
+        "id": "1b681763-d132-4450-a4e3-c2d869f3774a",
+        "outcome": "cancelled"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_fixed_1"
+        },
+        "toolCallId": "call_fixed_1",
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: approval for tool \"course_write_marker\" was cancelled"
+          }
+        ],
+        "isError": true,
+        "id": "05f0348f-1edf-4297-82b3-30d917d9f290"
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_fixed_1",
+      "name": "course_write_marker",
+      "arguments": "{\"path\":\"<EXPERIMENT_ROOT>\\\\runs\\\\final\\\\prepatch\\\\E2_cancel\\\\ws\\\\marker.txt\",\"content\":\"COURSE_MARKER_V1\"}"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ],
+  "session_header": {
+    "type": "session",
+    "version": 4,
+    "id": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+    "createdAt": 1797609888579,
+    "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws",
+    "isSeeded": false,
+    "delegationDepth": 0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "session_file": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S0_normal\\session.jsonl",
+  "sha256": "a36ea56b08aa1cf48f8062bfd560cc8c47b0d1dc0d1a5353b8beaa4bf9742358",
+  "event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [],
+  "approval_decided": [],
+  "tool_result_summary": [
+    {
+      "callId": "call_fixed_1",
+      "isError": false,
+      "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S0_normal\\ws\\marker.txt"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ]
+}

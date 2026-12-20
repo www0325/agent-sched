@@ -1,0 +1,13 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>/E0-B/direction-a-resume",
+  "session_id": "4d86d752-9949-4717-b47c-8c3f280d3484",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 0,
+  "permission_observations": [],
+  "target_exists": null,
+  "target_sha256": null,
+  "error": null,
+  "dsh_exit_code": 0
+}

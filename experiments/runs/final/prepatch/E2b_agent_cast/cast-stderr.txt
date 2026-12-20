@@ -1,0 +1,3 @@
+[cast] 已交给 dsh（exp-ask，能改这个目录，模型 mock-fixed，深度 默认），进度日志：<TEMP>\cast-exp-ask.6kgwakx3.log
+[cast] dsh 答完了，用了 0 分 3 秒
+[cast] 追问或复核请用 --resume dsh:20bf6f10-e6a2-4093-add2-6fe4a5ae7197（无需再加 --to）

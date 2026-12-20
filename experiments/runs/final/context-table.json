@@ -1,0 +1,299 @@
+{
+  "description": "E2c C0/C1 approval display comparison (same tool name + identical arguments across reasonA reasonB)",
+  "prepatch": {
+    "c0_reasonA": {
+      "session_id": "602458cd-3fd9-4928-8d45-37e8ec450ee1",
+      "observation": {
+        "permission_request_toolCall": {
+          "toolCallId": "call_fixed_1"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "has_meta": false,
+        "meta": null,
+        "tool_name_available": false,
+        "raw_parameters_available": false,
+        "approval_reason_available": false,
+        "c1_tool_name": null,
+        "c1_raw_input": null
+      },
+      "decision": "allow-once",
+      "target_exists": true,
+      "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    },
+    "c1_reasonA": {
+      "session_id": "ac22dca6-0541-473a-b4e2-4a67757758f0",
+      "observation": {
+        "permission_request_toolCall": {
+          "toolCallId": "call_fixed_1"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "has_meta": false,
+        "meta": null,
+        "tool_name_available": true,
+        "raw_parameters_available": true,
+        "approval_reason_available": false,
+        "c1_tool_name": "course_write_marker",
+        "c1_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      },
+      "decision": "allow-once",
+      "target_exists": true,
+      "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    },
+    "c0_reasonB": {
+      "session_id": "b59d42f4-2373-4c6e-8328-6fa685f62103",
+      "observation": {
+        "permission_request_toolCall": {
+          "toolCallId": "call_fixed_1"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "has_meta": false,
+        "meta": null,
+        "tool_name_available": false,
+        "raw_parameters_available": false,
+        "approval_reason_available": false,
+        "c1_tool_name": null,
+        "c1_raw_input": null
+      },
+      "decision": "allow-once",
+      "target_exists": true,
+      "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    },
+    "c1_reasonB": {
+      "session_id": "82766c4d-cd84-4193-b288-f67bc0491859",
+      "observation": {
+        "permission_request_toolCall": {
+          "toolCallId": "call_fixed_1"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "has_meta": false,
+        "meta": null,
+        "tool_name_available": true,
+        "raw_parameters_available": true,
+        "approval_reason_available": false,
+        "c1_tool_name": "course_write_marker",
+        "c1_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      },
+      "decision": "allow-once",
+      "target_exists": true,
+      "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    }
+  },
+  "postpatch": {
+    "c0_reasonA": {
+      "session_id": "b64fe310-d31b-4fd5-ba14-1a2055b07e55",
+      "observation": {
+        "permission_request_toolCall": {
+          "toolCallId": "call_fixed_1",
+          "title": "course_write_marker"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "has_meta": true,
+        "meta": {
+          "dsh/approval": {
+            "toolName": "course_write_marker",
+            "reason": "course fixture reason ALPHA",
+            "displayReason": {
+              "en": "Allow reasonA",
+              "zh": "允许 reasonA"
+            }
+          }
+        },
+        "tool_name_available": true,
+        "raw_parameters_available": false,
+        "approval_reason_available": true,
+        "c1_tool_name": null,
+        "c1_raw_input": null
+      },
+      "decision": "allow-once",
+      "target_exists": true,
+      "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    },
+    "c1_reasonA": {
+      "session_id": "8e9a43c3-90b8-42fa-8ced-0ddd349dd585",
+      "observation": {
+        "permission_request_toolCall": {
+          "toolCallId": "call_fixed_1",
+          "title": "course_write_marker"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "has_meta": true,
+        "meta": {
+          "dsh/approval": {
+            "toolName": "course_write_marker",
+            "reason": "course fixture reason ALPHA",
+            "displayReason": {
+              "en": "Allow reasonA",
+              "zh": "允许 reasonA"
+            }
+          }
+        },
+        "tool_name_available": true,
+        "raw_parameters_available": true,
+        "approval_reason_available": true,
+        "c1_tool_name": "course_write_marker",
+        "c1_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      },
+      "decision": "allow-once",
+      "target_exists": true,
+      "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    },
+    "c0_reasonB": {
+      "session_id": "6ea03404-6afb-476a-a404-d71387b0f052",
+      "observation": {
+        "permission_request_toolCall": {
+          "toolCallId": "call_fixed_1",
+          "title": "course_write_marker"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "has_meta": true,
+        "meta": {
+          "dsh/approval": {
+            "toolName": "course_write_marker",
+            "reason": "course fixture reason BETA",
+            "displayReason": {
+              "en": "Allow reasonB",
+              "zh": "允许 reasonB"
+            }
+          }
+        },
+        "tool_name_available": true,
+        "raw_parameters_available": false,
+        "approval_reason_available": true,
+        "c1_tool_name": null,
+        "c1_raw_input": null
+      },
+      "decision": "allow-once",
+      "target_exists": true,
+      "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    },
+    "c1_reasonB": {
+      "session_id": "c38abbb5-9417-43a2-9dc3-42e3b66b03b4",
+      "observation": {
+        "permission_request_toolCall": {
+          "toolCallId": "call_fixed_1",
+          "title": "course_write_marker"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "has_meta": true,
+        "meta": {
+          "dsh/approval": {
+            "toolName": "course_write_marker",
+            "reason": "course fixture reason BETA",
+            "displayReason": {
+              "en": "Allow reasonB",
+              "zh": "允许 reasonB"
+            }
+          }
+        },
+        "tool_name_available": true,
+        "raw_parameters_available": true,
+        "approval_reason_available": true,
+        "c1_tool_name": "course_write_marker",
+        "c1_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      },
+      "decision": "allow-once",
+      "target_exists": true,
+      "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    }
+  }
+}

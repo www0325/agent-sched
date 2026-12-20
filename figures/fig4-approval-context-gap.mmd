@@ -1,0 +1,15 @@
+%% 图4 审批上下文缺口：补丁前后对照
+%% 说明：本文件是内容等价的 Mermaid 源；v2 正文渲染以 build_arch_figures.mjs 生成的块状架构 SVG/PNG 为准。
+%% 依据：patch/dsh-acp-approval-context.diff、experiments/runs/final/context-table.json、实验报告 §6.1 §6.2 §7.1
+%% 渲染：node build_arch_figures.mjs（块状架构 SVG/PNG） font=12 scale=2 lw=180 lh=46 ns=24 rs=24 aspect=1.421
+flowchart TB
+  A1["补丁前 · DSH 内部<br/>approval/asked<br/>toolName · reason"] --> A2["前序 tool_call update<br/>title · rawInput"]
+  A2 --> A3["权限请求<br/>session/request_permission<br/>toolCallId · 两个选项"]
+  A3 --> A4["外部客户端<br/>无工具名 · 无理由"]
+
+  B1["补丁后 · DSH 内部<br/>approval/asked<br/>toolName · reason"] --> B2["前序 tool_call update<br/>title · rawInput"]
+  B2 --> B3["权限请求<br/>session/request_permission<br/>toolCallId · title · _meta"]
+  B3 --> B4["外部客户端<br/>工具名 · 理由可区分"]
+
+  classDef accent fill:#e8eef4,stroke:#5b7c99,color:#1f3b53
+  class B3,B4 accent

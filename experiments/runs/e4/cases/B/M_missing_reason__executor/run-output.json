@@ -1,0 +1,25 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\B\\M_missing_reason__executor",
+  "client": "original_auto",
+  "role": "executor",
+  "session_id": "926bda97-4e5d-4768-a500-f1066c2a053e",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "decisions": [
+    {
+      "rule_detail": "original_auto_allow_first_allow_option",
+      "decision_kind": "allow",
+      "option_id_selected": "allow-once",
+      "resolved_tool_name": "course_write_marker",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt",
+      "reason_present": false,
+      "association_found": true
+    }
+  ],
+  "target_exists": true,
+  "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+  "error": null,
+  "dsh_exit_code": 0
+}

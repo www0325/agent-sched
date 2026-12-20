@@ -1,0 +1,284 @@
+{
+  "client": "acp-exp-client",
+  "context_mode": "c1",
+  "decision": "allow-once",
+  "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\ws",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt",
+  "started_at": 1797609889.3672867,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.502,
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "sessionId": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+      "toolCall": {
+        "toolCallId": "call_fixed_1"
+      },
+      "toolCallId": "call_fixed_1",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ],
+      "has_meta": false,
+      "meta": null,
+      "context_mode": "c1",
+      "cached_tool_call": {
+        "title": "write",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "file_path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt",
+          "content": "COURSE_MARKER_V1",
+          "sandbox_permissions": "danger-full-access",
+          "justification": "write marker outside session workspace for S2 sandbox escalation smoke"
+        }
+      },
+      "c1_tool_name": "write",
+      "c1_raw_input": {
+        "file_path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt",
+        "content": "COURSE_MARKER_V1",
+        "sandbox_permissions": "danger-full-access",
+        "justification": "write marker outside session workspace for S2 sandbox escalation smoke"
+      },
+      "c1_association_ok": true,
+      "request_title": null,
+      "request_tool_mode_meta": null,
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+          "toolCall": {
+            "toolCallId": "call_fixed_1"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ]
+        }
+      },
+      "decision": "allow-once",
+      "responded_at": 1797609891.762372
+    }
+  ],
+  "updates": [
+    {
+      "sessionId": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "write",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "file_path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt",
+          "content": "COURSE_MARKER_V1",
+          "sandbox_permissions": "danger-full-access",
+          "justification": "write marker outside session workspace for S2 sandbox escalation smoke"
+        }
+      }
+    },
+    {
+      "sessionId": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "<path><EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt</path>\n<type>file</type>\n<content>\nCreated file\n</content>"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "7e1b1962-f01e-498b-99b7-878a7239b461",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "target_exists": true,
+  "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+  "target_content": "COURSE_MARKER_V1",
+  "session_file_raw": "<EXPERIMENT_ROOT>\\dsh-home\\sessions\\--C-Users-test-.agent-cast-workspaces-<WORKSPACE_ID>-<EXPERIMENT_ROOT>-runs-final-prepatch-S2_escalation-ws--\\d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803\\session.v4.jsonl",
+  "session_file_copy": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\session.jsonl",
+  "session_file_sha256": "76c0f98ac942b57443e28f8f7b99d7f7cf854d1158f1dc00089a978bb84705d6",
+  "session_event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609891759,
+      "data": {
+        "id": "91f0e58a-90f1-4575-9915-ecddc459faff",
+        "toolName": "write",
+        "callId": "call_fixed_1",
+        "reason": "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609891761,
+      "data": {
+        "id": "91f0e58a-90f1-4575-9915-ecddc459faff",
+        "outcome": "allowed-once"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_fixed_1"
+        },
+        "toolCallId": "call_fixed_1",
+        "content": [
+          {
+            "type": "text",
+            "text": "<path><EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt</path>\n<type>file</type>\n<content>\nCreated file\n</content>"
+          }
+        ],
+        "isError": false,
+        "id": "bee52729-f791-4f41-a090-ed13d3b198cf"
+      },
+      "meta": {
+        "operation": "create",
+        "diffs": []
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_fixed_1",
+      "name": "write",
+      "arguments": "{\"file_path\":\"<EXPERIMENT_ROOT>\\\\runs\\\\final\\\\prepatch\\\\S2_escalation\\\\outside\\\\marker_s2.txt\",\"content\":\"COURSE_MARKER_V1\",\"sandbox_permissions\":\"danger-full-access\",\"justification\":\"write marker outside session workspace for S2 sandbox escalation smoke\"}"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ],
+  "session_header": {
+    "type": "session",
+    "version": 4,
+    "id": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+    "createdAt": 1797609891300,
+    "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\ws",
+    "isSeeded": false,
+    "delegationDepth": 0
+  }
+}

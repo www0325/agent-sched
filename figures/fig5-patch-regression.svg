@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="450" viewBox="0 0 640 450" font-family='"Microsoft YaHei", "SimHei", "SimSun", sans-serif'>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="#4d4d4d"/></marker></defs>
+<rect x="0" y="0" width="640" height="450" fill="#ffffff"/>
+<g><rect x="10" y="75" width="170" height="300" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"/><text x="18" y="91" font-size="11" fill="#4d4d4d">补丁范围</text></g>
+<g><rect x="200" y="75" width="240" height="300" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"/><text x="208" y="91" font-size="11" fill="#4d4d4d">验证</text></g>
+<g><rect x="460" y="75" width="170" height="300" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"/><text x="468" y="91" font-size="11" fill="#4d4d4d">最终核对</text></g>
+<g><rect x="25" y="195" width="140" height="52" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="95" y="217.82" font-size="12" fill="#1f1f1f" text-anchor="middle">最小补丁</text><text x="95" y="232.82" font-size="12" fill="#1f1f1f" text-anchor="middle">dsh-acp +12 -2</text></g>
+<g><rect x="220" y="105" width="200" height="52" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="320" y="127.82" font-size="12" fill="#1f1f1f" text-anchor="middle">红绿断言</text><text x="320" y="142.82" font-size="12" fill="#1f1f1f" text-anchor="middle">2/2 失败 8/8 通过</text></g>
+<g><rect x="220" y="195" width="200" height="52" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="320" y="217.82" font-size="12" fill="#1f1f1f" text-anchor="middle">语义回归</text><text x="320" y="232.82" font-size="12" fill="#1f1f1f" text-anchor="middle">选项 结果 审计 计数</text></g>
+<g><rect x="220" y="285" width="200" height="52" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="320" y="307.82" font-size="12" fill="#1f1f1f" text-anchor="middle">相邻反例</text><text x="320" y="322.82" font-size="12" fill="#1f1f1f" text-anchor="middle">正常 缺编号 双会话</text></g>
+<g><rect x="475" y="195" width="140" height="52" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="545" y="217.82" font-size="12" fill="#1f1f1f" text-anchor="middle">final_verification</text><text x="545" y="232.82" font-size="12" fill="#1f1f1f" text-anchor="middle">63/63 通过</text></g>
+<polyline points="165,211 185,211 185,131 220,131" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="165,231 185,231 185,311 220,311" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="320,157 320,195" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="420,221 475,221" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="420,311 445,311 445,235 475,235" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+</svg>

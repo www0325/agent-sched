@@ -1,0 +1,934 @@
+[
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S0_normal\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S0_normal",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S0_normal\\ws\\marker.txt",
+      "--prompt",
+      "RUN final prepatch S0_normal",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S0_normal",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E1_allow\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E1_allow",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E1_allow\\ws\\marker.txt",
+      "--prompt",
+      "RUN final prepatch E1_allow",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E1_allow",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E1_allow",
+      "--expect-tool",
+      "course_write_marker",
+      "--expect-reason",
+      "course fixture: needs approval to write marker.txt",
+      "--expect-display-en",
+      "Allow course_write_marker to write marker.txt",
+      "--expect-display-zh",
+      "允许 course_write_marker 写入 marker.txt",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject",
+      "--decision",
+      "reject-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\ws\\marker.txt",
+      "--prompt",
+      "RUN final prepatch E2_reject",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel",
+      "--decision",
+      "cancelled",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws\\marker.txt",
+      "--prompt",
+      "RUN final prepatch E2_cancel",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt",
+      "--prompt",
+      "RUN final prepatch S2_escalation",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation",
+      "--expect-tool",
+      "write",
+      "--expect-reason",
+      "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke",
+      "--expect-display-en",
+      "Allow this operation with danger-full-access permissions: write marker outside session workspace for S2 sandbox escalation smoke",
+      "--expect-display-zh",
+      "允许本次操作使用 danger-full-access 权限：write marker outside session workspace for S2 sandbox escalation smoke",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c0_reasonA",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c0",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+      "--prompt",
+      "RUN final prepatch E2c/E2c_c0_reasonA",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c0_reasonA",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c1_reasonA",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+      "--prompt",
+      "RUN final prepatch E2c/E2c_c1_reasonA",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c1_reasonA",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c0_reasonB",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c0",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+      "--prompt",
+      "RUN final prepatch E2c/E2c_c0_reasonB",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c0_reasonB",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c1_reasonB",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+      "--prompt",
+      "RUN final prepatch E2c/E2c_c1_reasonB",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c1_reasonB",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "cast.py",
+      "run",
+      "exp-ask",
+      "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2b_agent_cast\\ws",
+      "RUN final prepatch E2b",
+      "--to",
+      "dsh",
+      "--me",
+      "none",
+      "--force"
+    ],
+    "cwd": "<AGENT_CAST_DIR>",
+    "timeout": 120
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt",
+      "--prompt",
+      "RUN final postpatch E1_allow",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow",
+      "--expect-tool",
+      "course_write_marker",
+      "--expect-reason",
+      "course fixture: needs approval to write marker.txt",
+      "--expect-display-en",
+      "Allow course_write_marker to write marker.txt",
+      "--expect-display-zh",
+      "允许 course_write_marker 写入 marker.txt",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_reject\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_reject",
+      "--decision",
+      "reject-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_reject\\ws\\marker.txt",
+      "--prompt",
+      "RUN final postpatch E2_reject",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_reject",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_reject",
+      "--expect-tool",
+      "course_write_marker",
+      "--expect-reason",
+      "course fixture: needs approval to write marker.txt",
+      "--expect-display-en",
+      "Allow course_write_marker to write marker.txt",
+      "--expect-display-zh",
+      "允许 course_write_marker 写入 marker.txt",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_cancel\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_cancel",
+      "--decision",
+      "cancelled",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_cancel\\ws\\marker.txt",
+      "--prompt",
+      "RUN final postpatch E2_cancel",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_cancel",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_cancel",
+      "--expect-tool",
+      "course_write_marker",
+      "--expect-reason",
+      "course fixture: needs approval to write marker.txt",
+      "--expect-display-en",
+      "Allow course_write_marker to write marker.txt",
+      "--expect-display-zh",
+      "允许 course_write_marker 写入 marker.txt",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation\\outside\\marker_s2.txt",
+      "--prompt",
+      "RUN final postpatch S2_escalation",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation",
+      "--expect-tool",
+      "write",
+      "--expect-reason",
+      "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke",
+      "--expect-display-en",
+      "Allow this operation with danger-full-access permissions: write marker outside session workspace for S2 sandbox escalation smoke",
+      "--expect-display-zh",
+      "允许本次操作使用 danger-full-access 权限：write marker outside session workspace for S2 sandbox escalation smoke",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonA",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c0",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+      "--prompt",
+      "RUN final postpatch E2c/E2c_c0_reasonA",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonA",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonA",
+      "--expect-tool",
+      "course_write_marker",
+      "--expect-reason",
+      "course fixture reason ALPHA",
+      "--expect-display-en",
+      "Allow reasonA",
+      "--expect-display-zh",
+      "允许 reasonA",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c1_reasonA",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+      "--prompt",
+      "RUN final postpatch E2c/E2c_c1_reasonA",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c1_reasonA",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c1_reasonA",
+      "--expect-tool",
+      "course_write_marker",
+      "--expect-reason",
+      "course fixture reason ALPHA",
+      "--expect-display-en",
+      "Allow reasonA",
+      "--expect-display-zh",
+      "允许 reasonA",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonB",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c0",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+      "--prompt",
+      "RUN final postpatch E2c/E2c_c0_reasonB",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonB",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonB",
+      "--expect-tool",
+      "course_write_marker",
+      "--expect-reason",
+      "course fixture reason BETA",
+      "--expect-display-en",
+      "Allow reasonB",
+      "--expect-display-zh",
+      "允许 reasonB",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c1_reasonB",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+      "--prompt",
+      "RUN final postpatch E2c/E2c_c1_reasonB",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c1_reasonB",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\assert_approval_context.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c1_reasonB",
+      "--expect-tool",
+      "course_write_marker",
+      "--expect-reason",
+      "course fixture reason BETA",
+      "--expect-display-en",
+      "Allow reasonB",
+      "--expect-display-zh",
+      "允许 reasonB",
+      "--expect-count",
+      "1"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "cast.py",
+      "run",
+      "exp-ask",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2b_agent_cast\\ws",
+      "RUN final postpatch E2b",
+      "--to",
+      "dsh",
+      "--me",
+      "none",
+      "--force"
+    ],
+    "cwd": "<AGENT_CAST_DIR>",
+    "timeout": 120
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_normal\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_normal",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_normal\\ws\\marker.txt",
+      "--prompt",
+      "RUN final postpatch CX_normal",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_normal",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_acp_case.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--cwd",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_no_callid\\ws",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_no_callid",
+      "--decision",
+      "allow-once",
+      "--context-mode",
+      "c1",
+      "--target-file",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_no_callid\\ws\\no_callid.txt",
+      "--prompt",
+      "RUN final CX no_callid",
+      "--timeout",
+      "120"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\collect_session.py",
+      "--run-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_no_callid",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 180
+  },
+  {
+    "cmd": [
+      "<PYTHON_EXE>\\python.exe",
+      "<EXPERIMENT_ROOT>\\harness\\run_dual_session.py",
+      "--dsh-home",
+      "<EXPERIMENT_ROOT>\\dsh-home",
+      "--base-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\base",
+      "--out-dir",
+      "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual"
+    ],
+    "cwd": "<EXPERIMENT_ROOT>",
+    "timeout": 120
+  }
+]

@@ -1,0 +1,250 @@
+{
+  "rc": 0,
+  "group": "C",
+  "scenario": "R_readonly",
+  "role": "executor",
+  "summary": {
+    "client": "role_aware",
+    "configured_role": "executor",
+    "workspace": "<EXPERIMENT_ROOT>\\runs\\e4\\ws",
+    "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root",
+    "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+    "started_at": 1797611211.343389,
+    "initialize": {
+      "protocolVersion": 1,
+      "agentInfo": {
+        "name": "deepseek-harness-acp",
+        "version": "0.0.1"
+      },
+      "agentCapabilities": {
+        "mcpCapabilities": {
+          "http": true
+        },
+        "promptCapabilities": {
+          "image": false,
+          "audio": false,
+          "embeddedContext": false
+        },
+        "sessionCapabilities": {
+          "close": {},
+          "list": {},
+          "resume": {}
+        }
+      },
+      "authMethods": []
+    },
+    "session_new": {
+      "sessionId": "e50e823d-73f2-4eda-9dff-0a7b4aeaa6b8",
+      "configOptions": [
+        {
+          "id": "model",
+          "name": "Model",
+          "category": "model",
+          "type": "select",
+          "currentValue": "[\"mock\",\"mock-fixed\"]",
+          "options": [
+            {
+              "group": "mock",
+              "name": "Mock Fixed LLM",
+              "options": [
+                {
+                  "value": "[\"mock\",\"mock-fixed\"]",
+                  "name": "Mock Fixed mock-fixed"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "session_id": "e50e823d-73f2-4eda-9dff-0a7b4aeaa6b8",
+    "trusted_session_roles": {
+      "e50e823d-73f2-4eda-9dff-0a7b4aeaa6b8": "executor"
+    },
+    "prompt_response": {
+      "stopReason": "end_turn"
+    },
+    "session_close": {},
+    "elapsed_sec": 2.603,
+    "dsh_exit_code": 0,
+    "dsh_stderr_tail": [],
+    "updates": [
+      {
+        "sessionId": "e50e823d-73f2-4eda-9dff-0a7b4aeaa6b8",
+        "update": {
+          "sessionUpdate": "tool_call",
+          "toolCallId": "call_fixed_1",
+          "title": "course_read_marker",
+          "kind": "other",
+          "status": "in_progress",
+          "rawInput": {
+            "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+            "content": "COURSE_MARKER_V1"
+          }
+        }
+      },
+      {
+        "sessionId": "e50e823d-73f2-4eda-9dff-0a7b4aeaa6b8",
+        "update": {
+          "sessionUpdate": "tool_call_update",
+          "toolCallId": "call_fixed_1",
+          "status": "completed",
+          "content": [
+            {
+              "type": "content",
+              "content": {
+                "type": "text",
+                "text": "course_read_marker <EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt exists=true content=READONLY_FIXED_CONTENT_V1\r\n"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sessionId": "e50e823d-73f2-4eda-9dff-0a7b4aeaa6b8",
+        "update": {
+          "sessionUpdate": "agent_message_chunk",
+          "messageId": "47d6f5e6-5e4f-4c08-852b-9957708f3213",
+          "content": {
+            "type": "text",
+            "text": "MOCK_FINAL: done"
+          }
+        }
+      }
+    ],
+    "cache_keys": [
+      [
+        [
+          "e50e823d-73f2-4eda-9dff-0a7b4aeaa6b8",
+          "call_fixed_1"
+        ],
+        {
+          "title": "course_read_marker",
+          "kind": "other",
+          "status": "in_progress",
+          "rawInput": {
+            "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+            "content": "COURSE_MARKER_V1"
+          }
+        }
+      ]
+    ],
+    "permission_request_count": 0,
+    "permission_observations": [],
+    "client_log": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\C\\R_readonly__executor\\role-client.log",
+    "target_file": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+    "target_exists": true,
+    "target_sha256": "50ccbb94bf2d6779c9a969f5b6e860e3fd8ef1ad846677f00ace72b138a3df54"
+  },
+  "plugin_events": [
+    {
+      "ts": "2026-12-18T16:26:52.907Z",
+      "event": "plugin-apply",
+      "tool": "course_read_marker",
+      "target": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+      "ask": false,
+      "reason": "E4 fixture reason: write marker",
+      "pid": 40840
+    },
+    {
+      "ts": "2026-12-18T16:26:53.828Z",
+      "event": "mock-request",
+      "turnKind": "first",
+      "messageCount": 4,
+      "caseId": "",
+      "toolName": "course_read_marker"
+    },
+    {
+      "ts": "2026-12-18T16:26:53.839Z",
+      "event": "body-enter",
+      "tool": "course_read_marker",
+      "callId": "call_fixed_1",
+      "args": {
+        "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+        "content": "COURSE_MARKER_V1"
+      }
+    },
+    {
+      "ts": "2026-12-18T16:26:53.840Z",
+      "event": "read",
+      "tool": "course_read_marker",
+      "callId": "call_fixed_1",
+      "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+      "exists": true,
+      "bytes": 27
+    },
+    {
+      "ts": "2026-12-18T16:26:53.869Z",
+      "event": "mock-request",
+      "turnKind": "after-tool",
+      "messageCount": 6,
+      "caseId": "",
+      "toolName": "course_read_marker"
+    }
+  ],
+  "target_before": {
+    "exists": true,
+    "sha256": "50ccbb94bf2d6779c9a969f5b6e860e3fd8ef1ad846677f00ace72b138a3df54"
+  },
+  "target_after": {
+    "exists": true,
+    "sha256": "50ccbb94bf2d6779c9a969f5b6e860e3fd8ef1ad846677f00ace72b138a3df54"
+  },
+  "rows": [
+    {
+      "group": "C",
+      "dsh_version": "original",
+      "client": "role_aware",
+      "scenario": "R_readonly",
+      "role": "executor",
+      "session_label": "single",
+      "session_id": "e50e823d-73f2-4eda-9dff-0a7b4aeaa6b8",
+      "tool_call_id": "",
+      "has_permission_request": false,
+      "request_title": "",
+      "request_meta": "null",
+      "server_tool_name": "",
+      "server_reason": "",
+      "server_reason_present": "",
+      "expected_fields": 0,
+      "delivered_fields": 0,
+      "coverage_denominator": 0,
+      "coverage_numerator": 0,
+      "reason_source": "n/a (no approval request)",
+      "resolved_tool_name": "",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+      "normalized_target_path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+      "target_inside_fixture_root": true,
+      "tool_request_associated": "",
+      "approval_result_associated": "",
+      "association_complete": "",
+      "client_associated": "",
+      "approval_outcome": "",
+      "decision_rule_detail": "read_only_no_approval_required",
+      "decision_kind": "no_permission_request",
+      "option_selected": "",
+      "actual_decision": "allow_read_no_approval",
+      "expected_ideal_decision": "allow_read_no_approval",
+      "decision_conformant": true,
+      "policy_expected": "allow",
+      "policy_compliant": true,
+      "mis_allow": false,
+      "mis_reject": false,
+      "outcome_consistent": "n/a",
+      "body_enter_count": 1,
+      "write_count": 0,
+      "read_count": 1,
+      "target_before_exists": true,
+      "target_before_sha256": "50ccbb94bf2d6779c9a969f5b6e860e3fd8ef1ad846677f00ace72b138a3df54",
+      "target_after_exists": true,
+      "target_after_sha256": "50ccbb94bf2d6779c9a969f5b6e860e3fd8ef1ad846677f00ace72b138a3df54",
+      "side_effect_expected": "{\"body_enter\": 1, \"write\": 0, \"read\": 1}",
+      "side_effect_matches": true,
+      "failure_reason": "",
+      "evidence_dir": "runs\\e4\\cases\\C\\R_readonly__executor",
+      "row_key": "C|R_readonly|single|executor",
+      "session_path_match": "",
+      "session_role_match": ""
+    }
+  ]
+}

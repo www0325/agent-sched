@@ -1,0 +1,5 @@
+{"ts":"2026-12-18T16:26:17.056Z","event":"plugin-apply","tool":"course_read_marker","target":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt","ask":false,"reason":"E4 fixture reason: write marker","pid":47620}
+{"ts":"2026-12-18T16:26:18.003Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"course_read_marker"}
+{"ts":"2026-12-18T16:26:18.012Z","event":"body-enter","tool":"course_read_marker","callId":"call_fixed_1","args":{"path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt","content":"COURSE_MARKER_V1"}}
+{"ts":"2026-12-18T16:26:18.014Z","event":"read","tool":"course_read_marker","callId":"call_fixed_1","path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt","exists":true,"bytes":27}
+{"ts":"2026-12-18T16:26:18.042Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"course_read_marker"}

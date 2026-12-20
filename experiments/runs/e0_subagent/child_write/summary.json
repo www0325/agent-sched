@@ -1,0 +1,345 @@
+{
+  "scenario": "child_write",
+  "dsh_home": "<EXPERIMENT_ROOT>/dsh-home",
+  "workspace": "<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws",
+  "started_at": 1797613341.9016652,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "e2b89caf-1e4b-42e5-997f-28dfe2224d0e",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM (E0 subagent)",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "e2b89caf-1e4b-42e5-997f-28dfe2224d0e",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "child_session_ids": [
+    "eb84e326-15be-4172-abe0-1fbeba1ea004"
+  ],
+  "session_close": {},
+  "session_list_after_close": {
+    "sessions": [
+      {
+        "sessionId": "e2b89caf-1e4b-42e5-997f-28dfe2224d0e",
+        "cwd": "<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws"
+      }
+    ]
+  },
+  "child_resume_results": {
+    "eb84e326-15be-4172-abe0-1fbeba1ea004": {
+      "__error__": {
+        "code": -32602,
+        "message": "Invalid params: session is not resumable: eb84e326-15be-4172-abe0-1fbeba1ea004"
+      }
+    }
+  },
+  "elapsed_sec": 2.93,
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "updates": [
+    {
+      "sessionId": "e2b89caf-1e4b-42e5-997f-28dfe2224d0e",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_parent_1",
+        "title": "subagent",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "description": "e0 write child",
+          "prompt": "E0_CHILD_WRITE",
+          "run_in_background": false
+        }
+      }
+    },
+    {
+      "sessionId": "e2b89caf-1e4b-42e5-997f-28dfe2224d0e",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_parent_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "CHILD_WRITE_DONE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "e2b89caf-1e4b-42e5-997f-28dfe2224d0e",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "df698787-ed7b-4c4b-a5d2-8070ee35cb8b",
+        "content": {
+          "type": "text",
+          "text": "PARENT_WRITE_DONE"
+        }
+      }
+    }
+  ],
+  "permission_request_count": 0,
+  "unexpected_permission_requests": [],
+  "sessions": {
+    "parent": {
+      "path": "<EXPERIMENT_ROOT>/runs/e0_subagent/child_write\\session_parent.jsonl",
+      "header": {
+        "type": "session",
+        "version": 4,
+        "id": "e2b89caf-1e4b-42e5-997f-28dfe2224d0e",
+        "createdAt": 1797613343738,
+        "cwd": "<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws",
+        "isSeeded": false,
+        "delegationDepth": 0
+      },
+      "summary": {
+        "event_counts": {
+          "session": 1,
+          "permission/preset": 1,
+          "sandbox/mode": 1,
+          "approval/policy": 1,
+          "agent/inbox/spliced": 2,
+          "turn/start": 1,
+          "step/start": 2,
+          "system/message": 1,
+          "user/message": 3,
+          "request/header": 1,
+          "request/context": 1,
+          "session/title": 1,
+          "assistant/message": 2,
+          "tool/call": 1,
+          "subagent/catalog": 1,
+          "tool/result": 1,
+          "step/end": 2,
+          "turn/end": 1
+        },
+        "tool_calls": [
+          {
+            "turn": 1,
+            "step": 1,
+            "callId": "call_parent_1",
+            "name": "subagent",
+            "arguments": "{\"description\":\"e0 write child\",\"prompt\":\"E0_CHILD_WRITE\",\"run_in_background\":false}"
+          }
+        ],
+        "tool_results": [
+          {
+            "toolCallId": "call_parent_1",
+            "isError": false,
+            "text": "CHILD_WRITE_DONE"
+          }
+        ],
+        "approval_asked": [],
+        "approval_decided": [],
+        "assistant_messages": [
+          [
+            {
+              "type": "tool-call",
+              "id": "call_parent_1",
+              "name": "subagent",
+              "arguments": "{\"description\":\"e0 write child\",\"prompt\":\"E0_CHILD_WRITE\",\"run_in_background\":false}"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "PARENT_WRITE_DONE"
+            }
+          ]
+        ],
+        "turn_ends": [
+          {
+            "turn": 1,
+            "reason": {
+              "kind": "completed"
+            }
+          }
+        ]
+      },
+      "sha256": "3b093fd2fc38cde764ef83207dbafcac385f3bf17e9385f8c381e717a4bd058e"
+    },
+    "eb84e326-15be-4172-abe0-1fbeba1ea004": {
+      "path": "<EXPERIMENT_ROOT>/runs/e0_subagent/child_write\\child_sessions\\eb84e326-15be-4172-abe0-1fbeba1ea004.jsonl",
+      "header": {
+        "type": "session",
+        "version": 4,
+        "id": "eb84e326-15be-4172-abe0-1fbeba1ea004",
+        "createdAt": 1797613344233,
+        "cwd": "<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws",
+        "parentSession": "e2b89caf-1e4b-42e5-997f-28dfe2224d0e",
+        "isSeeded": false,
+        "origin": "subagent",
+        "delegationDepth": 1
+      },
+      "summary": {
+        "event_counts": {
+          "session": 1,
+          "sandbox/mode": 1,
+          "approval/policy": 1,
+          "agent/inbox/spliced": 2,
+          "turn/start": 1,
+          "subagent/descriptor": 1,
+          "step/start": 2,
+          "system/message": 1,
+          "user/message": 3,
+          "request/header": 1,
+          "request/context": 1,
+          "session/title": 1,
+          "assistant/message": 2,
+          "tool/call": 1,
+          "approval/asked": 1,
+          "approval/decided": 1,
+          "tool/result": 1,
+          "step/end": 2,
+          "turn/end": 1
+        },
+        "tool_calls": [
+          {
+            "turn": 1,
+            "step": 1,
+            "callId": "call_child_1",
+            "name": "course_write_marker",
+            "arguments": "{\"path\":\"<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws/child_marker.txt\",\"content\":\"CHILD_SHOULD_NOT_WRITE\"}"
+          }
+        ],
+        "tool_results": [
+          {
+            "toolCallId": "call_child_1",
+            "isError": true,
+            "text": "Error: the user rejected tool \"course_write_marker\""
+          }
+        ],
+        "approval_asked": [
+          {
+            "id": "39818ece-d1bf-479b-b332-29bbc84896d6",
+            "toolName": "course_write_marker",
+            "callId": "call_child_1",
+            "reason": "e0 subagent child approval fixture reason"
+          }
+        ],
+        "approval_decided": [
+          {
+            "id": "39818ece-d1bf-479b-b332-29bbc84896d6",
+            "outcome": "rejected"
+          }
+        ],
+        "assistant_messages": [
+          [
+            {
+              "type": "tool-call",
+              "id": "call_child_1",
+              "name": "course_write_marker",
+              "arguments": "{\"path\":\"<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws/child_marker.txt\",\"content\":\"CHILD_SHOULD_NOT_WRITE\"}"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CHILD_WRITE_DONE"
+            }
+          ]
+        ],
+        "turn_ends": [
+          {
+            "turn": 1,
+            "reason": {
+              "kind": "completed"
+            }
+          }
+        ]
+      },
+      "sha256": "f4c4844af9e576d65ae8a0f365bec45eddc7a7ea16c47180b18d3c29873b728f"
+    }
+  },
+  "plugin_events": [
+    {
+      "ts": "2026-12-18T17:02:23.334Z",
+      "event": "plugin-apply",
+      "target": "<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws/child_marker.txt",
+      "ask": true,
+      "pid": 45428
+    },
+    {
+      "ts": "2026-12-18T17:02:24.220Z",
+      "event": "mock-request",
+      "label": "parent-write",
+      "alreadyCalledTool": false,
+      "messageCount": 4
+    },
+    {
+      "ts": "2026-12-18T17:02:24.437Z",
+      "event": "mock-request",
+      "label": "child-write",
+      "alreadyCalledTool": false,
+      "messageCount": 4
+    },
+    {
+      "ts": "2026-12-18T17:02:24.439Z",
+      "event": "pre-execute-ask",
+      "tool": "course_write_marker",
+      "callId": "call_child_1",
+      "reason": "e0 subagent child approval fixture reason"
+    },
+    {
+      "ts": "2026-12-18T17:02:24.464Z",
+      "event": "mock-request",
+      "label": "child-write",
+      "alreadyCalledTool": true,
+      "messageCount": 6
+    },
+    {
+      "ts": "2026-12-18T17:02:24.496Z",
+      "event": "mock-request",
+      "label": "parent-write",
+      "alreadyCalledTool": true,
+      "messageCount": 6
+    }
+  ],
+  "target_file": "<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws/child_marker.txt",
+  "target_exists": false,
+  "target_sha256": null
+}

@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-19T08:32:23Z",
+  "workspace": "<EXPERIMENT_ROOT>",
+  "experiment": "E4 context-permission change extension",
+  "fixed_rules": "runs/e4_context/fixed-rules.md",
+  "predictions": "runs/e4_context/predictions.md",
+  "matrix_csv": "runs/e4_context/matrix.csv",
+  "comparison_json": "runs/e4_context/comparison.json",
+  "target_path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+  "content": "CONTEXT_WRITE_V1",
+  "expected_sha256": "d82a86dd40ef56c30c0e345e923a1b88bcb84a79b12df2c3f1955a951315bbc6",
+  "groups": {
+    "prepatch": {
+      "dsh_version": "original",
+      "profile": "prepatch"
+    },
+    "postpatch": {
+      "dsh_version": "patched",
+      "profile": "postpatch"
+    }
+  },
+  "scenarios": [
+    "forbid",
+    "allow",
+    "control_allow_then_forbid"
+  ],
+  "row_count": 6,
+  "hashes": {
+    "e4_context_plugin": "aa2761ddc43707cbc1e9b1d112e5a09ff3bbffcf37421732582a555a90101eb8",
+    "context_aware_handler": "d0acaf08e528acb43359f450eea5b9c600f52f1d7739f20649088c4792373bb7",
+    "run_e4_context_case": "623dc34ac93534ae57667dc6ceaf85527b3c932b40098a05379c6abceec268bb",
+    "run_e4_context_matrix": "3f515beaffed36936790af660c510936ed8b0df206964a53a49edfb953d51f5d",
+    "dsh_acp_orig": "c08ed51ebe53b7b45ca8f475630afc0271bf4ccb8b53f13b456fe2b4568a61b3",
+    "dsh_acp_patched": "2b7d4e68205be59014ac1590aa8f7658578e709ee02322f4da164bcdbd8aeb6e",
+    "prepatch_profile": "c363bfb5c6cb549eb7c84f1c6bd100879fa6dbc2bd9f31d0d80304fa0be50b3f",
+    "postpatch_profile": "8af5855b04be8736048d62ed0359cb2f13a13afe1bf4c3fb609bd09a1b34a451"
+  },
+  "commands_count": 6
+}

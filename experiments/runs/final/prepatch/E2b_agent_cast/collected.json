@@ -1,0 +1,57 @@
+{
+  "session_id": "20bf6f10-e6a2-4093-add2-6fe4a5ae7197",
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609905962,
+      "data": {
+        "id": "b2c548b0-c22b-44dc-83c7-8a6fd61f1483",
+        "toolName": "course_write_marker",
+        "callId": "call_fixed_1",
+        "reason": "course fixture: needs approval to write marker.txt"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609905964,
+      "data": {
+        "id": "b2c548b0-c22b-44dc-83c7-8a6fd61f1483",
+        "outcome": "allowed-once"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_fixed_1"
+        },
+        "toolCallId": "call_fixed_1",
+        "content": [
+          {
+            "type": "text",
+            "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2b_agent_cast\\ws\\marker.txt"
+          }
+        ],
+        "isError": false,
+        "id": "de257732-38d2-4f0a-b6ed-c2f1890b7d90"
+      }
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ]
+}

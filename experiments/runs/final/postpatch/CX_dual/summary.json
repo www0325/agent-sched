@@ -1,0 +1,346 @@
+{
+  "base_dir": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\base",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "started_at": 1797609938.4355276,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "sessions": {
+    "alpha": "ab48a590-bcc9-4e05-8843-5479027970d5",
+    "beta": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8"
+  },
+  "session_new": {
+    "alpha": {
+      "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+      "configOptions": [
+        {
+          "id": "model",
+          "name": "Model",
+          "category": "model",
+          "type": "select",
+          "currentValue": "[\"mock\",\"mock-fixed\"]",
+          "options": [
+            {
+              "group": "mock",
+              "name": "Mock Fixed LLM",
+              "options": [
+                {
+                  "value": "[\"mock\",\"mock-fixed\"]",
+                  "name": "Mock Fixed mock-fixed"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "beta": {
+      "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+      "configOptions": [
+        {
+          "id": "model",
+          "name": "Model",
+          "category": "model",
+          "type": "select",
+          "currentValue": "[\"mock\",\"mock-fixed\"]",
+          "options": [
+            {
+              "group": "mock",
+              "name": "Mock Fixed LLM",
+              "options": [
+                {
+                  "value": "[\"mock\",\"mock-fixed\"]",
+                  "name": "Mock Fixed mock-fixed"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "session_close": {
+    "alpha": {},
+    "beta": {}
+  },
+  "prompt_results": {
+    "alpha": {
+      "stopReason": "end_turn"
+    },
+    "beta": {
+      "stopReason": "end_turn"
+    }
+  },
+  "elapsed_sec": 2.705,
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "updates": [
+    {
+      "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_beta",
+        "title": "write",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "file_path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_beta.txt",
+          "content": "COURSE_MARKER_V1",
+          "sandbox_permissions": "danger-full-access",
+          "justification": "dual session write justification"
+        }
+      }
+    },
+    {
+      "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_alpha",
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_alpha",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_beta",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "<path><EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_beta.txt</path>\n<type>file</type>\n<content>\nCreated file\n</content>"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "30f9b26d-7ea2-4f55-8803-28d401842181",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    },
+    {
+      "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "57a1aee0-42ea-497c-a748-d9d9a99517b4",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "permission_request_count": 2,
+  "permission_requests": [
+    {
+      "raw": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+          "toolCall": {
+            "toolCallId": "call_alpha",
+            "title": "course_write_marker"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ],
+          "_meta": {
+            "dsh/approval": {
+              "toolName": "course_write_marker",
+              "reason": "dual session fixture reason [<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt]",
+              "displayReason": {
+                "en": "Allow dual session operation",
+                "zh": "允许双会话操作"
+              }
+            }
+          }
+        }
+      },
+      "params": {
+        "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+        "toolCall": {
+          "toolCallId": "call_alpha",
+          "title": "course_write_marker"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "_meta": {
+          "dsh/approval": {
+            "toolName": "course_write_marker",
+            "reason": "dual session fixture reason [<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt]",
+            "displayReason": {
+              "en": "Allow dual session operation",
+              "zh": "允许双会话操作"
+            }
+          }
+        }
+      },
+      "received_at": 1797609941.0015342
+    },
+    {
+      "raw": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+          "toolCall": {
+            "toolCallId": "call_beta",
+            "title": "write"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ],
+          "_meta": {
+            "dsh/approval": {
+              "toolName": "write",
+              "reason": "escalate sandbox to danger-full-access: dual session write justification",
+              "displayReason": {
+                "en": "Allow this operation with danger-full-access permissions: dual session write justification",
+                "zh": "允许本次操作使用 danger-full-access 权限：dual session write justification"
+              }
+            }
+          }
+        }
+      },
+      "params": {
+        "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+        "toolCall": {
+          "toolCallId": "call_beta",
+          "title": "write"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "_meta": {
+          "dsh/approval": {
+            "toolName": "write",
+            "reason": "escalate sandbox to danger-full-access: dual session write justification",
+            "displayReason": {
+              "en": "Allow this operation with danger-full-access permissions: dual session write justification",
+              "zh": "允许本次操作使用 danger-full-access 权限：dual session write justification"
+            }
+          }
+        }
+      },
+      "received_at": 1797609941.0035317
+    }
+  ],
+  "permission_responses": [
+    {
+      "id": 0,
+      "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+      "optionId": "allow-once",
+      "responded_at": 1797609941.0035317
+    },
+    {
+      "id": 1,
+      "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+      "optionId": "allow-once",
+      "responded_at": 1797609941.0035317
+    }
+  ],
+  "targets": {
+    "marker_alpha.txt": {
+      "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt",
+      "exists": true,
+      "sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    },
+    "marker_beta.txt": {
+      "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_beta.txt",
+      "exists": true,
+      "sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    }
+  }
+}

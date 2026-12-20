@@ -1,0 +1,52 @@
+{
+  "members": {
+    "opencode": {
+      "kind": "acp",
+      "cmd": [
+        "<NODE_HOME>\\opencode.CMD",
+        "acp"
+      ],
+      "label": "OpenCode",
+      "short": "OpenCode"
+    },
+    "claude": {
+      "kind": "claude",
+      "cmd": [
+        "<NODE_HOME>\\claude.CMD"
+      ],
+      "label": "Claude Code（Anthropic 的 Claude）",
+      "short": "Claude",
+      "login": [
+        "auth",
+        "login"
+      ]
+    },
+    "codebuddy": {
+      "kind": "acp",
+      "cmd": [
+        "<USER_HOME>\\<LOCAL_APPDATA>\\codebuddy\\bin\\codebuddy.EXE",
+        "--acp"
+      ],
+      "label": "CodeBuddy（腾讯）",
+      "short": "CodeBuddy"
+    }
+  },
+  "tested": {
+    "opencode": {
+      "at": "2026-12-18",
+      "answers": true,
+      "writes": true
+    },
+    "claude": {
+      "at": "2026-12-18",
+      "answers": true,
+      "writes": true
+    },
+    "codebuddy": {
+      "at": "2026-12-18",
+      "answers": true,
+      "writes": true
+    }
+  },
+  "scenes": {}
+}

@@ -1,0 +1,8 @@
+{"ts":"2026-12-18T16:05:39.983Z","event":"plugin-apply","tool":"course_write_marker","target":"","ask":true,"reason":"dual session fixture reason","pid":4736}
+{"ts":"2026-12-18T16:05:40.984Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"beta","toolName":"write"}
+{"ts":"2026-12-18T16:05:40.995Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"alpha","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:05:40.997Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_alpha","reason":"dual session fixture reason [<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt]"}
+{"ts":"2026-12-18T16:05:41.009Z","event":"body-enter","tool":"course_write_marker","callId":"call_alpha","args":{"path":"<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt","content":"COURSE_MARKER_V1"}}
+{"ts":"2026-12-18T16:05:41.010Z","event":"write","tool":"course_write_marker","callId":"call_alpha","path":"<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt","bytes":16}
+{"ts":"2026-12-18T16:05:41.044Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"alpha","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:05:41.065Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"beta","toolName":"write"}

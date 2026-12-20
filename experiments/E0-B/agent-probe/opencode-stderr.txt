@@ -1,0 +1,3 @@
+[cast] 已交给 opencode（exp-read，只看不改，模型 它的默认，深度 默认），进度日志：<TEMP>\cast-exp-read.5iigwnnl.log
+[cast] opencode 答完了，用了 0 分 5 秒
+[cast] 追问或复核请用 --resume opencode:ses_d761bf9b1ffecRHM3cp9CSwSid（无需再加 --to）

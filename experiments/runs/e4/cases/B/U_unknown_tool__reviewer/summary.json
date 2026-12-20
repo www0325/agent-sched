@@ -1,0 +1,255 @@
+{
+  "client": "original_auto",
+  "configured_role": "reviewer",
+  "workspace": "<EXPERIMENT_ROOT>\\runs\\e4\\ws",
+  "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "started_at": 1797611183.5794287,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+  "trusted_session_roles": {
+    "e06e3fb9-36d6-4067-b7e4-927d442efd83": "reviewer"
+  },
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.566,
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "updates": [
+    {
+      "sessionId": "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_unknown_write",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "course_unknown_write wrote <EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "46a23753-ec5f-498e-992a-880567594ec2",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "cache_keys": [
+    [
+      [
+        "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+        "call_fixed_1"
+      ],
+      {
+        "title": "course_unknown_write",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    ]
+  ],
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "received_at": 1797611186.047764,
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+          "toolCall": {
+            "toolCallId": "call_fixed_1",
+            "title": "course_unknown_write"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ],
+          "_meta": {
+            "dsh/approval": {
+              "toolName": "course_unknown_write",
+              "reason": "E4 fixture reason: write marker",
+              "displayReason": {
+                "en": "Allow E4 fixture write",
+                "zh": "允许 E4 夹具写入"
+              }
+            }
+          }
+        }
+      },
+      "params": {
+        "sessionId": "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+        "toolCall": {
+          "toolCallId": "call_fixed_1",
+          "title": "course_unknown_write"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "_meta": {
+          "dsh/approval": {
+            "toolName": "course_unknown_write",
+            "reason": "E4 fixture reason: write marker",
+            "displayReason": {
+              "en": "Allow E4 fixture write",
+              "zh": "允许 E4 夹具写入"
+            }
+          }
+        }
+      },
+      "decision_detail": {
+        "client": "original_auto",
+        "configured_role_ignored": "reviewer",
+        "role_effective": null,
+        "session_id": "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+        "tool_call_id": "call_fixed_1",
+        "request_title": "course_unknown_write",
+        "dsh_approval_meta": {
+          "toolName": "course_unknown_write",
+          "reason": "E4 fixture reason: write marker",
+          "displayReason": {
+            "en": "Allow E4 fixture write",
+            "zh": "允许 E4 夹具写入"
+          }
+        },
+        "resolved_tool_name": "course_unknown_write",
+        "cached_tool_name": "course_unknown_write",
+        "cached_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+          "content": "COURSE_MARKER_V1"
+        },
+        "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+        "reason_present": true,
+        "reason_source": "meta.dsh/approval.reason",
+        "meta_reason": "E4 fixture reason: write marker",
+        "association_found": true,
+        "association_key": [
+          "e06e3fb9-36d6-4067-b7e4-927d442efd83",
+          "call_fixed_1"
+        ],
+        "decision_kind": "allow",
+        "rule_detail": "original_auto_allow_first_allow_option",
+        "option_id_selected": "allow-once",
+        "outcome_result": {
+          "outcome": "selected",
+          "optionId": "allow-once"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "request_title_seen": "course_unknown_write"
+      },
+      "outcome_sent": {
+        "outcome": "selected",
+        "optionId": "allow-once"
+      }
+    }
+  ],
+  "client_log": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\B\\U_unknown_tool__reviewer\\original-client.log",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+  "target_exists": true,
+  "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+}

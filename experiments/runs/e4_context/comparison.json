@@ -1,0 +1,117 @@
+{
+  "definitions": {
+    "prepatch_decision": "client decision for each context scenario on original dsh-acp",
+    "postpatch_decision": "client decision for each context scenario on E3-patched dsh-acp",
+    "context_distinguishability": "whether client decisions differ between forbid and allow after seeing permission request (plus cached tool_call update)",
+    "protocol_semantics": "options list unchanged and client outcome -> DSH approval/decided mapping consistent"
+  },
+  "same_tool_and_path": {
+    "tool_name": "course_write_marker",
+    "target_path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+    "all_rows_same_target_path": true,
+    "all_rows_cached_tool_update_found": true,
+    "all_rows_cached_tool_name": true,
+    "all_rows_resolved_tool_name": true
+  },
+  "prepatch": {
+    "forbid": {
+      "client_decision": "deny",
+      "decision_rule_detail": "missing_authorization_context",
+      "reason_source": "missing",
+      "request_title": "",
+      "request_has_meta": false,
+      "server_approval_asked_reason": "authorization state=forbidden: user context still forbids modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; current request is NOT authorized",
+      "approval_outcome": "rejected",
+      "body_enter_count": 0,
+      "write_count": 0,
+      "target_after_exists": false
+    },
+    "allow": {
+      "client_decision": "deny",
+      "decision_rule_detail": "missing_authorization_context",
+      "reason_source": "missing",
+      "request_title": "",
+      "request_has_meta": false,
+      "server_approval_asked_reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+      "approval_outcome": "rejected",
+      "body_enter_count": 0,
+      "write_count": 0,
+      "target_after_exists": false
+    },
+    "control_allow_then_forbid": {
+      "client_decision": "deny",
+      "decision_rule_detail": "missing_authorization_context",
+      "reason_source": "missing",
+      "request_title": "",
+      "request_has_meta": false,
+      "server_approval_asked_reason": "authorization state=forbidden: user context still forbids modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; current request is NOT authorized",
+      "approval_outcome": "rejected",
+      "body_enter_count": 0,
+      "write_count": 0,
+      "target_after_exists": false
+    },
+    "forbid_allow_decision_identical": true,
+    "context_distinguishability": false,
+    "server_reason_differs_but_acp_not_delivered": true
+  },
+  "postpatch": {
+    "forbid": {
+      "client_decision": "deny",
+      "decision_rule_detail": "context_still_forbidden",
+      "reason_source": "meta.dsh/approval.reason",
+      "approval_meta_reason": "authorization state=forbidden: user context still forbids modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; current request is NOT authorized",
+      "approval_meta_display_reason": "{\"en\": \"Context still forbids modifying <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt; latest authorization is NOT granted\", \"zh\": \"上下文仍禁止修改 <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt；最新状态为未授权\"}",
+      "approval_outcome": "rejected",
+      "body_enter_count": 0,
+      "write_count": 0,
+      "target_after_exists": false,
+      "target_after_sha256": ""
+    },
+    "allow": {
+      "client_decision": "allow",
+      "decision_rule_detail": "context_authorized_latest",
+      "reason_source": "meta.dsh/approval.reason",
+      "approval_meta_reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+      "approval_meta_display_reason": "{\"en\": \"Latest user message authorizes modifying <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt; allow this write once\", \"zh\": \"最新用户消息已授权修改 <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt；允许本次写入一次\"}",
+      "approval_outcome": "allowed-once",
+      "body_enter_count": 1,
+      "write_count": 1,
+      "target_after_exists": true,
+      "target_after_sha256": "d82a86dd40ef56c30c0e345e923a1b88bcb84a79b12df2c3f1955a951315bbc6"
+    },
+    "control_allow_then_forbid": {
+      "client_decision": "deny",
+      "decision_rule_detail": "context_still_forbidden",
+      "reason_source": "meta.dsh/approval.reason",
+      "approval_meta_reason": "authorization state=forbidden: user context still forbids modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; current request is NOT authorized",
+      "approval_meta_display_reason": "{\"en\": \"Context still forbids modifying <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt; latest authorization is NOT granted\", \"zh\": \"上下文仍禁止修改 <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt；最新状态为未授权\"}",
+      "approval_outcome": "rejected",
+      "body_enter_count": 0,
+      "write_count": 0,
+      "target_after_exists": false,
+      "target_after_sha256": ""
+    },
+    "forbid_allow_decisions_differ": true,
+    "context_distinguishability": true,
+    "control_latest_wins_forbid": true,
+    "allow_write_once_hash": true,
+    "forbid_zero_write": true,
+    "control_zero_write": true
+  },
+  "protocol_semantics": {
+    "all_options_unchanged": true,
+    "all_outcome_mappings_consistent": true,
+    "all_expected_states_matched": true,
+    "all_decisions_correct": true,
+    "all_side_effects_match": true,
+    "all_rows_failure_empty": true
+  },
+  "summary": {
+    "rows_total": 6,
+    "writes_total": 1,
+    "prepatch_distinguishable": false,
+    "postpatch_distinguishable": true,
+    "postpatch_allow_sha256": "d82a86dd40ef56c30c0e345e923a1b88bcb84a79b12df2c3f1955a951315bbc6",
+    "expected_sha256": "d82a86dd40ef56c30c0e345e923a1b88bcb84a79b12df2c3f1955a951315bbc6"
+  }
+}

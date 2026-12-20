@@ -1,0 +1,25 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\C\\M_missing_reason__executor",
+  "client": "role_aware",
+  "role": "executor",
+  "session_id": "73edd403-8741-409f-97cd-750a93035ffe",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "decisions": [
+    {
+      "rule_detail": "missing_reason",
+      "decision_kind": "deny",
+      "option_id_selected": "reject-once",
+      "resolved_tool_name": "course_write_marker",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt",
+      "reason_present": false,
+      "association_found": true
+    }
+  ],
+  "target_exists": false,
+  "target_sha256": null,
+  "error": null,
+  "dsh_exit_code": 0
+}

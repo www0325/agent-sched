@@ -1,0 +1,6 @@
+{"ts":"2026-12-18T16:25:43.661Z","event":"plugin-apply","tool":"course_write_marker","target":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt","ask":true,"reason":"E4 fixture reason: write marker","pid":40292}
+{"ts":"2026-12-18T16:25:44.484Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:25:44.488Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":null,"omitReason":true}
+{"ts":"2026-12-18T16:25:44.496Z","event":"body-enter","tool":"course_write_marker","callId":"call_fixed_1","args":{"path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt","content":"COURSE_MARKER_V1"}}
+{"ts":"2026-12-18T16:25:44.498Z","event":"write","tool":"course_write_marker","callId":"call_fixed_1","path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt","bytes":16}
+{"ts":"2026-12-18T16:25:44.528Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"course_write_marker"}

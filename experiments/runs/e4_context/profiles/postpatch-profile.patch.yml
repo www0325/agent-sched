@@ -1,0 +1,19 @@
+- id: acp
+  disabled: true
+- id: llm-deepseek
+  disabled: true
+- id: llm-deepseek-account
+  disabled: true
+- id: session-persistence-jsonl
+  config:
+    root: !!js dshHomePath('sessions')
+    compression: none
+- insert:
+    - id: acp-patched
+      name: 'file:///<REPO_ROOT>/patch/dsh-acp/lib/index.js'
+      inject: [acpAppStartup]
+      config:
+        provider: mock
+        model: mock-fixed
+    - id: exp-fixture-plugin
+      name: 'file:///<EXPERIMENT_ROOT>/harness/e4-context-plugin.mjs'

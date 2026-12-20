@@ -1,0 +1,66 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual",
+  "sessions": {
+    "alpha": "ab48a590-bcc9-4e05-8843-5479027970d5",
+    "beta": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8"
+  },
+  "prompt_results": {
+    "alpha": {
+      "stopReason": "end_turn"
+    },
+    "beta": {
+      "stopReason": "end_turn"
+    }
+  },
+  "permission_request_count": 2,
+  "permission_requests": [
+    {
+      "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+      "toolCall": {
+        "toolCallId": "call_alpha",
+        "title": "course_write_marker"
+      },
+      "meta": {
+        "dsh/approval": {
+          "toolName": "course_write_marker",
+          "reason": "dual session fixture reason [<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt]",
+          "displayReason": {
+            "en": "Allow dual session operation",
+            "zh": "允许双会话操作"
+          }
+        }
+      }
+    },
+    {
+      "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+      "toolCall": {
+        "toolCallId": "call_beta",
+        "title": "write"
+      },
+      "meta": {
+        "dsh/approval": {
+          "toolName": "write",
+          "reason": "escalate sandbox to danger-full-access: dual session write justification",
+          "displayReason": {
+            "en": "Allow this operation with danger-full-access permissions: dual session write justification",
+            "zh": "允许本次操作使用 danger-full-access 权限：dual session write justification"
+          }
+        }
+      }
+    }
+  ],
+  "targets": {
+    "marker_alpha.txt": {
+      "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt",
+      "exists": true,
+      "sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    },
+    "marker_beta.txt": {
+      "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_beta.txt",
+      "exists": true,
+      "sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+    }
+  },
+  "error": null,
+  "dsh_exit_code": 0
+}

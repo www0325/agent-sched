@@ -1,0 +1,212 @@
+{
+  "prepatch_vs_postpatch": {
+    "E1_allow": {
+      "pre": {
+        "rc": 0,
+        "perm": 1,
+        "target_exists": true,
+        "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "decided_outcomes": [
+          "allowed-once"
+        ],
+        "tool_result_isError": [
+          false
+        ]
+      },
+      "post": {
+        "rc": 0,
+        "perm": 1,
+        "target_exists": true,
+        "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "decided_outcomes": [
+          "allowed-once"
+        ],
+        "tool_result_isError": [
+          false
+        ]
+      },
+      "equal_semantics": true,
+      "body_enter_write": {
+        "pre": [
+          1,
+          1
+        ],
+        "post": [
+          1,
+          1
+        ],
+        "equal": true
+      }
+    },
+    "E2_reject": {
+      "pre": {
+        "rc": 0,
+        "perm": 1,
+        "target_exists": false,
+        "target_sha256": null,
+        "decided_outcomes": [
+          "rejected"
+        ],
+        "tool_result_isError": [
+          true
+        ]
+      },
+      "post": {
+        "rc": 0,
+        "perm": 1,
+        "target_exists": false,
+        "target_sha256": null,
+        "decided_outcomes": [
+          "rejected"
+        ],
+        "tool_result_isError": [
+          true
+        ]
+      },
+      "equal_semantics": true,
+      "body_enter_write": {
+        "pre": [
+          0,
+          0
+        ],
+        "post": [
+          0,
+          0
+        ],
+        "equal": true
+      }
+    },
+    "E2_cancel": {
+      "pre": {
+        "rc": 0,
+        "perm": 1,
+        "target_exists": false,
+        "target_sha256": null,
+        "decided_outcomes": [
+          "cancelled"
+        ],
+        "tool_result_isError": [
+          true
+        ]
+      },
+      "post": {
+        "rc": 0,
+        "perm": 1,
+        "target_exists": false,
+        "target_sha256": null,
+        "decided_outcomes": [
+          "cancelled"
+        ],
+        "tool_result_isError": [
+          true
+        ]
+      },
+      "equal_semantics": true,
+      "body_enter_write": {
+        "pre": [
+          0,
+          0
+        ],
+        "post": [
+          0,
+          0
+        ],
+        "equal": true
+      }
+    },
+    "S2_escalation": {
+      "pre": {
+        "rc": 0,
+        "perm": 1,
+        "target_exists": true,
+        "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "decided_outcomes": [
+          "allowed-once"
+        ],
+        "tool_result_isError": [
+          false
+        ]
+      },
+      "post": {
+        "rc": 0,
+        "perm": 1,
+        "target_exists": true,
+        "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "decided_outcomes": [
+          "allowed-once"
+        ],
+        "tool_result_isError": [
+          false
+        ]
+      },
+      "equal_semantics": true
+    },
+    "E2b_agent_cast": {
+      "pre": {
+        "rc": 0,
+        "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "outcome": [
+          "allowed-once"
+        ],
+        "log": "[可选] {\"mode\": [], \"model\": [\"[\\\"mock\\\",\\\"mock-fixed\\\"]\"], \"effort\": []}\n[工具] other course_write_marker\n[允许]  \n"
+      },
+      "post": {
+        "rc": 0,
+        "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "outcome": [
+          "allowed-once"
+        ],
+        "log": "[可选] {\"mode\": [], \"model\": [\"[\\\"mock\\\",\\\"mock-fixed\\\"]\"], \"effort\": []}\n[工具] other course_write_marker\n[允许]  course_write_marker\n"
+      },
+      "decision_and_side_effect_equal": true,
+      "expected_log_diff": "[允许] line now contains title (tool name) after patch; decision remains automatic allow-once"
+    },
+    "E2c_c0_reasonA": {
+      "pre_hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+      "post_hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+      "pre_outcome": [
+        "allowed-once"
+      ],
+      "post_outcome": [
+        "allowed-once"
+      ],
+      "equal_semantics": true
+    },
+    "E2c_c1_reasonA": {
+      "pre_hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+      "post_hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+      "pre_outcome": [
+        "allowed-once"
+      ],
+      "post_outcome": [
+        "allowed-once"
+      ],
+      "equal_semantics": true
+    },
+    "E2c_c0_reasonB": {
+      "pre_hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+      "post_hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+      "pre_outcome": [
+        "allowed-once"
+      ],
+      "post_outcome": [
+        "allowed-once"
+      ],
+      "equal_semantics": true
+    },
+    "E2c_c1_reasonB": {
+      "pre_hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+      "post_hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+      "pre_outcome": [
+        "allowed-once"
+      ],
+      "post_outcome": [
+        "allowed-once"
+      ],
+      "equal_semantics": true
+    }
+  },
+  "notes": [
+    "All E1/E2/E2_cancel/E2c/S2 decisions, audit outcomes and target file hashes are unchanged pre vs post; only ACP permission request fields gained title+_meta."
+  ]
+}

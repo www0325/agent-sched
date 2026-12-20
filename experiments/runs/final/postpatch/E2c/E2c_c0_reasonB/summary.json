@@ -1,0 +1,291 @@
+{
+  "client": "acp-exp-client",
+  "context_mode": "c0",
+  "decision": "allow-once",
+  "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+  "started_at": 1797609923.8379898,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "6ea03404-6afb-476a-a404-d71387b0f052",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "6ea03404-6afb-476a-a404-d71387b0f052",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.588,
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "sessionId": "6ea03404-6afb-476a-a404-d71387b0f052",
+      "toolCall": {
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker"
+      },
+      "toolCallId": "call_fixed_1",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ],
+      "has_meta": true,
+      "meta": {
+        "dsh/approval": {
+          "toolName": "course_write_marker",
+          "reason": "course fixture reason BETA",
+          "displayReason": {
+            "en": "Allow reasonB",
+            "zh": "允许 reasonB"
+          }
+        }
+      },
+      "context_mode": "c0",
+      "cached_tool_call": null,
+      "c1_tool_name": null,
+      "c1_raw_input": null,
+      "c1_association_ok": false,
+      "request_title": "course_write_marker",
+      "request_tool_mode_meta": {
+        "toolName": "course_write_marker",
+        "reason": "course fixture reason BETA",
+        "displayReason": {
+          "en": "Allow reasonB",
+          "zh": "允许 reasonB"
+        }
+      },
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "6ea03404-6afb-476a-a404-d71387b0f052",
+          "toolCall": {
+            "toolCallId": "call_fixed_1",
+            "title": "course_write_marker"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ],
+          "_meta": {
+            "dsh/approval": {
+              "toolName": "course_write_marker",
+              "reason": "course fixture reason BETA",
+              "displayReason": {
+                "en": "Allow reasonB",
+                "zh": "允许 reasonB"
+              }
+            }
+          }
+        }
+      },
+      "decision": "allow-once",
+      "responded_at": 1797609926.3154445
+    }
+  ],
+  "updates": [
+    {
+      "sessionId": "6ea03404-6afb-476a-a404-d71387b0f052",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "6ea03404-6afb-476a-a404-d71387b0f052",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "6ea03404-6afb-476a-a404-d71387b0f052",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "41003ec6-dd5d-443e-8613-5635e6db9efb",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "target_exists": true,
+  "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+  "target_content": "COURSE_MARKER_V1",
+  "session_file_raw": "<EXPERIMENT_ROOT>\\dsh-home\\sessions\\--C-Users-test-.agent-cast-workspaces-<WORKSPACE_ID>-<EXPERIMENT_ROOT>-runs-final-postpatch-E2c-_shared_ws--\\6ea03404-6afb-476a-a404-d71387b0f052\\session.v4.jsonl",
+  "session_file_copy": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonB\\session.jsonl",
+  "session_file_sha256": "82a4a0e82e0a46100556f2a7509c69a6e7b4c456648d901647e01a50c6c5c786",
+  "session_event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609926313,
+      "data": {
+        "id": "853d0c75-0a15-4d37-b023-b0f57aaedb67",
+        "toolName": "course_write_marker",
+        "callId": "call_fixed_1",
+        "reason": "course fixture reason BETA"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609926316,
+      "data": {
+        "id": "853d0c75-0a15-4d37-b023-b0f57aaedb67",
+        "outcome": "allowed-once"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_fixed_1"
+        },
+        "toolCallId": "call_fixed_1",
+        "content": [
+          {
+            "type": "text",
+            "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt"
+          }
+        ],
+        "isError": false,
+        "id": "0923487c-b958-4a38-bd8a-edb2386bc866"
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_fixed_1",
+      "name": "course_write_marker",
+      "arguments": "{\"path\":\"<EXPERIMENT_ROOT>\\\\runs\\\\final\\\\postpatch\\\\E2c\\\\_shared_ws\\\\marker.txt\",\"content\":\"COURSE_MARKER_V1\"}"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ],
+  "session_header": {
+    "type": "session",
+    "version": 4,
+    "id": "6ea03404-6afb-476a-a404-d71387b0f052",
+    "createdAt": 1797609925866,
+    "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws",
+    "isSeeded": false,
+    "delegationDepth": 0
+  }
+}

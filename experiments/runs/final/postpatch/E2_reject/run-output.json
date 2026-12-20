@@ -1,0 +1,56 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_reject",
+  "session_id": "22c0e7b8-ca96-4351-9d10-a0c1352bf7e9",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "toolCallId": "call_fixed_1",
+      "request_title": "course_write_marker",
+      "request_tool_mode_meta": {
+        "toolName": "course_write_marker",
+        "reason": "course fixture: needs approval to write marker.txt",
+        "displayReason": {
+          "en": "Allow course_write_marker to write marker.txt",
+          "zh": "允许 course_write_marker 写入 marker.txt"
+        }
+      },
+      "has_meta": true,
+      "meta": {
+        "dsh/approval": {
+          "toolName": "course_write_marker",
+          "reason": "course fixture: needs approval to write marker.txt",
+          "displayReason": {
+            "en": "Allow course_write_marker to write marker.txt",
+            "zh": "允许 course_write_marker 写入 marker.txt"
+          }
+        }
+      },
+      "c1_tool_name": "course_write_marker",
+      "c1_raw_input": {
+        "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_reject\\ws\\marker.txt",
+        "content": "COURSE_MARKER_V1"
+      },
+      "c1_association_ok": true,
+      "decision": "reject-once",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ]
+    }
+  ],
+  "target_exists": false,
+  "target_sha256": null,
+  "error": null,
+  "dsh_exit_code": 0
+}

@@ -1,0 +1,6 @@
+{"ts":"2026-12-18T17:02:23.334Z","event":"plugin-apply","target":"<EXPERIMENT_ROOT>/runs/e0_subagent/child_write/ws/child_marker.txt","ask":true,"pid":45428}
+{"ts":"2026-12-18T17:02:24.220Z","event":"mock-request","label":"parent-write","alreadyCalledTool":false,"messageCount":4}
+{"ts":"2026-12-18T17:02:24.437Z","event":"mock-request","label":"child-write","alreadyCalledTool":false,"messageCount":4}
+{"ts":"2026-12-18T17:02:24.439Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_child_1","reason":"e0 subagent child approval fixture reason"}
+{"ts":"2026-12-18T17:02:24.464Z","event":"mock-request","label":"child-write","alreadyCalledTool":true,"messageCount":6}
+{"ts":"2026-12-18T17:02:24.496Z","event":"mock-request","label":"parent-write","alreadyCalledTool":true,"messageCount":6}

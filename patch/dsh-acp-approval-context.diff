@@ -1,0 +1,32 @@
+--- patch/dsh-acp-orig/lib/index.js	2026-12-18 23:59:55.792893600 +0800
++++ patch/dsh-acp/lib/index.js	2026-12-19 00:00:08.723431600 +0800
+@@ -1118,9 +1118,18 @@
+ 		if (record === void 0 || request.callId === void 0) return next();
+ 		const callId = request.callId;
+ 		return record.drainUpdates().then(() => {
++			const displayReason = request.displayReason === void 0 ? void 0 : {
++				...typeof request.displayReason.en === "string" ? { en: request.displayReason.en } : {},
++				...typeof request.displayReason.zh === "string" ? { zh: request.displayReason.zh } : {}
++			};
++			const approval = {
++				toolName: request.toolName,
++				...request.reason !== void 0 ? { reason: request.reason } : {},
++				...displayReason !== void 0 && Object.keys(displayReason).length > 0 ? { displayReason } : {}
++			};
+ 			const params = {
+ 				sessionId: record.agent.session.id,
+-				toolCall: { toolCallId: callId },
++				toolCall: { toolCallId: callId, title: request.toolName },
+ 				options: [{
+ 					optionId: "allow-once",
+ 					name: "Allow once",
+@@ -1129,7 +1138,8 @@
+ 					optionId: "reject-once",
+ 					name: "Reject",
+ 					kind: "reject_once"
+-				}]
++				}],
++				_meta: { "dsh/approval": approval }
+ 			};
+ 			return conn.request(methods.client.session.requestPermission, params);
+ 		}).then(({ outcome }) => {

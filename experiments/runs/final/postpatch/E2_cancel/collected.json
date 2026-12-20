@@ -1,0 +1,64 @@
+{
+  "session_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_cancel\\session.jsonl",
+  "sha256": "fc5410ea3b1ed9983dccab637c30a941eb32e93f0f57c8075a4aea914be79927",
+  "event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609914673,
+      "data": {
+        "id": "54e61a16-9c44-45ab-b714-2146a96659c5",
+        "toolName": "course_write_marker",
+        "callId": "call_fixed_1",
+        "reason": "course fixture: needs approval to write marker.txt"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609914676,
+      "data": {
+        "id": "54e61a16-9c44-45ab-b714-2146a96659c5",
+        "outcome": "cancelled"
+      }
+    }
+  ],
+  "tool_result_summary": [
+    {
+      "callId": "call_fixed_1",
+      "isError": true,
+      "text": "Error: approval for tool \"course_write_marker\" was cancelled"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ]
+}

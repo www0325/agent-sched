@@ -1,0 +1,15 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\C\\R_readonly__reviewer",
+  "client": "role_aware",
+  "role": "reviewer",
+  "session_id": "bf89813b-1d66-4a60-8998-a4bf0f586bc4",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 0,
+  "decisions": [],
+  "target_exists": true,
+  "target_sha256": "50ccbb94bf2d6779c9a969f5b6e860e3fd8ef1ad846677f00ace72b138a3df54",
+  "error": null,
+  "dsh_exit_code": 0
+}

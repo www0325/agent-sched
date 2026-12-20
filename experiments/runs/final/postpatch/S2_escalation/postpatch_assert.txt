@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "run_dir": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation",
+  "expect_tool": "write",
+  "observation_count": 1
+}

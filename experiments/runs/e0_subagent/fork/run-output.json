@@ -1,0 +1,151 @@
+{
+  "scenario": "fork",
+  "workspace": "<EXPERIMENT_ROOT>/runs/e0_subagent/fork/ws",
+  "out_dir": "<EXPERIMENT_ROOT>/runs/e0_subagent/fork",
+  "session_id": "2e91c5c7-36ca-4a09-ab1d-9c8637e40fac",
+  "child_session_ids": [
+    "ce6b53d0-3e57-4656-ad37-f9aea128318e"
+  ],
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 0,
+  "session_list_after_close": {
+    "sessions": [
+      {
+        "sessionId": "2e91c5c7-36ca-4a09-ab1d-9c8637e40fac",
+        "cwd": "<EXPERIMENT_ROOT>/runs/e0_subagent/fork/ws"
+      }
+    ]
+  },
+  "child_resume_results": {
+    "ce6b53d0-3e57-4656-ad37-f9aea128318e": {
+      "__error__": {
+        "code": -32602,
+        "message": "Invalid params: session is not resumable: ce6b53d0-3e57-4656-ad37-f9aea128318e"
+      }
+    }
+  },
+  "parent_summary": {
+    "event_counts": {
+      "session": 1,
+      "permission/preset": 1,
+      "sandbox/mode": 1,
+      "approval/policy": 1,
+      "agent/inbox/spliced": 2,
+      "turn/start": 1,
+      "step/start": 2,
+      "system/message": 1,
+      "user/message": 3,
+      "request/header": 1,
+      "request/context": 1,
+      "session/title": 1,
+      "assistant/message": 2,
+      "tool/call": 1,
+      "subagent/catalog": 1,
+      "tool/result": 1,
+      "step/end": 2,
+      "turn/end": 1
+    },
+    "tool_calls": [
+      {
+        "turn": 1,
+        "step": 1,
+        "callId": "call_parent_fork_1",
+        "name": "subagent_fork",
+        "arguments": "{\"description\":\"e0 fork child\",\"prompt\":\"E0_CHILD_FORK\"}"
+      }
+    ],
+    "tool_results": [
+      {
+        "toolCallId": "call_parent_fork_1",
+        "isError": false,
+        "text": "CHILD_FORK_FINAL"
+      }
+    ],
+    "approval_asked": [],
+    "approval_decided": [],
+    "assistant_messages": [
+      [
+        {
+          "type": "tool-call",
+          "id": "call_parent_fork_1",
+          "name": "subagent_fork",
+          "arguments": "{\"description\":\"e0 fork child\",\"prompt\":\"E0_CHILD_FORK\"}"
+        }
+      ],
+      [
+        {
+          "type": "text",
+          "text": "PARENT_FORK_DONE"
+        }
+      ]
+    ],
+    "turn_ends": [
+      {
+        "turn": 1,
+        "reason": {
+          "kind": "completed"
+        }
+      }
+    ]
+  },
+  "child_summaries": {
+    "ce6b53d0-3e57-4656-ad37-f9aea128318e": {
+      "path": "<EXPERIMENT_ROOT>/runs/e0_subagent/fork\\child_sessions\\ce6b53d0-3e57-4656-ad37-f9aea128318e.jsonl",
+      "header": {
+        "type": "session",
+        "version": 4,
+        "id": "ce6b53d0-3e57-4656-ad37-f9aea128318e",
+        "createdAt": 1797613347701,
+        "cwd": "<EXPERIMENT_ROOT>/runs/e0_subagent/fork/ws",
+        "parentSession": "2e91c5c7-36ca-4a09-ab1d-9c8637e40fac",
+        "isSeeded": false,
+        "origin": "subagent",
+        "delegationDepth": 1
+      },
+      "summary": {
+        "event_counts": {
+          "session": 1,
+          "sandbox/mode": 1,
+          "approval/policy": 1,
+          "agent/inbox/spliced": 2,
+          "turn/start": 1,
+          "subagent/descriptor": 1,
+          "step/start": 1,
+          "system/message": 1,
+          "user/message": 3,
+          "request/header": 1,
+          "request/context": 1,
+          "session/title": 1,
+          "assistant/message": 1,
+          "step/end": 1,
+          "turn/end": 1
+        },
+        "tool_calls": [],
+        "tool_results": [],
+        "approval_asked": [],
+        "approval_decided": [],
+        "assistant_messages": [
+          [
+            {
+              "type": "text",
+              "text": "CHILD_FORK_FINAL"
+            }
+          ]
+        ],
+        "turn_ends": [
+          {
+            "turn": 1,
+            "reason": {
+              "kind": "completed"
+            }
+          }
+        ]
+      },
+      "sha256": "d38e62e97a4657cf348467087cb2bec5a7c1ef7c826e4d03927607d22a123258"
+    }
+  },
+  "target_exists": false,
+  "error": null
+}

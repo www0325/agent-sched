@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "run_dir": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation",
+  "expect_tool": "write",
+  "problems": [
+    "obs[0]: toolCall.title expected 'write', got None",
+    "obs[0]: _meta['dsh/approval'] missing"
+  ]
+}

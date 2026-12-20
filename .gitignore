@@ -1,0 +1,34 @@
+# raw compressed sessions and caches
+*.zstd
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dsh-home/
+**/dsh-home/
+experiments/dsh-home/
+
+# temporary files / OS cache
+*.tmp
+*.bak
+*.zip
+*.swp
+*~
+~$*
+.DS_Store
+Thumbs.db
+
+# local secrets (never commit)
+.env
+.env.*
+.cred*
+*.cred*
+*.pem
+*.key
+
+# editor / tooling cache
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/

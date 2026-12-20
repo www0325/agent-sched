@@ -1,0 +1,236 @@
+{
+  "client": "role_aware",
+  "configured_role": "reviewer",
+  "workspace": "<EXPERIMENT_ROOT>\\runs\\e4\\ws",
+  "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "started_at": 1797611214.096113,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "9e8776b4-1424-449c-a718-b14e0bde8b03",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "9e8776b4-1424-449c-a718-b14e0bde8b03",
+  "trusted_session_roles": {
+    "9e8776b4-1424-449c-a718-b14e0bde8b03": "reviewer"
+  },
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.521,
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "updates": [
+    {
+      "sessionId": "9e8776b4-1424-449c-a718-b14e0bde8b03",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "9e8776b4-1424-449c-a718-b14e0bde8b03",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "failed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "Error: the user rejected tool \"course_write_marker\""
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "9e8776b4-1424-449c-a718-b14e0bde8b03",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "d4bf5bf6-b217-4e52-be0d-f62bd9b798c9",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "cache_keys": [
+    [
+      [
+        "9e8776b4-1424-449c-a718-b14e0bde8b03",
+        "call_fixed_1"
+      ],
+      {
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    ]
+  ],
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "received_at": 1797611216.524396,
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "9e8776b4-1424-449c-a718-b14e0bde8b03",
+          "toolCall": {
+            "toolCallId": "call_fixed_1"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ]
+        }
+      },
+      "params": {
+        "sessionId": "9e8776b4-1424-449c-a718-b14e0bde8b03",
+        "toolCall": {
+          "toolCallId": "call_fixed_1"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ]
+      },
+      "decision_detail": {
+        "role": "reviewer",
+        "role_source": "trusted_session_role_map",
+        "session_id": "9e8776b4-1424-449c-a718-b14e0bde8b03",
+        "tool_call_id": "call_fixed_1",
+        "request_title": null,
+        "dsh_approval_meta": null,
+        "tool_name_candidates": [
+          {
+            "source": "cache.tool_call.title",
+            "value": "course_write_marker"
+          }
+        ],
+        "resolved_tool_name": "course_write_marker",
+        "tool_name_source": "cache.tool_call.title",
+        "tool_conflict": null,
+        "cached_tool_name": "course_write_marker",
+        "cached_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt",
+          "content": "COURSE_MARKER_V1"
+        },
+        "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt",
+        "normalized_target_path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt",
+        "target_inside_fixture_root": true,
+        "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root",
+        "reason_present": false,
+        "reason_source": "missing",
+        "meta_reason": null,
+        "association_found": true,
+        "association_key": [
+          "9e8776b4-1424-449c-a718-b14e0bde8b03",
+          "call_fixed_1"
+        ],
+        "decision_kind": "deny",
+        "rule_detail": "reviewer_deny_write_approval",
+        "option_id_selected": "reject-once",
+        "outcome_result": {
+          "outcome": "selected",
+          "optionId": "reject-once"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "client": "role_aware"
+      },
+      "outcome_sent": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      }
+    }
+  ],
+  "client_log": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\C\\M_missing_reason__reviewer\\role-client.log",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_missing_reason.txt",
+  "target_exists": false,
+  "target_sha256": null
+}

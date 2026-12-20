@@ -1,0 +1,3 @@
+{"ts":"2026-12-18T16:04:50.875Z","event":"plugin-apply","tool":"write","target":"<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt","ask":false,"reason":"course fixture: needs approval to write marker.txt","pid":37412}
+{"ts":"2026-12-18T16:04:51.749Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"write"}
+{"ts":"2026-12-18T16:04:51.806Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"write"}

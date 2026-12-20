@@ -1,0 +1,29 @@
+{
+  "scenario": "control_allow_then_forbid",
+  "group": "prepatch",
+  "session_id": "3640b2c2-ee07-4488-98d7-7ddfbca459e6",
+  "turn_count": 2,
+  "turn_stop_reasons": [
+    "end_turn",
+    "end_turn"
+  ],
+  "permission_request_count": 1,
+  "decisions": [
+    {
+      "rule_detail": "missing_authorization_context",
+      "decision_kind": "deny",
+      "option_id_selected": "reject-once",
+      "resolved_tool_name": "course_write_marker",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+      "reason_present": false,
+      "reason_source": "missing",
+      "reason_classified_state": "missing",
+      "association_found": true,
+      "meta_reason": null
+    }
+  ],
+  "target_exists": false,
+  "target_sha256": null,
+  "error": null,
+  "dsh_exit_code": 0
+}

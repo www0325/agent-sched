@@ -1,0 +1,63 @@
+{
+  "session_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_no_callid\\session.jsonl",
+  "sha256": "729f6381035fdd2787693c856ee661344029dd98df11e2f5b8dbefdafb7d0959",
+  "event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609938094,
+      "data": {
+        "id": "28eda9e3-55e7-4c2f-9787-73f150e5750e",
+        "toolName": "course_ask_no_callid",
+        "reason": "missing callId fixture reason"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609938095,
+      "data": {
+        "id": "28eda9e3-55e7-4c2f-9787-73f150e5750e",
+        "outcome": "unavailable"
+      }
+    }
+  ],
+  "tool_result_summary": [
+    {
+      "callId": "call_fixed_1",
+      "isError": false,
+      "text": "course_ask_no_callid outcome=unavailable written=false"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ]
+}

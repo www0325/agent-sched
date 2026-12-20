@@ -1,0 +1,236 @@
+{
+  "client": "role_aware",
+  "configured_role": "reviewer",
+  "workspace": "<EXPERIMENT_ROOT>\\runs\\e4\\ws",
+  "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "started_at": 1797611219.5501165,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+  "trusted_session_roles": {
+    "67cf275e-be29-4b24-8ed4-b95ba000995f": "reviewer"
+  },
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.829,
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "updates": [
+    {
+      "sessionId": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_unknown_write",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "failed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "Error: the user rejected tool \"course_unknown_write\""
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "77329d8f-2a8e-4735-9daa-f9c2c1ffde59",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "cache_keys": [
+    [
+      [
+        "67cf275e-be29-4b24-8ed4-b95ba000995f",
+        "call_fixed_1"
+      ],
+      {
+        "title": "course_unknown_write",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    ]
+  ],
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "received_at": 1797611222.2753878,
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+          "toolCall": {
+            "toolCallId": "call_fixed_1"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ]
+        }
+      },
+      "params": {
+        "sessionId": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+        "toolCall": {
+          "toolCallId": "call_fixed_1"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ]
+      },
+      "decision_detail": {
+        "role": "reviewer",
+        "role_source": "trusted_session_role_map",
+        "session_id": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+        "tool_call_id": "call_fixed_1",
+        "request_title": null,
+        "dsh_approval_meta": null,
+        "tool_name_candidates": [
+          {
+            "source": "cache.tool_call.title",
+            "value": "course_unknown_write"
+          }
+        ],
+        "resolved_tool_name": "course_unknown_write",
+        "tool_name_source": "cache.tool_call.title",
+        "tool_conflict": null,
+        "cached_tool_name": "course_unknown_write",
+        "cached_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+          "content": "COURSE_MARKER_V1"
+        },
+        "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+        "normalized_target_path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+        "target_inside_fixture_root": true,
+        "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root",
+        "reason_present": false,
+        "reason_source": "missing",
+        "meta_reason": null,
+        "association_found": true,
+        "association_key": [
+          "67cf275e-be29-4b24-8ed4-b95ba000995f",
+          "call_fixed_1"
+        ],
+        "decision_kind": "deny",
+        "rule_detail": "reviewer_deny_write_approval",
+        "option_id_selected": "reject-once",
+        "outcome_result": {
+          "outcome": "selected",
+          "optionId": "reject-once"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ],
+        "client": "role_aware"
+      },
+      "outcome_sent": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      }
+    }
+  ],
+  "client_log": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\C\\U_unknown_tool__reviewer\\role-client.log",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+  "target_exists": false,
+  "target_sha256": null
+}

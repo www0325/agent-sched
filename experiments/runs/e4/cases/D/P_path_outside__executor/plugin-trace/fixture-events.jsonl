@@ -1,0 +1,4 @@
+{"ts":"2026-12-18T16:27:44.717Z","event":"plugin-apply","tool":"course_write_marker","target":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\..\\outside\\escape_marker.txt","ask":true,"reason":"E4 fixture reason: write marker","pid":47132}
+{"ts":"2026-12-18T16:27:45.620Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:27:45.625Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":"E4 fixture reason: write marker","omitReason":false}
+{"ts":"2026-12-18T16:27:45.662Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"course_write_marker"}

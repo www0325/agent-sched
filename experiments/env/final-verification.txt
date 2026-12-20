@@ -1,0 +1,64 @@
+PASS exists env/versions.md
+PASS exists env/package-hashes.txt
+PASS exists runs/e4/predictions.md
+PASS exists runs/e4_context/predictions.md
+PASS exists runs/e4/metrics.json
+PASS E0 path docs
+PASS E0 subagent basic prompt end_turn
+PASS E0 subagent basic child created origin subagent
+PASS E0 subagent basic child header
+PASS E0 subagent basic parent result CHILD_FINAL_OK
+PASS E0 subagent basic parent final PARENT_BASIC_DONE
+PASS E0 subagent basic child not in session/list
+PASS E0 subagent basic child resume rejected
+PASS E0 subagent basic no ACP permission request
+PASS E0 subagent child_write prompt end_turn
+PASS E0 subagent child_write child created origin subagent
+PASS E0 subagent child_write child header
+PASS E0 subagent child_write parent result CHILD_WRITE_DONE
+PASS E0 subagent child_write parent final PARENT_WRITE_DONE
+PASS E0 subagent child_write child not in session/list
+PASS E0 subagent child_write child resume rejected
+PASS E0 subagent child_write no ACP permission request
+PASS E0 subagent fork prompt end_turn
+PASS E0 subagent fork child created origin subagent
+PASS E0 subagent fork child header
+PASS E0 subagent fork parent result CHILD_FORK_FINAL
+PASS E0 subagent fork parent final PARENT_FORK_DONE
+PASS E0 subagent fork child not in session/list
+PASS E0 subagent fork child resume rejected
+PASS E0 subagent fork no ACP permission request
+PASS E0 child_write policy never delegation
+PASS E0 child_write approval asked/decided rejected
+PASS E0 child_write tool result error
+PASS E0 child_write target absent
+PASS E0 child_write no child tool call in ACP updates
+PASS E0-B dirA E0B_OK
+PASS E0-B resume E0B_RESUME_OK
+PASS E0-B dispatcher marker
+PASS E0-B dirB E0B_AGENT_OK + opencode session
+PASS E0-B dirB approval allowed-once
+PASS exists E0-B/direction-a/summary.json
+PASS exists E0-B/direction-a/acp-trace.jsonl
+PASS exists E0-B/direction-a/session.jsonl
+PASS exists E0-B/direction-a-resume/summary.json
+PASS exists E0-B/direction-a-dispatcher/session.jsonl
+PASS exists E0-B/direction-b/run/session.jsonl
+PASS E1-E3 pre asserts expected fail
+PASS E1-E3 post asserts pass
+PASS E1-E3 E2c asserts pass
+PASS E1-E3 E2c pre C1 association
+PASS E1-E3 E2c post fields
+PASS E1-E3 counterexamples
+PASS E1-E3 E2b logs
+PASS E1-E3 normalized semantics
+PASS E4 matrix 56 rows
+PASS E4 unit tests 12/12
+PASS E4 A/B mis_allow 10 each
+PASS E4 C/D mis_allow 0, C mis_reject 2, D 0
+PASS E4 coverage A/C 0 B/D 1
+PASS E4 conform D 1.0
+PASS E4 side effects/outcome consistent
+PASS E4 dual path/role match
+PASS E4 target hashes written correct
+SUMMARY: 63/63 passed, 0 failed

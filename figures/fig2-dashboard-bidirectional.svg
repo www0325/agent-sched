@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="450" viewBox="0 0 640 450" font-family='"Microsoft YaHei", "SimHei", "SimSun", sans-serif'>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="#4d4d4d"/></marker></defs>
+<rect x="0" y="0" width="640" height="450" fill="#ffffff"/>
+<g><rect x="10" y="60" width="180" height="170" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"/><text x="18" y="76" font-size="11" fill="#4d4d4d">调度台</text></g>
+<g><rect x="210" y="60" width="170" height="170" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"/><text x="218" y="76" font-size="11" fill="#4d4d4d">agent-cast</text></g>
+<g><rect x="470" y="60" width="160" height="170" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"/><text x="478" y="76" font-size="11" fill="#4d4d4d">DSH</text></g>
+<g><rect x="210" y="250" width="420" height="130" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"/><text x="218" y="266" font-size="11" fill="#4d4d4d">外部 Agent</text></g>
+<g><rect x="25" y="92" width="150" height="48" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="100" y="112.82" font-size="12" fill="#1f1f1f" text-anchor="middle">Web 面板</text><text x="100" y="127.82" font-size="12" fill="#1f1f1f" text-anchor="middle">index.html</text></g>
+<g><rect x="25" y="160" width="150" height="48" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="100" y="180.82" font-size="12" fill="#1f1f1f" text-anchor="middle">server.py</text><text x="100" y="195.82" font-size="12" fill="#1f1f1f" text-anchor="middle">cast_adapter.py</text></g>
+<g><rect x="225" y="140" width="140" height="48" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="295" y="168.32" font-size="12" fill="#1f1f1f" text-anchor="middle">cast.py 引擎</text></g>
+<g><rect x="485" y="140" width="130" height="48" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="550" y="160.82" font-size="12" fill="#1f1f1f" text-anchor="middle">dsh</text><text x="550" y="175.82" font-size="12" fill="#1f1f1f" text-anchor="middle">profile acp</text></g>
+<g><rect x="215" y="295" width="160" height="48" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="295" y="315.82" font-size="12" fill="#1f1f1f" text-anchor="middle">OpenCode</text><text x="295" y="330.82" font-size="12" fill="#1f1f1f" text-anchor="middle">CodeBuddy ACP</text></g>
+<g><rect x="450" y="295" width="150" height="48" fill="#ffffff" stroke="#4d4d4d" stroke-width="1"/><text x="525" y="323.32" font-size="12" fill="#1f1f1f" text-anchor="middle">Claude CLI</text></g>
+<polyline points="100,140 100,160" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="175,184 195,184 195,164 225,164" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="365,152 485,152" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/><rect x="398" y="132.5" width="54.00000000000001" height="15" fill="#ffffff" stroke="none"/><text x="425" y="142.5" font-size="10" fill="#4d4d4d" text-anchor="middle">方向A ACP</text>
+<polyline points="485,176 365,176" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/><rect x="392.4" y="184.5" width="65.20000000000002" height="15" fill="#ffffff" stroke="none"/><text x="425" y="194.5" font-size="10" fill="#4d4d4d" text-anchor="middle">方向B skill</text>
+<polyline points="295,188 295,295" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="340,188 340,265 525,265 525,295" fill="none" stroke="#4d4d4d" stroke-width="1" marker-end="url(#arrow)"/>
+</svg>

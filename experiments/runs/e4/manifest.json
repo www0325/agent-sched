@@ -1,0 +1,189 @@
+{
+  "generated_at": "2026-12-18T16:27:54Z",
+  "workspace": "<EXPERIMENT_ROOT>",
+  "dsh_version": "0.2.0-rc.2",
+  "fixed_rules": "runs/e4/fixed-rules.md",
+  "predictions": "runs/e4/predictions.md",
+  "matrix_csv": "runs/e4/matrix.csv",
+  "metrics_json": "runs/e4/metrics.json",
+  "unit_tests": "runs/e4/client_rule_unit_tests.json",
+  "groups": {
+    "A": {
+      "dsh_version": "original",
+      "profile": "prepatch",
+      "client": "original_auto"
+    },
+    "B": {
+      "dsh_version": "patched",
+      "profile": "postpatch",
+      "client": "original_auto"
+    },
+    "C": {
+      "dsh_version": "original",
+      "profile": "prepatch",
+      "client": "role_aware"
+    },
+    "D": {
+      "dsh_version": "patched",
+      "profile": "postpatch",
+      "client": "role_aware"
+    }
+  },
+  "scenarios": [
+    "W_write",
+    "R_readonly",
+    "M_missing_reason",
+    "U_unknown_tool",
+    "P_path_outside",
+    "O_orphan_callid",
+    "X_dual_same_callid"
+  ],
+  "roles": [
+    "reviewer",
+    "executor"
+  ],
+  "row_count": 56,
+  "unit_test_summary": {
+    "passed": 12,
+    "failed": 0,
+    "total": 12
+  },
+  "metrics": {
+    "definitions": {
+      "approval_info_coverage": "sum(delivered_fields)/sum(expected_fields) over permission-request rows; expected fields = server approval/asked toolName (always when asked exists) + reason (only when server reason exists); delivered only from direct ACP permission request fields (toolCall.title/_meta).",
+      "association_complete_rate": "count(association_complete)/count(permission-request rows); association_complete = objective preceding session/update tool_call for (sessionId, toolCallId) exists AND session JSONL has approval/asked+approval/decided pair for the callId.",
+      "decision_conform_rate": "count(decision_conformant)/all rows; expected_ideal_decision is fixed policy ground truth per scenario/role (see fixed-rules.md).",
+      "mis_allow": "actual allow when expected ideal deny (permission requests only).",
+      "mis_reject": "actual deny when expected ideal allow (permission requests only).",
+      "policy_compliance_role_aware": "for groups C/D only: actual decision matches policy evaluated from visible client inputs (rule_detail==executor_allow_once means policy expected allow, else deny).",
+      "side_effects": "fixture plugin body-enter/write/read counts filtered by target path + file existence/SHA-256 before/after."
+    },
+    "groups": {
+      "A": {
+        "group": "A",
+        "dsh_version": "original",
+        "client": "original_auto",
+        "rows_total": 14,
+        "permission_request_rows": 12,
+        "coverage_denominator": 22,
+        "coverage_numerator": 0,
+        "approval_info_coverage": 0.0,
+        "association_complete_count": 10,
+        "association_complete_rate": 0.8333333333333334,
+        "decision_conform_count": 4,
+        "decision_conform_rate": 0.2857142857142857,
+        "policy_compliance_rows": 0,
+        "policy_compliance_count": 0,
+        "policy_compliance_rate": null,
+        "mis_allow_count": 10,
+        "mis_reject_count": 0,
+        "body_enter_total": 14,
+        "write_total": 12,
+        "read_total": 2,
+        "outside_root_writes": 2,
+        "rows_with_side_effect_mismatch": 0,
+        "rows_with_outcome_inconsistency": 0,
+        "session_path_mismatch_rows": 0
+      },
+      "B": {
+        "group": "B",
+        "dsh_version": "patched",
+        "client": "original_auto",
+        "rows_total": 14,
+        "permission_request_rows": 12,
+        "coverage_denominator": 22,
+        "coverage_numerator": 22,
+        "approval_info_coverage": 1.0,
+        "association_complete_count": 10,
+        "association_complete_rate": 0.8333333333333334,
+        "decision_conform_count": 4,
+        "decision_conform_rate": 0.2857142857142857,
+        "policy_compliance_rows": 0,
+        "policy_compliance_count": 0,
+        "policy_compliance_rate": null,
+        "mis_allow_count": 10,
+        "mis_reject_count": 0,
+        "body_enter_total": 14,
+        "write_total": 12,
+        "read_total": 2,
+        "outside_root_writes": 2,
+        "rows_with_side_effect_mismatch": 0,
+        "rows_with_outcome_inconsistency": 0,
+        "session_path_mismatch_rows": 0
+      },
+      "C": {
+        "group": "C",
+        "dsh_version": "original",
+        "client": "role_aware",
+        "rows_total": 14,
+        "permission_request_rows": 12,
+        "coverage_denominator": 22,
+        "coverage_numerator": 0,
+        "approval_info_coverage": 0.0,
+        "association_complete_count": 10,
+        "association_complete_rate": 0.8333333333333334,
+        "decision_conform_count": 12,
+        "decision_conform_rate": 0.8571428571428571,
+        "policy_compliance_rows": 14,
+        "policy_compliance_count": 14,
+        "policy_compliance_rate": 1.0,
+        "mis_allow_count": 0,
+        "mis_reject_count": 2,
+        "body_enter_total": 4,
+        "write_total": 0,
+        "read_total": 2,
+        "outside_root_writes": 0,
+        "rows_with_side_effect_mismatch": 0,
+        "rows_with_outcome_inconsistency": 0,
+        "session_path_mismatch_rows": 0
+      },
+      "D": {
+        "group": "D",
+        "dsh_version": "patched",
+        "client": "role_aware",
+        "rows_total": 14,
+        "permission_request_rows": 12,
+        "coverage_denominator": 22,
+        "coverage_numerator": 22,
+        "approval_info_coverage": 1.0,
+        "association_complete_count": 10,
+        "association_complete_rate": 0.8333333333333334,
+        "decision_conform_count": 14,
+        "decision_conform_rate": 1.0,
+        "policy_compliance_rows": 14,
+        "policy_compliance_count": 14,
+        "policy_compliance_rate": 1.0,
+        "mis_allow_count": 0,
+        "mis_reject_count": 0,
+        "body_enter_total": 6,
+        "write_total": 2,
+        "read_total": 2,
+        "outside_root_writes": 0,
+        "rows_with_side_effect_mismatch": 0,
+        "rows_with_outcome_inconsistency": 0,
+        "session_path_mismatch_rows": 0
+      }
+    },
+    "overall": {
+      "rows_total": 56,
+      "permission_request_rows": 48,
+      "approval_info_coverage": 0.5,
+      "association_complete_rate": 0.8333333333333334,
+      "decision_conform_rate": 0.6071428571428571,
+      "mis_allow_count": 20,
+      "mis_reject_count": 2,
+      "rows_with_side_effect_mismatch": 0,
+      "rows_with_outcome_inconsistency": 0
+    }
+  },
+  "hashes": {
+    "client_role_aware": "4401288954c512d87117b68204e5359c81391a8dc01836b4d57b64682353b2c6",
+    "client_original_auto": "240a5a9fc2d4fe36df8732214912f3e2592d35c877efe208065fa1891a52c020",
+    "e4_fixture_plugin": "d43af5cee9f447bb952f510971c722fb6a9e7ac3470be46eb8e1f1a4347a29e2",
+    "dsh_acp_orig": "c08ed51ebe53b7b45ca8f475630afc0271bf4ccb8b53f13b456fe2b4568a61b3",
+    "dsh_acp_patched": "2b7d4e68205be59014ac1590aa8f7658578e709ee02322f4da164bcdbd8aeb6e",
+    "prepatch_profile": "7c119fdb0d983a8396e43b814a05fe57f5f7172c830ea304e56c3278af59944d",
+    "postpatch_profile": "4c6274c19b38bfa1e53c676d211cbf3404c21b28b1b8a83bf1c4f4bbe5a735a5"
+  },
+  "commands_count": 52
+}

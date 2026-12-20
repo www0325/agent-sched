@@ -1,0 +1,5 @@
+{"ts":"2026-12-18T16:05:37.169Z","event":"plugin-apply","tool":"course_ask_no_callid","target":"<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_no_callid\\ws\\no_callid.txt","ask":false,"reason":"missing callId fixture reason","pid":36196}
+{"ts":"2026-12-18T16:05:38.086Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"course_ask_no_callid"}
+{"ts":"2026-12-18T16:05:38.093Z","event":"body-enter","tool":"course_ask_no_callid","callId":"call_fixed_1"}
+{"ts":"2026-12-18T16:05:38.096Z","event":"no-callid-approval-outcome","outcome":"unavailable"}
+{"ts":"2026-12-18T16:05:38.124Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"course_ask_no_callid"}

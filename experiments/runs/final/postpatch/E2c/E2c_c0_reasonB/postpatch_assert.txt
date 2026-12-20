@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "run_dir": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonB",
+  "expect_tool": "course_write_marker",
+  "observation_count": 1
+}

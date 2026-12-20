@@ -1,0 +1,13 @@
+0a85203e3e907dd2e3bec34324a2494758ca6cdee234b07090a7c8df0b11acac *<NODE_HOME>/node_modules/@deepseek-ai/dsh/package.json
+c08ed51ebe53b7b45ca8f475630afc0271bf4ccb8b53f13b456fe2b4568a61b3 *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-acp/lib/index.js
+6a5ad1ba3c3dc3abbbae52e6c8c4463970ee0c1c8988cebb0d5cf2acd17ee90b *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-user-approval/lib/index.js
+40f47709337c3c205d4e09e647f8588f4977e66f6d52f019b3cc7ef81159d84f *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-tools/lib/index.js
+b56373befbfcfe281c17c8892e9a4b2cdcb96851290b3ed0ff56b08915e2f743 *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-sandbox/lib/index.js
+0845707017acc2b4a8a75eab2244fa3fd88587b8094ab32014321dce7ca1e31b *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-session-persistence-jsonl/lib/index.js
+75b50b1c9452a6aeb10d1c859e3f45b05e062ea1fad6ed3bcd9577f2bc912541 *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-subagent/lib/index.js
+26a1e804aab4c6f9cb53a670c63b817fc8d9409569e6d68eda6fda33b966a840 *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-tool-subagent/lib/index.js
+9c2be64f46a193eff3cca190c26e697e8e8eee25c9b40149dfdb56f8142c252d *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-base/cordis.patch.yml
+3c559e8860348f1a878637a740bb11f80863f8e97b895060badda962a8a127fd *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-acp-app/cordis.patch.yml
+66742231de99695b98400cdbc7bcf47b8ef2bf24600cf86f66bb35591981427f *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-tool-fs/lib/index.js
+1a49cd8de831423a4ae0a2c57a4674a64cec538f64ae603aaa2c388d78aec790 *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-tool-pwsh/lib/index.js
+89bbcd7a71a3cd6e94b7096ef1f239dda62b5fb8aef840d3475af3fbfff3a955 *<NODE_HOME>/node_modules/@deepseek-ai/dsh/node_modules/@agentclientprotocol/sdk/package.json

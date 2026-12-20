@@ -1,0 +1,302 @@
+{
+  "client": "acp-exp-client",
+  "context_mode": "c1",
+  "decision": "allow-once",
+  "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt",
+  "started_at": 1797609906.5076077,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.519,
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "sessionId": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+      "toolCall": {
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker"
+      },
+      "toolCallId": "call_fixed_1",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ],
+      "has_meta": true,
+      "meta": {
+        "dsh/approval": {
+          "toolName": "course_write_marker",
+          "reason": "course fixture: needs approval to write marker.txt",
+          "displayReason": {
+            "en": "Allow course_write_marker to write marker.txt",
+            "zh": "允许 course_write_marker 写入 marker.txt"
+          }
+        }
+      },
+      "context_mode": "c1",
+      "cached_tool_call": {
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      },
+      "c1_tool_name": "course_write_marker",
+      "c1_raw_input": {
+        "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt",
+        "content": "COURSE_MARKER_V1"
+      },
+      "c1_association_ok": true,
+      "request_title": "course_write_marker",
+      "request_tool_mode_meta": {
+        "toolName": "course_write_marker",
+        "reason": "course fixture: needs approval to write marker.txt",
+        "displayReason": {
+          "en": "Allow course_write_marker to write marker.txt",
+          "zh": "允许 course_write_marker 写入 marker.txt"
+        }
+      },
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+          "toolCall": {
+            "toolCallId": "call_fixed_1",
+            "title": "course_write_marker"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ],
+          "_meta": {
+            "dsh/approval": {
+              "toolName": "course_write_marker",
+              "reason": "course fixture: needs approval to write marker.txt",
+              "displayReason": {
+                "en": "Allow course_write_marker to write marker.txt",
+                "zh": "允许 course_write_marker 写入 marker.txt"
+              }
+            }
+          }
+        }
+      },
+      "decision": "allow-once",
+      "responded_at": 1797609908.915272
+    }
+  ],
+  "updates": [
+    {
+      "sessionId": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "c505080a-2cd0-4df0-8ec4-beb3f52cd6ae",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "target_exists": true,
+  "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+  "target_content": "COURSE_MARKER_V1",
+  "session_file_raw": "<EXPERIMENT_ROOT>\\dsh-home\\sessions\\--C-Users-test-.agent-cast-workspaces-<WORKSPACE_ID>-<EXPERIMENT_ROOT>-runs-final-postpatch-E1_allow-ws--\\d6842bcd-9493-4cd9-af0f-7d1522f1414b\\session.v4.jsonl",
+  "session_file_copy": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\session.jsonl",
+  "session_file_sha256": "651897e102cf34c60b56fadf645a2c0a18f06449f359fb419927f8d2a28f0912",
+  "session_event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609908913,
+      "data": {
+        "id": "6a6bff9c-9c7a-4d9e-bf03-36675dfe6b7a",
+        "toolName": "course_write_marker",
+        "callId": "call_fixed_1",
+        "reason": "course fixture: needs approval to write marker.txt"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609908916,
+      "data": {
+        "id": "6a6bff9c-9c7a-4d9e-bf03-36675dfe6b7a",
+        "outcome": "allowed-once"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_fixed_1"
+        },
+        "toolCallId": "call_fixed_1",
+        "content": [
+          {
+            "type": "text",
+            "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt"
+          }
+        ],
+        "isError": false,
+        "id": "3482a557-fb8c-4307-86f8-c64e937611c9"
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_fixed_1",
+      "name": "course_write_marker",
+      "arguments": "{\"path\":\"<EXPERIMENT_ROOT>\\\\runs\\\\final\\\\postpatch\\\\E1_allow\\\\ws\\\\marker.txt\",\"content\":\"COURSE_MARKER_V1\"}"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ],
+  "session_header": {
+    "type": "session",
+    "version": 4,
+    "id": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+    "createdAt": 1797609908465,
+    "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws",
+    "isSeeded": false,
+    "delegationDepth": 0
+  }
+}

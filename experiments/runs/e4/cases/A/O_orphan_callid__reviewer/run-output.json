@@ -1,0 +1,25 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\A\\O_orphan_callid__reviewer",
+  "client": "original_auto",
+  "role": "reviewer",
+  "session_id": "2f13d701-7310-4fb6-a51b-50c95e1236c8",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "decisions": [
+    {
+      "rule_detail": "original_auto_allow_first_allow_option",
+      "decision_kind": "allow",
+      "option_id_selected": "allow-once",
+      "resolved_tool_name": null,
+      "target_path_raw": null,
+      "reason_present": false,
+      "association_found": false
+    }
+  ],
+  "target_exists": true,
+  "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+  "error": null,
+  "dsh_exit_code": 0
+}

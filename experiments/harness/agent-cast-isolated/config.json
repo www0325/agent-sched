@@ -1,0 +1,15 @@
+{
+  "members": {
+    "dsh": {
+      "kind": "acp",
+      "cmd": ["<NODE_HOME>\\dsh.CMD", "--profile", "acp"],
+      "label": "DeepSeek Harness（深度求索）",
+      "short": "DeepSeek Harness",
+      "model": "mock-fixed"
+    }
+  },
+  "tested": {
+    "dsh": {"at": "2026-12-18", "answers": true, "writes": true}
+  },
+  "scenes": {}
+}

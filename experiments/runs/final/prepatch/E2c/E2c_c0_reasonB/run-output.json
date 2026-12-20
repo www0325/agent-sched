@@ -1,0 +1,37 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c/E2c_c0_reasonB",
+  "session_id": "b59d42f4-2373-4c6e-8328-6fa685f62103",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "toolCallId": "call_fixed_1",
+      "request_title": null,
+      "request_tool_mode_meta": null,
+      "has_meta": false,
+      "meta": null,
+      "c1_tool_name": null,
+      "c1_raw_input": null,
+      "c1_association_ok": false,
+      "decision": "allow-once",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ]
+    }
+  ],
+  "target_exists": true,
+  "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+  "error": null,
+  "dsh_exit_code": 0
+}

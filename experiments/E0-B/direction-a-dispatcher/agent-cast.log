@@ -1,0 +1,1 @@
+[可选] {"mode": [], "model": ["[\"deepseek-official\",\"deepseek-v4-flash\"]", "[\"deepseek-official\",\"deepseek-flash\"]", "[\"deepseek-official\",\"deepseek-v4-pro\"]"], "effort": ["off", "low", "high", "max"]}

@@ -1,0 +1,3 @@
+[cast] 已交给 dsh（exp-read，只看不改，模型 它的默认，深度 默认），进度日志：<TEMP>\cast-exp-read.cd9r4i7j.log
+[cast] dsh 答完了，用了 0 分 3 秒
+[cast] 追问或复核请用 --resume dsh:49fccec7-2aff-4ae5-96b8-6dcc18c3d2e5（无需再加 --to）

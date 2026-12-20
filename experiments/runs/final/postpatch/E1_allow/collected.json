@@ -1,0 +1,64 @@
+{
+  "session_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\session.jsonl",
+  "sha256": "651897e102cf34c60b56fadf645a2c0a18f06449f359fb419927f8d2a28f0912",
+  "event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609908913,
+      "data": {
+        "id": "6a6bff9c-9c7a-4d9e-bf03-36675dfe6b7a",
+        "toolName": "course_write_marker",
+        "callId": "call_fixed_1",
+        "reason": "course fixture: needs approval to write marker.txt"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609908916,
+      "data": {
+        "id": "6a6bff9c-9c7a-4d9e-bf03-36675dfe6b7a",
+        "outcome": "allowed-once"
+      }
+    }
+  ],
+  "tool_result_summary": [
+    {
+      "callId": "call_fixed_1",
+      "isError": false,
+      "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ]
+}

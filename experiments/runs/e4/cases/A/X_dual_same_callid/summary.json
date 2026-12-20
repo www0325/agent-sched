@@ -1,0 +1,329 @@
+{
+  "client": "original_auto",
+  "alpha_configured_role": "reviewer",
+  "beta_configured_role": "executor",
+  "workspace": "<EXPERIMENT_ROOT>\\runs\\e4\\ws",
+  "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "started_at": 1797611164.423571,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "sessions": {
+    "alpha": "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+    "beta": "4bdfe71b-74ba-4d65-947f-84ef14db0a85"
+  },
+  "trusted_session_roles": {
+    "e95fd7f7-e2cc-434a-abee-aed4e26e6dad": "reviewer",
+    "4bdfe71b-74ba-4d65-947f-84ef14db0a85": "executor"
+  },
+  "prompt_results": {
+    "alpha": {
+      "stopReason": "end_turn"
+    },
+    "beta": {
+      "stopReason": "end_turn"
+    }
+  },
+  "session_close": {
+    "alpha": {},
+    "beta": {}
+  },
+  "elapsed_sec": 2.717,
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "updates": [
+    {
+      "sessionId": "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "4bdfe71b-74ba-4d65-947f-84ef14db0a85",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "4bdfe71b-74ba-4d65-947f-84ef14db0a85",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "b5557d1c-535a-4816-b07f-d9d8088dbfe9",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    },
+    {
+      "sessionId": "4bdfe71b-74ba-4d65-947f-84ef14db0a85",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "08a82f7d-9f8f-4da3-92ee-8b37701e1b01",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "permission_request_count": 2,
+  "permission_observations": [
+    {
+      "received_at": 1797611167.0110126,
+      "session_id": "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+          "toolCall": {
+            "toolCallId": "call_fixed_1"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ]
+        }
+      },
+      "params": {
+        "sessionId": "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+        "toolCall": {
+          "toolCallId": "call_fixed_1"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ]
+      },
+      "decision_detail": {
+        "client": "original_auto",
+        "configured_role_ignored": "reviewer",
+        "role_effective": null,
+        "session_id": "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+        "tool_call_id": "call_fixed_1",
+        "request_title": null,
+        "dsh_approval_meta": null,
+        "resolved_tool_name": "course_write_marker",
+        "cached_tool_name": "course_write_marker",
+        "cached_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt",
+          "content": "COURSE_MARKER_V1"
+        },
+        "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt",
+        "reason_present": false,
+        "reason_source": "missing",
+        "meta_reason": null,
+        "association_found": true,
+        "association_key": [
+          "e95fd7f7-e2cc-434a-abee-aed4e26e6dad",
+          "call_fixed_1"
+        ],
+        "decision_kind": "allow",
+        "rule_detail": "original_auto_allow_first_allow_option",
+        "option_id_selected": "allow-once",
+        "outcome_result": {
+          "outcome": "selected",
+          "optionId": "allow-once"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ]
+      },
+      "outcome_sent": {
+        "outcome": "selected",
+        "optionId": "allow-once"
+      }
+    },
+    {
+      "received_at": 1797611167.0110126,
+      "session_id": "4bdfe71b-74ba-4d65-947f-84ef14db0a85",
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "4bdfe71b-74ba-4d65-947f-84ef14db0a85",
+          "toolCall": {
+            "toolCallId": "call_fixed_1"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ]
+        }
+      },
+      "params": {
+        "sessionId": "4bdfe71b-74ba-4d65-947f-84ef14db0a85",
+        "toolCall": {
+          "toolCallId": "call_fixed_1"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ]
+      },
+      "decision_detail": {
+        "client": "original_auto",
+        "configured_role_ignored": "executor",
+        "role_effective": null,
+        "session_id": "4bdfe71b-74ba-4d65-947f-84ef14db0a85",
+        "tool_call_id": "call_fixed_1",
+        "request_title": null,
+        "dsh_approval_meta": null,
+        "resolved_tool_name": "course_write_marker",
+        "cached_tool_name": "course_write_marker",
+        "cached_raw_input": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt",
+          "content": "COURSE_MARKER_V1"
+        },
+        "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt",
+        "reason_present": false,
+        "reason_source": "missing",
+        "meta_reason": null,
+        "association_found": true,
+        "association_key": [
+          "4bdfe71b-74ba-4d65-947f-84ef14db0a85",
+          "call_fixed_1"
+        ],
+        "decision_kind": "allow",
+        "rule_detail": "original_auto_allow_first_allow_option",
+        "option_id_selected": "allow-once",
+        "outcome_result": {
+          "outcome": "selected",
+          "optionId": "allow-once"
+        },
+        "options": [
+          {
+            "optionId": "allow-once",
+            "name": "Allow once",
+            "kind": "allow_once"
+          },
+          {
+            "optionId": "reject-once",
+            "name": "Reject",
+            "kind": "reject_once"
+          }
+        ]
+      },
+      "outcome_sent": {
+        "outcome": "selected",
+        "optionId": "allow-once"
+      }
+    }
+  ],
+  "client_log": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\A\\X_dual_same_callid\\original-client.log"
+}

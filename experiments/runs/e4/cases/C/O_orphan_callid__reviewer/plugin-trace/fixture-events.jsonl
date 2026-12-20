@@ -1,0 +1,5 @@
+{"ts":"2026-12-18T16:27:12.180Z","event":"plugin-apply","tool":"course_approval_orphan","target":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_orphan.txt","ask":false,"reason":"E4 fixture reason: write marker","pid":20472}
+{"ts":"2026-12-18T16:27:13.091Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"course_approval_orphan"}
+{"ts":"2026-12-18T16:27:13.100Z","event":"body-enter","tool":"course_approval_orphan","callId":"call_fixed_1","args":{"path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_orphan.txt","content":"COURSE_MARKER_V1"}}
+{"ts":"2026-12-18T16:27:13.104Z","event":"orphan-approval-outcome","outcome":"rejected"}
+{"ts":"2026-12-18T16:27:13.131Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"course_approval_orphan"}

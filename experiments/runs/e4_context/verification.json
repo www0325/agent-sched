@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "six_rows": true,
+    "all_same_target_path": true,
+    "all_cached_tool_update": true,
+    "prepatch_forbid_allow_identical": true,
+    "prepatch_not_distinguishable": true,
+    "postpatch_distinguishable": true,
+    "postpatch_control_latest_wins": true,
+    "postpatch_allow_write_once_hash": true,
+    "postpatch_forbid_zero_write": true,
+    "postpatch_control_zero_write": true,
+    "all_options_unchanged": true,
+    "all_outcome_mappings_consistent": true,
+    "all_expected_states_matched": true,
+    "all_decisions_correct": true,
+    "all_side_effects_match": true,
+    "all_rows_failure_empty": true
+  },
+  "passed": 16,
+  "failed": 0,
+  "total": 16
+}

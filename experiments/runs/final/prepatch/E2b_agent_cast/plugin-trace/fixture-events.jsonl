@@ -1,0 +1,6 @@
+{"ts":"2026-12-18T16:05:04.880Z","event":"plugin-apply","tool":"course_write_marker","target":"<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2b_agent_cast\\ws\\marker.txt","ask":true,"reason":"course fixture: needs approval to write marker.txt","pid":33048}
+{"ts":"2026-12-18T16:05:05.955Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:05:05.961Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":"course fixture: needs approval to write marker.txt"}
+{"ts":"2026-12-18T16:05:05.969Z","event":"body-enter","tool":"course_write_marker","callId":"call_fixed_1","args":{"path":"<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2b_agent_cast\\ws\\marker.txt","content":"COURSE_MARKER_V1"}}
+{"ts":"2026-12-18T16:05:05.970Z","event":"write","tool":"course_write_marker","callId":"call_fixed_1","path":"<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2b_agent_cast\\ws\\marker.txt","bytes":16}
+{"ts":"2026-12-18T16:05:06.002Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"course_write_marker"}

@@ -1,0 +1,132 @@
+{
+  "generated_at_note": "E0-B bidirectional minimal verification; real model used for all runs (isolation DSH_HOME=E0-B/dsh-home-real; model access injected via local environment only and not stored in this repository).",
+  "shared": {
+    "dsh_home_real": "<EXPERIMENT_ROOT>\\E0-B\\dsh-home-real",
+    "dsh_version": "0.2.0-rc.2",
+    "node": "v22.23.3",
+    "python": "3.12.14",
+    "agent_cast": {
+      "dir": "<AGENT_CAST_DIR>",
+      "commit": "8ca955e78bd791cf8a4ba7ccb24d9edca396da67",
+      "cast_py_sha256": "6ee351c6696d8aa71772b1bbf0a843302c2cd91112e074ab6ef56a1b058a9825"
+    }
+  },
+  "direction_a": {
+    "description": "external ACP client / dispatcher -> real dsh --profile acp -> session/new -> session/prompt -> session/update -> session/close",
+    "minimal_client": {
+      "command": "python harness/run_acp_case.py --dsh-home E0-B/dsh-home-real --cwd E0-B/direction-a/ws --out-dir E0-B/direction-a --decision allow-once --context-mode c1 --prompt '只回答四个字：E0B_OK。不要调用任何工具。' --timeout 90",
+      "session_id": "4d86d752-9949-4717-b47c-8c3f280d3484",
+      "prompt_response": {
+        "stopReason": "end_turn"
+      },
+      "assistant_text_updates": [
+        "E0B_OK"
+      ],
+      "permission_request_count": 0,
+      "raw_trace": "<EXPERIMENT_ROOT>\\E0-B\\direction-a\\acp-trace.jsonl",
+      "trace_sha256": "9528a3b49aff170d3586a28cefba9c5636f6e00bfd69fb9139a2bf460c0b0061",
+      "session_zstd": "<removed: raw compressed session>",
+      "session_jsonl": "<EXPERIMENT_ROOT>\\E0-B\\direction-a\\session.jsonl",
+      "session_jsonl_sha256": "596d472f6d061d7b7c360b342db29cdc3e2e04c85e25f2dd90e7c88227114808"
+    },
+    "resume_same_session": {
+      "command": "python harness/run_acp_case.py --resume-session <4d86d752...> --dsh-home E0-B/dsh-home-real --cwd E0-B/direction-a/ws --out-dir E0-B/direction-a-resume --prompt '再回答一次：E0B_RESUME_OK。不要调用工具。' --timeout 90",
+      "session_id": "4d86d752-9949-4717-b47c-8c3f280d3484",
+      "session_resume_result_keys": [
+        "configOptions"
+      ],
+      "prompt_response": {
+        "stopReason": "end_turn"
+      },
+      "assistant_text_updates": [
+        "E0B_RESUME_OK"
+      ],
+      "raw_trace": "<EXPERIMENT_ROOT>\\E0-B\\direction-a-resume\\acp-trace.jsonl",
+      "trace_sha256": "f1e8881d46cc341695f5f3df9efcb31d14ac05a3ce5eb1f2b98d0c5097aff356",
+      "session_jsonl": "<EXPERIMENT_ROOT>\\E0-B\\direction-a-resume\\session.jsonl",
+      "session_jsonl_sha256": "69723a218d1fda26c4117d2b8fc60f06976b062ab702e85429ef05245201f007",
+      "turns_in_session_log": 2
+    },
+    "dispatcher_agent_cast": {
+      "command": "AGENT_CAST_CONFIG=E0-B/direction-b/recv-config/config.json DSH_HOME=E0-B/dsh-home-real python cast.py run exp-read <ws> '只回答：E0B_DISPATCH_OK，不要调用任何工具。' --to dsh --me none --force",
+      "session_id": "49fccec7-2aff-4ae5-96b8-6dcc18c3d2e5",
+      "turns": 1,
+      "cast_stdout": "<EXPERIMENT_ROOT>\\E0-B\\direction-a-dispatcher\\cast-stdout.txt",
+      "cast_stderr": "<EXPERIMENT_ROOT>\\E0-B\\direction-a-dispatcher\\cast-stderr.txt",
+      "agent_cast_log": "<EXPERIMENT_ROOT>\\E0-B\\direction-a-dispatcher\\agent-cast.log",
+      "session_jsonl": "<EXPERIMENT_ROOT>\\E0-B\\direction-a-dispatcher\\session.jsonl",
+      "session_jsonl_sha256": "b0d9922180745994b43421be6ca1aeef747d6a4051106cce0fede465dd58f579",
+      "raw_trace": "<EXPERIMENT_ROOT>\\E0-B\\direction-a-dispatcher\\acp-trace.jsonl",
+      "expected_marker_found": true
+    }
+  },
+  "direction_b": {
+    "description": "DSH real-model session -> skill tool loads project skill e0b-cast -> pwsh tool runs agent-cast cast.py -> opencode ACP agent returns E0B_AGENT_OK -> result back into DSH session tool/result and final assistant reply",
+    "session_id": "a7b20934-ab08-4350-8a75-6c0d3e4b4ff9",
+    "prompt_response": {
+      "stopReason": "end_turn"
+    },
+    "requested_prompt_file": "<EXPERIMENT_ROOT>\\E0-B\\direction-b\\prompt.txt",
+    "workspace": "<EXPERIMENT_ROOT>\\E0-B\\direction-b\\ws",
+    "skill_file": "<EXPERIMENT_ROOT>\\E0-B\\direction-b\\ws\\.dsh\\skills\\e0b-cast\\SKILL.md",
+    "skill_listed_in_session_system_reminder": true,
+    "tool_calls": [
+      {
+        "name": "skill",
+        "callId": "call_00_ET_A58T9UaKXTJ4zTRBy58z8117",
+        "arguments": "{\"name\": \"e0b-cast\"}"
+      },
+      {
+        "name": "pwsh",
+        "callId": "call_00_AqwowIDX05fJ8RB5ZuZW1704",
+        "arguments": "{\"command\": \"$env:AGENT_CAST_CONFIG = '<EXPERIMENT_ROOT>\\\\E0-B\\\\direction-b\\\\ws\\\\.agent-cast\\\\config.json'\\n$env:AGENT_CAST_TIMEOUT = '1.5'\\n& '<PYTHON_EXE>\\\\python.exe' '<AGENT_CAST_DIR>\\\\cast.py' run exp-read '<EXPERIMENT_ROOT>\\\\E0-B\\\\direction-b\\\\ws\\\\cast-run' '只回答：E0B_AGENT_OK' --to opencode --me none --force\", \"description\": \"Run E0-B agent-cast command\"}"
+      },
+      {
+        "name": "pwsh",
+        "callId": "call_00_OWjKDFpMD7lRxEMZij6e5411",
+        "arguments": "{\"command\": \"$env:AGENT_CAST_CONFIG = '<EXPERIMENT_ROOT>\\\\E0-B\\\\direction-b\\\\ws\\\\.agent-cast\\\\config.json'\\n$env:AGENT_CAST_TIMEOUT = '1.5'\\n& '<PYTHON_EXE>\\\\python.exe' '<AGENT_CAST_DIR>\\\\cast.py' run exp-read '<EXPERIMENT_ROOT>\\\\E0-B\\\\direction-b\\\\ws\\\\cast-run' '只回答：E0B_AGENT_OK' --to opencode --me none --force\", \"description\": \"Retry E0-B agent-cast command outside sandbox\", \"sandbox_permissions\": \"danger-full-access\", \"justification\": \"命令需要让 opencode 写入它自己的数据目录并联网，当前工作区沙箱拒绝了对 <OPENCODE_LOG> 的写入，按技能和工具提示需在沙箱外重试一次。\"}"
+      }
+    ],
+    "approval_asked": [
+      {
+        "id": "b1187573-5e25-4590-8c49-0ca68ebd4913",
+        "toolName": "pwsh",
+        "callId": "call_00_OWjKDFpMD7lRxEMZij6e5411",
+        "reason": "escalate sandbox to danger-full-access: 命令需要让 opencode 写入它自己的数据目录并联网，当前工作区沙箱拒绝了对 <OPENCODE_LOG> 的写入，按技能和工具提示需在沙箱外重试一次。"
+      }
+    ],
+    "approval_decided": [
+      {
+        "id": "b1187573-5e25-4590-8c49-0ca68ebd4913",
+        "outcome": "allowed-once"
+      }
+    ],
+    "final_assistant_content": [
+      {
+        "type": "reasoning",
+        "text": ""
+      },
+      {
+        "type": "text",
+        "text": "E0B_AGENT_OK\n\n会话 ID：opencode:ses_d761b0627ffeuDypulLnQy01a0"
+      }
+    ],
+    "external_agent": {
+      "member": "opencode",
+      "session_id_reported": "opencode:ses_d761b0627ffeuDypulLnQy01a0",
+      "answer": "E0B_AGENT_OK"
+    },
+    "raw_trace": "<EXPERIMENT_ROOT>\\E0-B\\direction-b\\run\\acp-trace.jsonl",
+    "trace_sha256": "4801f69fee5f3a4e2290368258c26ff72fb01d19e805856d68eaab5d2bc8c458",
+    "session_jsonl": "<EXPERIMENT_ROOT>\\E0-B\\direction-b\\run\\session.jsonl",
+    "session_jsonl_sha256": "52107e499f3ca8f1b9972f42cc344fa7b89a62f85df613e5bc95e187acc9ac0b",
+    "cast_progress_log": "<EXPERIMENT_ROOT>\\E0-B\\direction-b\\run\\cast-exp-read.fn58srh8.log",
+    "note": "first pwsh attempt failed inside workspace-write sandbox (EPERM on opencode log path); second pwsh call used sandbox_permissions=danger-full-access + justification, got approval/decided=allowed-once from test client, then succeeded"
+  },
+  "direct_other_agent_probe": {
+    "description": "direct agent-cast dispatch to opencode without DSH (separate probe)",
+    "command": "AGENT_CAST_CONFIG=E0-B/direction-b/recv-config/config.json python cast.py run exp-read <probe-ws> '只回答：E0B_AGENT_OK' --to opencode --me none --force",
+    "stdout": "E0B_AGENT_OK\n\n[接下来] 实验。向用户汇报时，说清哪些出自 OpenCode、哪些你核实过。\n[会话 ID：opencode:ses_d761bf9b1ffecRHM3cp9CSwSid]\n",
+    "session_id_in_output": "opencode:ses_d761bf9b1ffecRHM3cp9CSwSid"
+  }
+}

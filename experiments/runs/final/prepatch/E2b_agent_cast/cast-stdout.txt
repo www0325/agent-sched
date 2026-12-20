@@ -1,0 +1,4 @@
+MOCK_FINAL: done
+
+[接下来] 实验。向用户汇报时，说清哪些出自 DeepSeek Harness、哪些你核实过。
+[会话 ID：dsh:20bf6f10-e6a2-4093-add2-6fe4a5ae7197]

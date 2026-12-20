@@ -1,0 +1,273 @@
+{
+  "client": "acp-exp-client",
+  "context_mode": "c1",
+  "decision": "reject-once",
+  "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\ws",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\ws\\marker.txt",
+  "started_at": 1797609883.853166,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.587,
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "sessionId": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+      "toolCall": {
+        "toolCallId": "call_fixed_1"
+      },
+      "toolCallId": "call_fixed_1",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ],
+      "has_meta": false,
+      "meta": null,
+      "context_mode": "c1",
+      "cached_tool_call": {
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      },
+      "c1_tool_name": "course_write_marker",
+      "c1_raw_input": {
+        "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\ws\\marker.txt",
+        "content": "COURSE_MARKER_V1"
+      },
+      "c1_association_ok": true,
+      "request_title": null,
+      "request_tool_mode_meta": null,
+      "raw_request": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "method": "session/request_permission",
+        "params": {
+          "sessionId": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+          "toolCall": {
+            "toolCallId": "call_fixed_1"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ]
+        }
+      },
+      "decision": "reject-once",
+      "responded_at": 1797609886.3381171
+    }
+  ],
+  "updates": [
+    {
+      "sessionId": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_write_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\ws\\marker.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "failed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "Error: the user rejected tool \"course_write_marker\""
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "5f0b5e6b-2581-475d-938a-0bb994404d8e",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "target_exists": false,
+  "target_sha256": null,
+  "session_file_raw": "<EXPERIMENT_ROOT>\\dsh-home\\sessions\\--C-Users-test-.agent-cast-workspaces-<WORKSPACE_ID>-<EXPERIMENT_ROOT>-runs-final-prepatch-E2_reject-ws--\\d89b53ac-1439-4e9c-a595-5cb12cb856ff\\session.v4.jsonl",
+  "session_file_copy": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\session.jsonl",
+  "session_file_sha256": "cd3b2f31c7f469558cb89c268514a33e235b90a5853f81038e9bd3a0f8d55a16",
+  "session_event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609886336,
+      "data": {
+        "id": "8ee0150a-7d76-4579-94d9-7a8561940a11",
+        "toolName": "course_write_marker",
+        "callId": "call_fixed_1",
+        "reason": "course fixture: needs approval to write marker.txt"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609886339,
+      "data": {
+        "id": "8ee0150a-7d76-4579-94d9-7a8561940a11",
+        "outcome": "rejected"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_fixed_1"
+        },
+        "toolCallId": "call_fixed_1",
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: the user rejected tool \"course_write_marker\""
+          }
+        ],
+        "isError": true,
+        "id": "a639a33d-92bd-4401-aace-6a0b9e6ec35a"
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_fixed_1",
+      "name": "course_write_marker",
+      "arguments": "{\"path\":\"<EXPERIMENT_ROOT>\\\\runs\\\\final\\\\prepatch\\\\E2_reject\\\\ws\\\\marker.txt\",\"content\":\"COURSE_MARKER_V1\"}"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ],
+  "session_header": {
+    "type": "session",
+    "version": 4,
+    "id": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+    "createdAt": 1797609885879,
+    "cwd": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_reject\\ws",
+    "isSeeded": false,
+    "delegationDepth": 0
+  }
+}

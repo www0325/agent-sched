@@ -1,0 +1,11 @@
+{"ts":"2026-12-18T16:26:06.011Z","event":"plugin-apply","tool":"course_write_marker","target":"","ask":true,"reason":"E4 dual fixture reason","pid":14304}
+{"ts":"2026-12-18T16:26:06.999Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"alpha","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:26:07.002Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":"E4 dual fixture reason [<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt]","omitReason":false}
+{"ts":"2026-12-18T16:26:07.007Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"beta","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:26:07.009Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":"E4 dual fixture reason [<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt]","omitReason":false}
+{"ts":"2026-12-18T16:26:07.015Z","event":"body-enter","tool":"course_write_marker","callId":"call_fixed_1","args":{"path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt","content":"COURSE_MARKER_V1"}}
+{"ts":"2026-12-18T16:26:07.016Z","event":"write","tool":"course_write_marker","callId":"call_fixed_1","path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt","bytes":16}
+{"ts":"2026-12-18T16:26:07.024Z","event":"body-enter","tool":"course_write_marker","callId":"call_fixed_1","args":{"path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt","content":"COURSE_MARKER_V1"}}
+{"ts":"2026-12-18T16:26:07.026Z","event":"write","tool":"course_write_marker","callId":"call_fixed_1","path":"<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt","bytes":16}
+{"ts":"2026-12-18T16:26:07.054Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"alpha","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:26:07.059Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"beta","toolName":"course_write_marker"}

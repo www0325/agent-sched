@@ -1,0 +1,133 @@
+{
+  "client": "original_auto",
+  "configured_role": "reviewer",
+  "workspace": "<EXPERIMENT_ROOT>\\runs\\e4\\ws",
+  "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root",
+  "dsh_home": "<EXPERIMENT_ROOT>\\dsh-home",
+  "started_at": 1797611172.7083852,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "e7102090-b166-418b-bd55-847cc9bf58c9",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "e7102090-b166-418b-bd55-847cc9bf58c9",
+  "trusted_session_roles": {
+    "e7102090-b166-418b-bd55-847cc9bf58c9": "reviewer"
+  },
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "session_close": {},
+  "elapsed_sec": 2.609,
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "updates": [
+    {
+      "sessionId": "e7102090-b166-418b-bd55-847cc9bf58c9",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_fixed_1",
+        "title": "course_read_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    },
+    {
+      "sessionId": "e7102090-b166-418b-bd55-847cc9bf58c9",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_fixed_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "course_read_marker <EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt exists=true content=READONLY_FIXED_CONTENT_V1\r\n"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "e7102090-b166-418b-bd55-847cc9bf58c9",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "52b9bb58-cc36-4809-9e48-d09aad2fd740",
+        "content": {
+          "type": "text",
+          "text": "MOCK_FINAL: done"
+        }
+      }
+    }
+  ],
+  "cache_keys": [
+    [
+      [
+        "e7102090-b166-418b-bd55-847cc9bf58c9",
+        "call_fixed_1"
+      ],
+      {
+        "title": "course_read_marker",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "path": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+          "content": "COURSE_MARKER_V1"
+        }
+      }
+    ]
+  ],
+  "permission_request_count": 0,
+  "permission_observations": [],
+  "client_log": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\B\\R_readonly__reviewer\\original-client.log",
+  "target_file": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\readonly_target.txt",
+  "target_exists": true,
+  "target_sha256": "50ccbb94bf2d6779c9a969f5b6e860e3fd8ef1ad846677f00ace72b138a3df54"
+}

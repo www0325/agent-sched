@@ -1,0 +1,7 @@
+{"ts":"2026-12-18T16:27:17.332Z","event":"plugin-apply","tool":"course_write_marker","target":"","ask":true,"reason":"E4 dual fixture reason","pid":39248}
+{"ts":"2026-12-18T16:27:18.313Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"alpha","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:27:18.319Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":"E4 dual fixture reason [<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt]","omitReason":false}
+{"ts":"2026-12-18T16:27:18.325Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"beta","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:27:18.327Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":"E4 dual fixture reason [<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt]","omitReason":false}
+{"ts":"2026-12-18T16:27:18.365Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"alpha","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:27:18.372Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"beta","toolName":"course_write_marker"}

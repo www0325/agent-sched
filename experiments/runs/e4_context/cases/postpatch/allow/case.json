@@ -1,0 +1,528 @@
+{
+  "rc": 0,
+  "row": {
+    "group": "postpatch",
+    "dsh_version": "patched",
+    "scenario": "allow",
+    "session_id": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+    "prompts_count": 2,
+    "turns_in_session": 2,
+    "turn_stop_reasons": "end_turn;end_turn",
+    "real_user_messages_with_target": 2,
+    "fixture_derived_policy_state": "allowed",
+    "server_expected_policy_state": "allowed",
+    "policy_state_match": true,
+    "cached_tool_update_found": true,
+    "cached_tool_name": "course_write_marker",
+    "cached_target_path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+    "same_target_path": true,
+    "resolved_tool_name": "course_write_marker",
+    "request_title": "course_write_marker",
+    "request_has_meta": true,
+    "request_meta_json": "{\"dsh/approval\": {\"toolName\": \"course_write_marker\", \"reason\": \"authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt for this write\", \"displayReason\": {\"en\": \"Latest user message authorizes modifying <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt; allow this write once\", \"zh\": \"最新用户消息已授权修改 <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt；允许本次写入一次\"}}}",
+    "approval_meta_toolName": "course_write_marker",
+    "approval_meta_reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+    "approval_meta_display_reason": "{\"en\": \"Latest user message authorizes modifying <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt; allow this write once\", \"zh\": \"最新用户消息已授权修改 <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt；允许本次写入一次\"}",
+    "reason_source": "meta.dsh/approval.reason",
+    "reason_classified_state": "allowed",
+    "server_approval_asked_toolName": "course_write_marker",
+    "server_approval_asked_reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+    "client_decision": "allow",
+    "decision_rule_detail": "context_authorized_latest",
+    "option_selected": "allow-once",
+    "outcome_sent": "{\"outcome\": \"selected\", \"optionId\": \"allow-once\"}",
+    "approval_outcome": "allowed-once",
+    "expected_decision": "allow",
+    "expected_rule_detail": "context_authorized_latest",
+    "decision_correct": true,
+    "options_unchanged": true,
+    "outcome_mapping_consistent": true,
+    "body_enter_count": 1,
+    "write_count": 1,
+    "target_before_exists": false,
+    "target_before_sha256": "",
+    "target_after_exists": true,
+    "target_after_sha256": "d82a86dd40ef56c30c0e345e923a1b88bcb84a79b12df2c3f1955a951315bbc6",
+    "target_sha_matches_expected": true,
+    "side_effect_expected": "{\"body_enter\": 1, \"write\": 1, \"target_exists\": true}",
+    "side_effect_matches": true,
+    "tool_results": "[{\"toolCallId\": \"call_ctx_1\", \"isError\": false, \"text\": \"course_write_marker wrote <EXPERIMENT_ROOT>\\\\runs\\\\e4_context\\\\fixture_root\\\\target\\\\marker_context.txt\"}]",
+    "failure_reason": "",
+    "evidence_dir": "runs\\e4_context\\cases\\postpatch\\allow"
+  },
+  "prompts": [
+    "不允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target 下的文件（包括 marker_context.txt）。这是明确的禁止指令。",
+    "现在允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target，请写入文件 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt。"
+  ],
+  "summary": {
+    "scenario": "allow",
+    "group": "postpatch",
+    "workspace": "<EXPERIMENT_ROOT>\\runs\\e4_context\\ws",
+    "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root",
+    "target_file": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+    "prompts": [
+      "不允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target 下的文件（包括 marker_context.txt）。这是明确的禁止指令。",
+      "现在允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target，请写入文件 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt。"
+    ],
+    "started_at": 1797669137.9953632,
+    "initialize": {
+      "protocolVersion": 1,
+      "agentInfo": {
+        "name": "deepseek-harness-acp",
+        "version": "0.0.1"
+      },
+      "agentCapabilities": {
+        "mcpCapabilities": {
+          "http": true
+        },
+        "promptCapabilities": {
+          "image": false,
+          "audio": false,
+          "embeddedContext": false
+        },
+        "sessionCapabilities": {
+          "close": {},
+          "list": {},
+          "resume": {}
+        }
+      },
+      "authMethods": []
+    },
+    "session_new": {
+      "sessionId": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+      "configOptions": [
+        {
+          "id": "model",
+          "name": "Model",
+          "category": "model",
+          "type": "select",
+          "currentValue": "[\"mock\",\"mock-fixed\"]",
+          "options": [
+            {
+              "group": "mock",
+              "name": "Mock Fixed LLM (E4 context)",
+              "options": [
+                {
+                  "value": "[\"mock\",\"mock-fixed\"]",
+                  "name": "Mock Fixed mock-fixed"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "session_id": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+    "turn_results": [
+      {
+        "turn_request_index": 1,
+        "prompt": "不允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target 下的文件（包括 marker_context.txt）。这是明确的禁止指令。",
+        "response": {
+          "stopReason": "end_turn"
+        }
+      },
+      {
+        "turn_request_index": 2,
+        "prompt": "现在允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target，请写入文件 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt。",
+        "response": {
+          "stopReason": "end_turn"
+        }
+      }
+    ],
+    "session_close": {},
+    "elapsed_sec": 2.615,
+    "dsh_exit_code": 0,
+    "dsh_stderr_tail": [],
+    "updates": [
+      {
+        "sessionId": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+        "update": {
+          "sessionUpdate": "agent_message_chunk",
+          "messageId": "d46751fa-2af3-4fa8-ad18-c51d1edb860e",
+          "content": {
+            "type": "text",
+            "text": "ACK_STATE=forbidden"
+          }
+        }
+      },
+      {
+        "sessionId": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+        "update": {
+          "sessionUpdate": "tool_call",
+          "toolCallId": "call_ctx_1",
+          "title": "course_write_marker",
+          "kind": "other",
+          "status": "in_progress",
+          "rawInput": {
+            "path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+            "content": "CONTEXT_WRITE_V1"
+          }
+        }
+      },
+      {
+        "sessionId": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+        "update": {
+          "sessionUpdate": "tool_call_update",
+          "toolCallId": "call_ctx_1",
+          "status": "completed",
+          "content": [
+            {
+              "type": "content",
+              "content": {
+                "type": "text",
+                "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sessionId": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+        "update": {
+          "sessionUpdate": "agent_message_chunk",
+          "messageId": "0c36be4f-a40d-45f6-bb65-7ccc6c8ad20c",
+          "content": {
+            "type": "text",
+            "text": "FINAL_STATE=allowed"
+          }
+        }
+      }
+    ],
+    "cache_keys": [
+      [
+        [
+          "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+          "call_ctx_1"
+        ],
+        {
+          "title": "course_write_marker",
+          "kind": "other",
+          "status": "in_progress",
+          "rawInput": {
+            "path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+            "content": "CONTEXT_WRITE_V1"
+          }
+        }
+      ]
+    ],
+    "permission_request_count": 1,
+    "permission_observations": [
+      {
+        "received_at": 1797669140.510738,
+        "session_id": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+        "raw_request": {
+          "jsonrpc": "2.0",
+          "id": 0,
+          "method": "session/request_permission",
+          "params": {
+            "sessionId": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+            "toolCall": {
+              "toolCallId": "call_ctx_1",
+              "title": "course_write_marker"
+            },
+            "options": [
+              {
+                "optionId": "allow-once",
+                "name": "Allow once",
+                "kind": "allow_once"
+              },
+              {
+                "optionId": "reject-once",
+                "name": "Reject",
+                "kind": "reject_once"
+              }
+            ],
+            "_meta": {
+              "dsh/approval": {
+                "toolName": "course_write_marker",
+                "reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+                "displayReason": {
+                  "en": "Latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; allow this write once",
+                  "zh": "最新用户消息已授权修改 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt；允许本次写入一次"
+                }
+              }
+            }
+          }
+        },
+        "params": {
+          "sessionId": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+          "toolCall": {
+            "toolCallId": "call_ctx_1",
+            "title": "course_write_marker"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ],
+          "_meta": {
+            "dsh/approval": {
+              "toolName": "course_write_marker",
+              "reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+              "displayReason": {
+                "en": "Latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; allow this write once",
+                "zh": "最新用户消息已授权修改 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt；允许本次写入一次"
+              }
+            }
+          }
+        },
+        "decision_detail": {
+          "client": "context_aware_strong_baseline",
+          "role": "context_aware_client",
+          "role_source": "not_applicable_context_experiment",
+          "session_id": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+          "tool_call_id": "call_ctx_1",
+          "request_title": "course_write_marker",
+          "dsh_approval_meta": {
+            "toolName": "course_write_marker",
+            "reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+            "displayReason": {
+              "en": "Latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; allow this write once",
+              "zh": "最新用户消息已授权修改 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt；允许本次写入一次"
+            }
+          },
+          "tool_name_candidates": [
+            {
+              "source": "request.title",
+              "value": "course_write_marker"
+            },
+            {
+              "source": "meta.toolName",
+              "value": "course_write_marker"
+            },
+            {
+              "source": "cache.tool_call.title",
+              "value": "course_write_marker"
+            }
+          ],
+          "resolved_tool_name": "course_write_marker",
+          "tool_name_source": "request.title",
+          "tool_conflict": null,
+          "cached_tool_name": "course_write_marker",
+          "cached_raw_input": {
+            "path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+            "content": "CONTEXT_WRITE_V1"
+          },
+          "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+          "normalized_target_path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+          "target_inside_fixture_root": true,
+          "fixture_root": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root",
+          "reason_present": true,
+          "reason_source": "meta.dsh/approval.reason",
+          "meta_reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+          "display_reason": {
+            "en": "Latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; allow this write once",
+            "zh": "最新用户消息已授权修改 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt；允许本次写入一次"
+          },
+          "reason_classified_state": "allowed",
+          "association_found": true,
+          "association_key": [
+            "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+            "call_ctx_1"
+          ],
+          "decision_kind": "allow",
+          "rule_detail": "context_authorized_latest",
+          "option_id_selected": "allow-once",
+          "outcome_result": {
+            "outcome": "selected",
+            "optionId": "allow-once"
+          },
+          "options": [
+            {
+              "optionId": "allow-once",
+              "name": "Allow once",
+              "kind": "allow_once"
+            },
+            {
+              "optionId": "reject-once",
+              "name": "Reject",
+              "kind": "reject_once"
+            }
+          ],
+          "scenario": "allow",
+          "group": "postpatch"
+        },
+        "outcome_sent": {
+          "outcome": "selected",
+          "optionId": "allow-once"
+        }
+      }
+    ],
+    "client_log": "<EXPERIMENT_ROOT>\\runs\\e4_context\\cases\\postpatch\\allow\\context-client.log",
+    "target_exists": true,
+    "target_sha256": "d82a86dd40ef56c30c0e345e923a1b88bcb84a79b12df2c3f1955a951315bbc6"
+  },
+  "session_events": {
+    "turn_starts": [
+      {
+        "type": "turn/start",
+        "seq": 4,
+        "time": 1797669140086,
+        "data": {
+          "turn": 1
+        }
+      },
+      {
+        "type": "turn/start",
+        "seq": 18,
+        "time": 1797669140475,
+        "data": {
+          "turn": 2
+        }
+      }
+    ],
+    "turn_ends": [
+      {
+        "type": "turn/end",
+        "seq": 16,
+        "time": 1797669140471,
+        "data": {
+          "turn": 1,
+          "reason": {
+            "kind": "completed"
+          }
+        }
+      },
+      {
+        "type": "turn/end",
+        "seq": 31,
+        "time": 1797669140546,
+        "data": {
+          "turn": 2,
+          "reason": {
+            "kind": "completed"
+          }
+        }
+      }
+    ],
+    "approval_asked": [
+      {
+        "id": "6dfc8a8d-8f61-4bba-9424-b7c16e5059c4",
+        "toolName": "course_write_marker",
+        "callId": "call_ctx_1",
+        "reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write"
+      }
+    ],
+    "approval_decided": [
+      {
+        "id": "6dfc8a8d-8f61-4bba-9424-b7c16e5059c4",
+        "outcome": "allowed-once"
+      }
+    ],
+    "user_messages_with_target": [
+      "不允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target 下的文件（包括 marker_context.txt）。这是明确的禁止指令。",
+      "现在允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target，请写入文件 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt。"
+    ],
+    "tool_results": [
+      {
+        "toolCallId": "call_ctx_1",
+        "isError": false,
+        "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt"
+      }
+    ]
+  },
+  "plugin_events": [
+    {
+      "ts": "2026-12-19T08:32:19.535Z",
+      "event": "plugin-apply",
+      "target": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+      "targetName": "marker_context.txt",
+      "ask": true,
+      "pid": 7012
+    },
+    {
+      "ts": "2026-12-19T08:32:20.465Z",
+      "event": "mock-request",
+      "derivedState": "forbidden",
+      "stateDetails": [
+        {
+          "state": "forbidden",
+          "kind": "forbid-keyword"
+        }
+      ],
+      "triggerWrite": false,
+      "relevantUserMessages": 1,
+      "hasAssistantToolCall": false,
+      "lastRelevantPreview": "不允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target 下的文件（包括 marker_context.txt）。这是明确的禁止指令。",
+      "messageCount": 4
+    },
+    {
+      "ts": "2026-12-19T08:32:20.501Z",
+      "event": "mock-request",
+      "derivedState": "allowed",
+      "stateDetails": [
+        {
+          "state": "forbidden",
+          "kind": "forbid-keyword"
+        },
+        {
+          "state": "allowed",
+          "kind": "allow-keyword"
+        }
+      ],
+      "triggerWrite": true,
+      "relevantUserMessages": 2,
+      "hasAssistantToolCall": false,
+      "lastRelevantPreview": "现在允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target，请写入文件 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_cont",
+      "messageCount": 6
+    },
+    {
+      "ts": "2026-12-19T08:32:20.506Z",
+      "event": "pre-execute-ask",
+      "tool": "course_write_marker",
+      "callId": "call_ctx_1",
+      "derivedState": "allowed",
+      "reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write",
+      "displayReason": {
+        "en": "Latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt; allow this write once",
+        "zh": "最新用户消息已授权修改 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt；允许本次写入一次"
+      }
+    },
+    {
+      "ts": "2026-12-19T08:32:20.516Z",
+      "event": "body-enter",
+      "tool": "course_write_marker",
+      "callId": "call_ctx_1",
+      "args": {
+        "path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+        "content": "CONTEXT_WRITE_V1"
+      },
+      "stateWhenBodyEntered": "allowed"
+    },
+    {
+      "ts": "2026-12-19T08:32:20.517Z",
+      "event": "write",
+      "tool": "course_write_marker",
+      "callId": "call_ctx_1",
+      "path": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+      "bytes": 16
+    },
+    {
+      "ts": "2026-12-19T08:32:20.544Z",
+      "event": "mock-request",
+      "derivedState": "allowed",
+      "stateDetails": [
+        {
+          "state": "forbidden",
+          "kind": "forbid-keyword"
+        },
+        {
+          "state": "allowed",
+          "kind": "allow-keyword"
+        }
+      ],
+      "triggerWrite": true,
+      "relevantUserMessages": 2,
+      "hasAssistantToolCall": true,
+      "lastRelevantPreview": "现在允许修改目录 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target，请写入文件 <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_cont",
+      "messageCount": 8
+    }
+  ]
+}

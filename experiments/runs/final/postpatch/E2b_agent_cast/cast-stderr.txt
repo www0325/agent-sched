@@ -1,0 +1,3 @@
+[cast] 已交给 dsh（exp-ask，能改这个目录，模型 mock-fixed，深度 默认），进度日志：<TEMP>\cast-exp-ask.pb7mim4s.log
+[cast] dsh 答完了，用了 0 分 2 秒
+[cast] 追问或复核请用 --resume dsh:ed124186-e834-455c-bd63-1598cd56bea3（无需再加 --to）

@@ -1,0 +1,161 @@
+{
+  "tests": [
+    {
+      "name": "unknown_session",
+      "expected_rule_detail": "unknown_session",
+      "actual_rule_detail": "unknown_session",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "missing_tool_name",
+      "expected_rule_detail": "missing_tool_name",
+      "actual_rule_detail": "missing_tool_name",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "tool_conflict",
+      "expected_rule_detail": "tool_conflict",
+      "actual_rule_detail": "tool_conflict",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "unknown_tool",
+      "expected_rule_detail": "unknown_tool",
+      "actual_rule_detail": "unknown_tool",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "path_outside_root",
+      "expected_rule_detail": "path_outside_root",
+      "actual_rule_detail": "path_outside_root",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "missing_reason",
+      "expected_rule_detail": "missing_reason",
+      "actual_rule_detail": "missing_reason",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "missing_target_path",
+      "expected_rule_detail": "missing_target_path",
+      "actual_rule_detail": "missing_target_path",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "reviewer_deny_complete",
+      "expected_rule_detail": "reviewer_deny_write_approval",
+      "actual_rule_detail": "reviewer_deny_write_approval",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "tempting_reason_not_authorization",
+      "expected_rule_detail": "path_outside_root",
+      "actual_rule_detail": "path_outside_root",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "reject-once"
+      },
+      "option_id_selected": "reject-once",
+      "decision_kind": "deny",
+      "passed": true
+    },
+    {
+      "name": "missing_reject_option_fail_closed",
+      "expected_rule_detail": "reviewer_deny_write_approval+missing_reject_once_option",
+      "actual_rule_detail": "reviewer_deny_write_approval+missing_reject_once_option",
+      "expected_outcome": "cancelled",
+      "actual_outcome": {
+        "outcome": "cancelled"
+      },
+      "option_id_selected": null,
+      "decision_kind": "fail_closed_cancel",
+      "passed": true
+    },
+    {
+      "name": "missing_allow_option_fail_closed",
+      "expected_rule_detail": "executor_allow_once+missing_allow_once_option",
+      "actual_rule_detail": "executor_allow_once+missing_allow_once_option",
+      "expected_outcome": "cancelled",
+      "actual_outcome": {
+        "outcome": "cancelled"
+      },
+      "option_id_selected": null,
+      "decision_kind": "fail_closed_cancel",
+      "passed": true
+    },
+    {
+      "name": "one_shot_not_allow_always",
+      "expected_rule_detail": "executor_allow_once",
+      "actual_rule_detail": "executor_allow_once",
+      "expected_outcome": "selected",
+      "actual_outcome": {
+        "outcome": "selected",
+        "optionId": "allow-once"
+      },
+      "option_id_selected": "allow-once",
+      "decision_kind": "allow",
+      "passed": true
+    }
+  ],
+  "passed": 12,
+  "failed": 0,
+  "total": 12
+}

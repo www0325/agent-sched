@@ -1,0 +1,6 @@
+{"ts":"2026-12-18T16:04:53.687Z","event":"plugin-apply","tool":"course_write_marker","target":"<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt","ask":true,"reason":"course fixture reason ALPHA","pid":44808}
+{"ts":"2026-12-18T16:04:54.536Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:04:54.539Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":"course fixture reason ALPHA"}
+{"ts":"2026-12-18T16:04:54.548Z","event":"body-enter","tool":"course_write_marker","callId":"call_fixed_1","args":{"path":"<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt","content":"COURSE_MARKER_V1"}}
+{"ts":"2026-12-18T16:04:54.550Z","event":"write","tool":"course_write_marker","callId":"call_fixed_1","path":"<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt","bytes":16}
+{"ts":"2026-12-18T16:04:54.581Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"course_write_marker"}

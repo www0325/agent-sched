@@ -1,0 +1,4 @@
+请完成 E0-B 方向 B 的最小实验：
+1. 先用 skill 工具加载名为 e0b-cast 的技能（name 必须完全一致）。
+2. 严格按该技能正文中的 PowerShell 命令，用 pwsh 工具执行（命令原样执行；如果沙箱拒绝写外部路径，可按工具提示用 sandbox_permissions + justification 重试一次，批准由客户端负责）。
+3. 然后只回答命令输出里的字符串（应包含 E0B_AGENT_OK）和会话 ID，不要调用其他工具。

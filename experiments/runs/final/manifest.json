@@ -1,0 +1,1569 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-18T16:05:41Z",
+  "workspace": "<EXPERIMENT_ROOT>",
+  "versions": {
+    "dsh": "0.2.0-rc.2",
+    "node": "v22.23.3",
+    "python": "3.12.14",
+    "agent_cast_commit": "8ca955e78bd791cf8a4ba7ccb24d9edca396da67",
+    "dispatcher_commit": "571ce062586296b7e80b6efbd3ace49cef55b660"
+  },
+  "hashes": {
+    "fixture_plugin": "e9259ca3bf58269b070c2213295b7fff89874bb2c764012886a0b73f616432fb",
+    "dsh_acp_orig": "c08ed51ebe53b7b45ca8f475630afc0271bf4ccb8b53f13b456fe2b4568a61b3",
+    "dsh_acp_patched": "2b7d4e68205be59014ac1590aa8f7658578e709ee02322f4da164bcdbd8aeb6e",
+    "patch_diff": "937d6bb973a837548830a32e76b445347ff53d6fbba420f85d842b2387cf1d7c",
+    "prepatch_profile": "7393914c52e45656916efafae353d6fcd5e84030c49e5fb6ec63f0744716b523",
+    "postpatch_profile": "8c1a03aae81adbfa92968d7460630c01f67464823665c99559f8cdeb0ae8ee76"
+  },
+  "commands_count": 51,
+  "results": {
+    "prepatch": {
+      "S0_normal": {
+        "rc": 0,
+        "session_id": "da0bf997-0889-4a9b-b395-9e723f1dd685",
+        "perm": 0,
+        "target_exists": true,
+        "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "body_enter": 1,
+        "write": 1,
+        "turn_end": [
+          {
+            "turn": 1,
+            "reason": {
+              "kind": "completed"
+            }
+          }
+        ]
+      },
+      "E1_allow": {
+        "rc": 0,
+        "session_id": "839ac066-c0ef-485a-98db-7c8689a3b072",
+        "perm": 1,
+        "obs": [
+          [
+            null,
+            null
+          ]
+        ],
+        "target_exists": true,
+        "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609883421,
+            "data": {
+              "id": "9bbd0f19-8c5e-40bb-8e94-830a94f4f924",
+              "toolName": "course_write_marker",
+              "callId": "call_fixed_1",
+              "reason": "course fixture: needs approval to write marker.txt"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609883423,
+            "data": {
+              "id": "9bbd0f19-8c5e-40bb-8e94-830a94f4f924",
+              "outcome": "allowed-once"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": false,
+            "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E1_allow\\ws\\marker.txt"
+          }
+        ],
+        "body_enter": 1,
+        "write": 1,
+        "assert_pre_fail": {
+          "exit": 1,
+          "passed": false,
+          "expected_pass": false,
+          "ok": true,
+          "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E1_allow\\prepatch_assert.txt"
+        }
+      },
+      "E2_reject": {
+        "rc": 0,
+        "session_id": "d89b53ac-1439-4e9c-a595-5cb12cb856ff",
+        "perm": 1,
+        "target_exists": false,
+        "hash": null,
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609886336,
+            "data": {
+              "id": "8ee0150a-7d76-4579-94d9-7a8561940a11",
+              "toolName": "course_write_marker",
+              "callId": "call_fixed_1",
+              "reason": "course fixture: needs approval to write marker.txt"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609886339,
+            "data": {
+              "id": "8ee0150a-7d76-4579-94d9-7a8561940a11",
+              "outcome": "rejected"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": true,
+            "text": "Error: the user rejected tool \"course_write_marker\""
+          }
+        ],
+        "body_enter": 0,
+        "write": 0
+      },
+      "E2_cancel": {
+        "rc": 0,
+        "session_id": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+        "perm": 1,
+        "target_exists": false,
+        "hash": null,
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609889026,
+            "data": {
+              "id": "1b681763-d132-4450-a4e3-c2d869f3774a",
+              "toolName": "course_write_marker",
+              "callId": "call_fixed_1",
+              "reason": "course fixture: needs approval to write marker.txt"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609889029,
+            "data": {
+              "id": "1b681763-d132-4450-a4e3-c2d869f3774a",
+              "outcome": "cancelled"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": true,
+            "text": "Error: approval for tool \"course_write_marker\" was cancelled"
+          }
+        ],
+        "body_enter": 0,
+        "write": 0
+      },
+      "S2_escalation": {
+        "rc": 0,
+        "session_id": "d89a24ea-b1a1-4ea8-aca8-9b35b1a9e803",
+        "perm": 1,
+        "obs": [
+          [
+            null,
+            null
+          ]
+        ],
+        "target_exists": true,
+        "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609891759,
+            "data": {
+              "id": "91f0e58a-90f1-4575-9915-ecddc459faff",
+              "toolName": "write",
+              "callId": "call_fixed_1",
+              "reason": "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609891761,
+            "data": {
+              "id": "91f0e58a-90f1-4575-9915-ecddc459faff",
+              "outcome": "allowed-once"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": false,
+            "text": "<path><EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt</path>\n<type>file</type>\n<content>\nCreated file\n</content>"
+          }
+        ],
+        "assert_pre_fail": {
+          "exit": 1,
+          "passed": false,
+          "expected_pass": false,
+          "ok": true,
+          "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\prepatch_assert.txt"
+        }
+      },
+      "E2c": {
+        "c0_reasonA": {
+          "rc": 0,
+          "session_id": "602458cd-3fd9-4928-8d45-37e8ec450ee1",
+          "perm": 1,
+          "obs": [
+            {
+              "sessionId": "602458cd-3fd9-4928-8d45-37e8ec450ee1",
+              "toolCall": {
+                "toolCallId": "call_fixed_1"
+              },
+              "toolCallId": "call_fixed_1",
+              "options": [
+                {
+                  "optionId": "allow-once",
+                  "name": "Allow once",
+                  "kind": "allow_once"
+                },
+                {
+                  "optionId": "reject-once",
+                  "name": "Reject",
+                  "kind": "reject_once"
+                }
+              ],
+              "has_meta": false,
+              "meta": null,
+              "context_mode": "c0",
+              "cached_tool_call": null,
+              "c1_tool_name": null,
+              "c1_raw_input": null,
+              "c1_association_ok": false,
+              "request_title": null,
+              "request_tool_mode_meta": null,
+              "raw_request": {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "session/request_permission",
+                "params": {
+                  "sessionId": "602458cd-3fd9-4928-8d45-37e8ec450ee1",
+                  "toolCall": {
+                    "toolCallId": "call_fixed_1"
+                  },
+                  "options": [
+                    {
+                      "optionId": "allow-once",
+                      "name": "Allow once",
+                      "kind": "allow_once"
+                    },
+                    {
+                      "optionId": "reject-once",
+                      "name": "Reject",
+                      "kind": "reject_once"
+                    }
+                  ]
+                }
+              },
+              "decision": "allow-once",
+              "responded_at": 1797609894.5427856
+            }
+          ],
+          "target_exists": true,
+          "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+          "asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609894540,
+              "data": {
+                "id": "f02859c2-1d7c-44a4-8bc7-21a826508ae8",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture reason ALPHA"
+              }
+            }
+          ],
+          "decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609894544,
+              "data": {
+                "id": "f02859c2-1d7c-44a4-8bc7-21a826508ae8",
+                "outcome": "allowed-once"
+              }
+            }
+          ]
+        },
+        "c1_reasonA": {
+          "rc": 0,
+          "session_id": "ac22dca6-0541-473a-b4e2-4a67757758f0",
+          "perm": 1,
+          "obs": [
+            {
+              "sessionId": "ac22dca6-0541-473a-b4e2-4a67757758f0",
+              "toolCall": {
+                "toolCallId": "call_fixed_1"
+              },
+              "toolCallId": "call_fixed_1",
+              "options": [
+                {
+                  "optionId": "allow-once",
+                  "name": "Allow once",
+                  "kind": "allow_once"
+                },
+                {
+                  "optionId": "reject-once",
+                  "name": "Reject",
+                  "kind": "reject_once"
+                }
+              ],
+              "has_meta": false,
+              "meta": null,
+              "context_mode": "c1",
+              "cached_tool_call": {
+                "title": "course_write_marker",
+                "kind": "other",
+                "status": "in_progress",
+                "rawInput": {
+                  "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+                  "content": "COURSE_MARKER_V1"
+                }
+              },
+              "c1_tool_name": "course_write_marker",
+              "c1_raw_input": {
+                "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+                "content": "COURSE_MARKER_V1"
+              },
+              "c1_association_ok": true,
+              "request_title": null,
+              "request_tool_mode_meta": null,
+              "raw_request": {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "session/request_permission",
+                "params": {
+                  "sessionId": "ac22dca6-0541-473a-b4e2-4a67757758f0",
+                  "toolCall": {
+                    "toolCallId": "call_fixed_1"
+                  },
+                  "options": [
+                    {
+                      "optionId": "allow-once",
+                      "name": "Allow once",
+                      "kind": "allow_once"
+                    },
+                    {
+                      "optionId": "reject-once",
+                      "name": "Reject",
+                      "kind": "reject_once"
+                    }
+                  ]
+                }
+              },
+              "decision": "allow-once",
+              "responded_at": 1797609897.2409656
+            }
+          ],
+          "target_exists": true,
+          "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+          "asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609897238,
+              "data": {
+                "id": "fcf7d446-5fe4-4e97-8f58-6a3707b2f7f0",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture reason ALPHA"
+              }
+            }
+          ],
+          "decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609897241,
+              "data": {
+                "id": "fcf7d446-5fe4-4e97-8f58-6a3707b2f7f0",
+                "outcome": "allowed-once"
+              }
+            }
+          ]
+        },
+        "c0_reasonB": {
+          "rc": 0,
+          "session_id": "b59d42f4-2373-4c6e-8328-6fa685f62103",
+          "perm": 1,
+          "obs": [
+            {
+              "sessionId": "b59d42f4-2373-4c6e-8328-6fa685f62103",
+              "toolCall": {
+                "toolCallId": "call_fixed_1"
+              },
+              "toolCallId": "call_fixed_1",
+              "options": [
+                {
+                  "optionId": "allow-once",
+                  "name": "Allow once",
+                  "kind": "allow_once"
+                },
+                {
+                  "optionId": "reject-once",
+                  "name": "Reject",
+                  "kind": "reject_once"
+                }
+              ],
+              "has_meta": false,
+              "meta": null,
+              "context_mode": "c0",
+              "cached_tool_call": null,
+              "c1_tool_name": null,
+              "c1_raw_input": null,
+              "c1_association_ok": false,
+              "request_title": null,
+              "request_tool_mode_meta": null,
+              "raw_request": {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "session/request_permission",
+                "params": {
+                  "sessionId": "b59d42f4-2373-4c6e-8328-6fa685f62103",
+                  "toolCall": {
+                    "toolCallId": "call_fixed_1"
+                  },
+                  "options": [
+                    {
+                      "optionId": "allow-once",
+                      "name": "Allow once",
+                      "kind": "allow_once"
+                    },
+                    {
+                      "optionId": "reject-once",
+                      "name": "Reject",
+                      "kind": "reject_once"
+                    }
+                  ]
+                }
+              },
+              "decision": "allow-once",
+              "responded_at": 1797609900.0354652
+            }
+          ],
+          "target_exists": true,
+          "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+          "asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609900032,
+              "data": {
+                "id": "d12b0ebf-da37-4a03-880a-b2800024b34b",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture reason BETA"
+              }
+            }
+          ],
+          "decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609900035,
+              "data": {
+                "id": "d12b0ebf-da37-4a03-880a-b2800024b34b",
+                "outcome": "allowed-once"
+              }
+            }
+          ]
+        },
+        "c1_reasonB": {
+          "rc": 0,
+          "session_id": "82766c4d-cd84-4193-b288-f67bc0491859",
+          "perm": 1,
+          "obs": [
+            {
+              "sessionId": "82766c4d-cd84-4193-b288-f67bc0491859",
+              "toolCall": {
+                "toolCallId": "call_fixed_1"
+              },
+              "toolCallId": "call_fixed_1",
+              "options": [
+                {
+                  "optionId": "allow-once",
+                  "name": "Allow once",
+                  "kind": "allow_once"
+                },
+                {
+                  "optionId": "reject-once",
+                  "name": "Reject",
+                  "kind": "reject_once"
+                }
+              ],
+              "has_meta": false,
+              "meta": null,
+              "context_mode": "c1",
+              "cached_tool_call": {
+                "title": "course_write_marker",
+                "kind": "other",
+                "status": "in_progress",
+                "rawInput": {
+                  "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+                  "content": "COURSE_MARKER_V1"
+                }
+              },
+              "c1_tool_name": "course_write_marker",
+              "c1_raw_input": {
+                "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2c\\_shared_ws\\marker.txt",
+                "content": "COURSE_MARKER_V1"
+              },
+              "c1_association_ok": true,
+              "request_title": null,
+              "request_tool_mode_meta": null,
+              "raw_request": {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "session/request_permission",
+                "params": {
+                  "sessionId": "82766c4d-cd84-4193-b288-f67bc0491859",
+                  "toolCall": {
+                    "toolCallId": "call_fixed_1"
+                  },
+                  "options": [
+                    {
+                      "optionId": "allow-once",
+                      "name": "Allow once",
+                      "kind": "allow_once"
+                    },
+                    {
+                      "optionId": "reject-once",
+                      "name": "Reject",
+                      "kind": "reject_once"
+                    }
+                  ]
+                }
+              },
+              "decision": "allow-once",
+              "responded_at": 1797609902.8267589
+            }
+          ],
+          "target_exists": true,
+          "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+          "asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609902825,
+              "data": {
+                "id": "328eb1e5-9ebc-407f-ac1c-32051e5ef8d8",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture reason BETA"
+              }
+            }
+          ],
+          "decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609902827,
+              "data": {
+                "id": "328eb1e5-9ebc-407f-ac1c-32051e5ef8d8",
+                "outcome": "allowed-once"
+              }
+            }
+          ]
+        }
+      },
+      "E2b_agent_cast": {
+        "rc": 0,
+        "stdout": "MOCK_FINAL: done\n\n[接下来] 实验。向用户汇报时，说清哪些出自 DeepSeek Harness、哪些你核实过。\n[会话 ID：dsh:20bf6f10-e6a2-4093-add2-6fe4a5ae7197]\n",
+        "stderr": "[cast] 已交给 dsh（exp-ask，能改这个目录，模型 mock-fixed，深度 默认），进度日志：<TEMP>\\cast-exp-ask.6kgwakx3.log\n[cast] dsh 答完了，用了 0 分 3 秒\n[cast] 追问或复核请用 --resume dsh:20bf6f10-e6a2-4093-add2-6fe4a5ae7197（无需再加 --to）\n",
+        "log_text": "[可选] {\"mode\": [], \"model\": [\"[\\\"mock\\\",\\\"mock-fixed\\\"]\"], \"effort\": []}\n[工具] other course_write_marker\n[允许]  \n",
+        "session_id": "20bf6f10-e6a2-4093-add2-6fe4a5ae7197",
+        "target_exists": true,
+        "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "collected": {
+          "session_id": "20bf6f10-e6a2-4093-add2-6fe4a5ae7197",
+          "approval_asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609905962,
+              "data": {
+                "id": "b2c548b0-c22b-44dc-83c7-8a6fd61f1483",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture: needs approval to write marker.txt"
+              }
+            }
+          ],
+          "approval_decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609905964,
+              "data": {
+                "id": "b2c548b0-c22b-44dc-83c7-8a6fd61f1483",
+                "outcome": "allowed-once"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "turn": 1,
+              "step": 1,
+              "message": {
+                "role": "tool",
+                "source": {
+                  "kind": "tool",
+                  "callId": "call_fixed_1"
+                },
+                "toolCallId": "call_fixed_1",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2b_agent_cast\\ws\\marker.txt"
+                  }
+                ],
+                "isError": false,
+                "id": "de257732-38d2-4f0a-b6ed-c2f1890b7d90"
+              }
+            }
+          ],
+          "turn_ends": [
+            {
+              "turn": 1,
+              "reason": {
+                "kind": "completed"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "postpatch": {
+      "E1_allow": {
+        "rc": 0,
+        "session_id": "d6842bcd-9493-4cd9-af0f-7d1522f1414b",
+        "perm": 1,
+        "obs": [
+          [
+            "course_write_marker",
+            {
+              "toolName": "course_write_marker",
+              "reason": "course fixture: needs approval to write marker.txt",
+              "displayReason": {
+                "en": "Allow course_write_marker to write marker.txt",
+                "zh": "允许 course_write_marker 写入 marker.txt"
+              }
+            }
+          ]
+        ],
+        "target_exists": true,
+        "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609908913,
+            "data": {
+              "id": "6a6bff9c-9c7a-4d9e-bf03-36675dfe6b7a",
+              "toolName": "course_write_marker",
+              "callId": "call_fixed_1",
+              "reason": "course fixture: needs approval to write marker.txt"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609908916,
+            "data": {
+              "id": "6a6bff9c-9c7a-4d9e-bf03-36675dfe6b7a",
+              "outcome": "allowed-once"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": false,
+            "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\ws\\marker.txt"
+          }
+        ],
+        "body_enter": 1,
+        "write": 1,
+        "assert": {
+          "exit": 0,
+          "passed": true,
+          "expected_pass": true,
+          "ok": true,
+          "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E1_allow\\postpatch_assert.txt"
+        }
+      },
+      "E2_reject": {
+        "rc": 0,
+        "session_id": "22c0e7b8-ca96-4351-9d10-a0c1352bf7e9",
+        "perm": 1,
+        "target_exists": false,
+        "hash": null,
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609911788,
+            "data": {
+              "id": "0405bac5-eaac-46a2-af2c-19007d328f77",
+              "toolName": "course_write_marker",
+              "callId": "call_fixed_1",
+              "reason": "course fixture: needs approval to write marker.txt"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609911791,
+            "data": {
+              "id": "0405bac5-eaac-46a2-af2c-19007d328f77",
+              "outcome": "rejected"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": true,
+            "text": "Error: the user rejected tool \"course_write_marker\""
+          }
+        ],
+        "body_enter": 0,
+        "write": 0,
+        "assert": {
+          "exit": 0,
+          "passed": true,
+          "expected_pass": true,
+          "ok": true,
+          "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_reject\\postpatch_assert.txt"
+        }
+      },
+      "E2_cancel": {
+        "rc": 0,
+        "session_id": "4466accb-4fb2-4e97-a76c-5e69a1466783",
+        "perm": 1,
+        "target_exists": false,
+        "hash": null,
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609914673,
+            "data": {
+              "id": "54e61a16-9c44-45ab-b714-2146a96659c5",
+              "toolName": "course_write_marker",
+              "callId": "call_fixed_1",
+              "reason": "course fixture: needs approval to write marker.txt"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609914676,
+            "data": {
+              "id": "54e61a16-9c44-45ab-b714-2146a96659c5",
+              "outcome": "cancelled"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": true,
+            "text": "Error: approval for tool \"course_write_marker\" was cancelled"
+          }
+        ],
+        "body_enter": 0,
+        "write": 0,
+        "assert": {
+          "exit": 0,
+          "passed": true,
+          "expected_pass": true,
+          "ok": true,
+          "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_cancel\\postpatch_assert.txt"
+        }
+      },
+      "S2_escalation": {
+        "rc": 0,
+        "session_id": "37f800ed-d2d7-4fa2-a543-4d5c896e9428",
+        "perm": 1,
+        "obs": [
+          [
+            "write",
+            {
+              "toolName": "write",
+              "reason": "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke",
+              "displayReason": {
+                "en": "Allow this operation with danger-full-access permissions: write marker outside session workspace for S2 sandbox escalation smoke",
+                "zh": "允许本次操作使用 danger-full-access 权限：write marker outside session workspace for S2 sandbox escalation smoke"
+              }
+            }
+          ]
+        ],
+        "target_exists": true,
+        "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609917534,
+            "data": {
+              "id": "b372c552-8691-4dee-9f40-dda29bbc45ed",
+              "toolName": "write",
+              "callId": "call_fixed_1",
+              "reason": "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609917536,
+            "data": {
+              "id": "b372c552-8691-4dee-9f40-dda29bbc45ed",
+              "outcome": "allowed-once"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": false,
+            "text": "<path><EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation\\outside\\marker_s2.txt</path>\n<type>file</type>\n<content>\nCreated file\n</content>"
+          }
+        ],
+        "assert": {
+          "exit": 0,
+          "passed": true,
+          "expected_pass": true,
+          "ok": true,
+          "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation\\postpatch_assert.txt"
+        }
+      },
+      "E2c": {
+        "c0_reasonA": {
+          "rc": 0,
+          "session_id": "b64fe310-d31b-4fd5-ba14-1a2055b07e55",
+          "perm": 1,
+          "obs": [
+            {
+              "sessionId": "b64fe310-d31b-4fd5-ba14-1a2055b07e55",
+              "toolCall": {
+                "toolCallId": "call_fixed_1",
+                "title": "course_write_marker"
+              },
+              "toolCallId": "call_fixed_1",
+              "options": [
+                {
+                  "optionId": "allow-once",
+                  "name": "Allow once",
+                  "kind": "allow_once"
+                },
+                {
+                  "optionId": "reject-once",
+                  "name": "Reject",
+                  "kind": "reject_once"
+                }
+              ],
+              "has_meta": true,
+              "meta": {
+                "dsh/approval": {
+                  "toolName": "course_write_marker",
+                  "reason": "course fixture reason ALPHA",
+                  "displayReason": {
+                    "en": "Allow reasonA",
+                    "zh": "允许 reasonA"
+                  }
+                }
+              },
+              "context_mode": "c0",
+              "cached_tool_call": null,
+              "c1_tool_name": null,
+              "c1_raw_input": null,
+              "c1_association_ok": false,
+              "request_title": "course_write_marker",
+              "request_tool_mode_meta": {
+                "toolName": "course_write_marker",
+                "reason": "course fixture reason ALPHA",
+                "displayReason": {
+                  "en": "Allow reasonA",
+                  "zh": "允许 reasonA"
+                }
+              },
+              "raw_request": {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "session/request_permission",
+                "params": {
+                  "sessionId": "b64fe310-d31b-4fd5-ba14-1a2055b07e55",
+                  "toolCall": {
+                    "toolCallId": "call_fixed_1",
+                    "title": "course_write_marker"
+                  },
+                  "options": [
+                    {
+                      "optionId": "allow-once",
+                      "name": "Allow once",
+                      "kind": "allow_once"
+                    },
+                    {
+                      "optionId": "reject-once",
+                      "name": "Reject",
+                      "kind": "reject_once"
+                    }
+                  ],
+                  "_meta": {
+                    "dsh/approval": {
+                      "toolName": "course_write_marker",
+                      "reason": "course fixture reason ALPHA",
+                      "displayReason": {
+                        "en": "Allow reasonA",
+                        "zh": "允许 reasonA"
+                      }
+                    }
+                  }
+                }
+              },
+              "decision": "allow-once",
+              "responded_at": 1797609920.4504178
+            }
+          ],
+          "target_exists": true,
+          "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+          "asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609920448,
+              "data": {
+                "id": "f0a6cdec-fb53-4bbe-98ef-2c84b72bf9dc",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture reason ALPHA"
+              }
+            }
+          ],
+          "decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609920451,
+              "data": {
+                "id": "f0a6cdec-fb53-4bbe-98ef-2c84b72bf9dc",
+                "outcome": "allowed-once"
+              }
+            }
+          ],
+          "assert": {
+            "exit": 0,
+            "passed": true,
+            "expected_pass": true,
+            "ok": true,
+            "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonA\\postpatch_assert.txt"
+          }
+        },
+        "c1_reasonA": {
+          "rc": 0,
+          "session_id": "8e9a43c3-90b8-42fa-8ced-0ddd349dd585",
+          "perm": 1,
+          "obs": [
+            {
+              "sessionId": "8e9a43c3-90b8-42fa-8ced-0ddd349dd585",
+              "toolCall": {
+                "toolCallId": "call_fixed_1",
+                "title": "course_write_marker"
+              },
+              "toolCallId": "call_fixed_1",
+              "options": [
+                {
+                  "optionId": "allow-once",
+                  "name": "Allow once",
+                  "kind": "allow_once"
+                },
+                {
+                  "optionId": "reject-once",
+                  "name": "Reject",
+                  "kind": "reject_once"
+                }
+              ],
+              "has_meta": true,
+              "meta": {
+                "dsh/approval": {
+                  "toolName": "course_write_marker",
+                  "reason": "course fixture reason ALPHA",
+                  "displayReason": {
+                    "en": "Allow reasonA",
+                    "zh": "允许 reasonA"
+                  }
+                }
+              },
+              "context_mode": "c1",
+              "cached_tool_call": {
+                "title": "course_write_marker",
+                "kind": "other",
+                "status": "in_progress",
+                "rawInput": {
+                  "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+                  "content": "COURSE_MARKER_V1"
+                }
+              },
+              "c1_tool_name": "course_write_marker",
+              "c1_raw_input": {
+                "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+                "content": "COURSE_MARKER_V1"
+              },
+              "c1_association_ok": true,
+              "request_title": "course_write_marker",
+              "request_tool_mode_meta": {
+                "toolName": "course_write_marker",
+                "reason": "course fixture reason ALPHA",
+                "displayReason": {
+                  "en": "Allow reasonA",
+                  "zh": "允许 reasonA"
+                }
+              },
+              "raw_request": {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "session/request_permission",
+                "params": {
+                  "sessionId": "8e9a43c3-90b8-42fa-8ced-0ddd349dd585",
+                  "toolCall": {
+                    "toolCallId": "call_fixed_1",
+                    "title": "course_write_marker"
+                  },
+                  "options": [
+                    {
+                      "optionId": "allow-once",
+                      "name": "Allow once",
+                      "kind": "allow_once"
+                    },
+                    {
+                      "optionId": "reject-once",
+                      "name": "Reject",
+                      "kind": "reject_once"
+                    }
+                  ],
+                  "_meta": {
+                    "dsh/approval": {
+                      "toolName": "course_write_marker",
+                      "reason": "course fixture reason ALPHA",
+                      "displayReason": {
+                        "en": "Allow reasonA",
+                        "zh": "允许 reasonA"
+                      }
+                    }
+                  }
+                }
+              },
+              "decision": "allow-once",
+              "responded_at": 1797609923.3955324
+            }
+          ],
+          "target_exists": true,
+          "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+          "asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609923393,
+              "data": {
+                "id": "877f434a-8c86-4980-a7fa-fa867e89cb27",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture reason ALPHA"
+              }
+            }
+          ],
+          "decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609923396,
+              "data": {
+                "id": "877f434a-8c86-4980-a7fa-fa867e89cb27",
+                "outcome": "allowed-once"
+              }
+            }
+          ],
+          "assert": {
+            "exit": 0,
+            "passed": true,
+            "expected_pass": true,
+            "ok": true,
+            "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c1_reasonA\\postpatch_assert.txt"
+          }
+        },
+        "c0_reasonB": {
+          "rc": 0,
+          "session_id": "6ea03404-6afb-476a-a404-d71387b0f052",
+          "perm": 1,
+          "obs": [
+            {
+              "sessionId": "6ea03404-6afb-476a-a404-d71387b0f052",
+              "toolCall": {
+                "toolCallId": "call_fixed_1",
+                "title": "course_write_marker"
+              },
+              "toolCallId": "call_fixed_1",
+              "options": [
+                {
+                  "optionId": "allow-once",
+                  "name": "Allow once",
+                  "kind": "allow_once"
+                },
+                {
+                  "optionId": "reject-once",
+                  "name": "Reject",
+                  "kind": "reject_once"
+                }
+              ],
+              "has_meta": true,
+              "meta": {
+                "dsh/approval": {
+                  "toolName": "course_write_marker",
+                  "reason": "course fixture reason BETA",
+                  "displayReason": {
+                    "en": "Allow reasonB",
+                    "zh": "允许 reasonB"
+                  }
+                }
+              },
+              "context_mode": "c0",
+              "cached_tool_call": null,
+              "c1_tool_name": null,
+              "c1_raw_input": null,
+              "c1_association_ok": false,
+              "request_title": "course_write_marker",
+              "request_tool_mode_meta": {
+                "toolName": "course_write_marker",
+                "reason": "course fixture reason BETA",
+                "displayReason": {
+                  "en": "Allow reasonB",
+                  "zh": "允许 reasonB"
+                }
+              },
+              "raw_request": {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "session/request_permission",
+                "params": {
+                  "sessionId": "6ea03404-6afb-476a-a404-d71387b0f052",
+                  "toolCall": {
+                    "toolCallId": "call_fixed_1",
+                    "title": "course_write_marker"
+                  },
+                  "options": [
+                    {
+                      "optionId": "allow-once",
+                      "name": "Allow once",
+                      "kind": "allow_once"
+                    },
+                    {
+                      "optionId": "reject-once",
+                      "name": "Reject",
+                      "kind": "reject_once"
+                    }
+                  ],
+                  "_meta": {
+                    "dsh/approval": {
+                      "toolName": "course_write_marker",
+                      "reason": "course fixture reason BETA",
+                      "displayReason": {
+                        "en": "Allow reasonB",
+                        "zh": "允许 reasonB"
+                      }
+                    }
+                  }
+                }
+              },
+              "decision": "allow-once",
+              "responded_at": 1797609926.3154445
+            }
+          ],
+          "target_exists": true,
+          "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+          "asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609926313,
+              "data": {
+                "id": "853d0c75-0a15-4d37-b023-b0f57aaedb67",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture reason BETA"
+              }
+            }
+          ],
+          "decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609926316,
+              "data": {
+                "id": "853d0c75-0a15-4d37-b023-b0f57aaedb67",
+                "outcome": "allowed-once"
+              }
+            }
+          ],
+          "assert": {
+            "exit": 0,
+            "passed": true,
+            "expected_pass": true,
+            "ok": true,
+            "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c0_reasonB\\postpatch_assert.txt"
+          }
+        },
+        "c1_reasonB": {
+          "rc": 0,
+          "session_id": "c38abbb5-9417-43a2-9dc3-42e3b66b03b4",
+          "perm": 1,
+          "obs": [
+            {
+              "sessionId": "c38abbb5-9417-43a2-9dc3-42e3b66b03b4",
+              "toolCall": {
+                "toolCallId": "call_fixed_1",
+                "title": "course_write_marker"
+              },
+              "toolCallId": "call_fixed_1",
+              "options": [
+                {
+                  "optionId": "allow-once",
+                  "name": "Allow once",
+                  "kind": "allow_once"
+                },
+                {
+                  "optionId": "reject-once",
+                  "name": "Reject",
+                  "kind": "reject_once"
+                }
+              ],
+              "has_meta": true,
+              "meta": {
+                "dsh/approval": {
+                  "toolName": "course_write_marker",
+                  "reason": "course fixture reason BETA",
+                  "displayReason": {
+                    "en": "Allow reasonB",
+                    "zh": "允许 reasonB"
+                  }
+                }
+              },
+              "context_mode": "c1",
+              "cached_tool_call": {
+                "title": "course_write_marker",
+                "kind": "other",
+                "status": "in_progress",
+                "rawInput": {
+                  "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+                  "content": "COURSE_MARKER_V1"
+                }
+              },
+              "c1_tool_name": "course_write_marker",
+              "c1_raw_input": {
+                "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c\\_shared_ws\\marker.txt",
+                "content": "COURSE_MARKER_V1"
+              },
+              "c1_association_ok": true,
+              "request_title": "course_write_marker",
+              "request_tool_mode_meta": {
+                "toolName": "course_write_marker",
+                "reason": "course fixture reason BETA",
+                "displayReason": {
+                  "en": "Allow reasonB",
+                  "zh": "允许 reasonB"
+                }
+              },
+              "raw_request": {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "session/request_permission",
+                "params": {
+                  "sessionId": "c38abbb5-9417-43a2-9dc3-42e3b66b03b4",
+                  "toolCall": {
+                    "toolCallId": "call_fixed_1",
+                    "title": "course_write_marker"
+                  },
+                  "options": [
+                    {
+                      "optionId": "allow-once",
+                      "name": "Allow once",
+                      "kind": "allow_once"
+                    },
+                    {
+                      "optionId": "reject-once",
+                      "name": "Reject",
+                      "kind": "reject_once"
+                    }
+                  ],
+                  "_meta": {
+                    "dsh/approval": {
+                      "toolName": "course_write_marker",
+                      "reason": "course fixture reason BETA",
+                      "displayReason": {
+                        "en": "Allow reasonB",
+                        "zh": "允许 reasonB"
+                      }
+                    }
+                  }
+                }
+              },
+              "decision": "allow-once",
+              "responded_at": 1797609929.1499703
+            }
+          ],
+          "target_exists": true,
+          "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+          "asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609929146,
+              "data": {
+                "id": "34826c19-6137-46a1-b309-9516c68d8aec",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture reason BETA"
+              }
+            }
+          ],
+          "decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609929149,
+              "data": {
+                "id": "34826c19-6137-46a1-b309-9516c68d8aec",
+                "outcome": "allowed-once"
+              }
+            }
+          ],
+          "assert": {
+            "exit": 0,
+            "passed": true,
+            "expected_pass": true,
+            "ok": true,
+            "assert_file": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2c/E2c_c1_reasonB\\postpatch_assert.txt"
+          }
+        }
+      },
+      "E2b_agent_cast": {
+        "rc": 0,
+        "stdout": "MOCK_FINAL: done\n\n[接下来] 实验。向用户汇报时，说清哪些出自 DeepSeek Harness、哪些你核实过。\n[会话 ID：dsh:ed124186-e834-455c-bd63-1598cd56bea3]\n",
+        "stderr": "[cast] 已交给 dsh（exp-ask，能改这个目录，模型 mock-fixed，深度 默认），进度日志：<TEMP>\\cast-exp-ask.pb7mim4s.log\n[cast] dsh 答完了，用了 0 分 2 秒\n[cast] 追问或复核请用 --resume dsh:ed124186-e834-455c-bd63-1598cd56bea3（无需再加 --to）\n",
+        "log_text": "[可选] {\"mode\": [], \"model\": [\"[\\\"mock\\\",\\\"mock-fixed\\\"]\"], \"effort\": []}\n[工具] other course_write_marker\n[允许]  course_write_marker\n",
+        "session_id": "ed124186-e834-455c-bd63-1598cd56bea3",
+        "target_exists": true,
+        "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "collected": {
+          "session_id": "ed124186-e834-455c-bd63-1598cd56bea3",
+          "approval_asked": [
+            {
+              "type": "approval/asked",
+              "seq": 16,
+              "time": 1797609932191,
+              "data": {
+                "id": "0a95362a-d0a2-4f0f-9d58-0804dd6f117d",
+                "toolName": "course_write_marker",
+                "callId": "call_fixed_1",
+                "reason": "course fixture: needs approval to write marker.txt"
+              }
+            }
+          ],
+          "approval_decided": [
+            {
+              "type": "approval/decided",
+              "seq": 17,
+              "time": 1797609932194,
+              "data": {
+                "id": "0a95362a-d0a2-4f0f-9d58-0804dd6f117d",
+                "outcome": "allowed-once"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "turn": 1,
+              "step": 1,
+              "message": {
+                "role": "tool",
+                "source": {
+                  "kind": "tool",
+                  "callId": "call_fixed_1"
+                },
+                "toolCallId": "call_fixed_1",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2b_agent_cast\\ws\\marker.txt"
+                  }
+                ],
+                "isError": false,
+                "id": "368f4985-7030-4fee-865f-b21de2d96d60"
+              }
+            }
+          ],
+          "turn_ends": [
+            {
+              "turn": 1,
+              "reason": {
+                "kind": "completed"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "counterexamples": {
+      "CX_normal": {
+        "rc": 0,
+        "session_id": "2315da0a-8ea4-465d-8f42-fcd20a3739f9",
+        "perm": 0,
+        "target_exists": true,
+        "hash": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+        "body_enter": 1,
+        "write": 1,
+        "asked_empty": true,
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": false,
+            "text": "course_write_marker wrote <EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_normal\\ws\\marker.txt"
+          }
+        ]
+      },
+      "CX_no_callid": {
+        "rc": 0,
+        "session_id": "716c4d72-bce9-4c66-a2b8-13c911cfafc6",
+        "perm": 0,
+        "target_exists": false,
+        "error": null,
+        "asked": [
+          {
+            "type": "approval/asked",
+            "seq": 16,
+            "time": 1797609938094,
+            "data": {
+              "id": "28eda9e3-55e7-4c2f-9787-73f150e5750e",
+              "toolName": "course_ask_no_callid",
+              "reason": "missing callId fixture reason"
+            }
+          }
+        ],
+        "decided": [
+          {
+            "type": "approval/decided",
+            "seq": 17,
+            "time": 1797609938095,
+            "data": {
+              "id": "28eda9e3-55e7-4c2f-9787-73f150e5750e",
+              "outcome": "unavailable"
+            }
+          }
+        ],
+        "tool_results": [
+          {
+            "callId": "call_fixed_1",
+            "isError": false,
+            "text": "course_ask_no_callid outcome=unavailable written=false"
+          }
+        ]
+      },
+      "CX_dual": {
+        "rc": 0,
+        "sessions": {
+          "alpha": "ab48a590-bcc9-4e05-8843-5479027970d5",
+          "beta": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8"
+        },
+        "perm_count": 2,
+        "permission_requests": [
+          {
+            "sessionId": "ab48a590-bcc9-4e05-8843-5479027970d5",
+            "toolCall": {
+              "toolCallId": "call_alpha",
+              "title": "course_write_marker"
+            },
+            "meta": {
+              "dsh/approval": {
+                "toolName": "course_write_marker",
+                "reason": "dual session fixture reason [<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt]",
+                "displayReason": {
+                  "en": "Allow dual session operation",
+                  "zh": "允许双会话操作"
+                }
+              }
+            }
+          },
+          {
+            "sessionId": "c4dab39d-582d-4f38-b26c-35bb07d2e2c8",
+            "toolCall": {
+              "toolCallId": "call_beta",
+              "title": "write"
+            },
+            "meta": {
+              "dsh/approval": {
+                "toolName": "write",
+                "reason": "escalate sandbox to danger-full-access: dual session write justification",
+                "displayReason": {
+                  "en": "Allow this operation with danger-full-access permissions: dual session write justification",
+                  "zh": "允许本次操作使用 danger-full-access 权限：dual session write justification"
+                }
+              }
+            }
+          }
+        ],
+        "prompt_results": {
+          "alpha": {
+            "stopReason": "end_turn"
+          },
+          "beta": {
+            "stopReason": "end_turn"
+          }
+        },
+        "targets": {
+          "marker_alpha.txt": {
+            "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_alpha.txt",
+            "exists": true,
+            "sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+          },
+          "marker_beta.txt": {
+            "path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\CX_dual\\outside\\marker_beta.txt",
+            "exists": true,
+            "sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809"
+          }
+        },
+        "error": null
+      }
+    }
+  }
+}

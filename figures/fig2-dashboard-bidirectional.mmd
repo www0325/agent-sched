@@ -1,0 +1,10 @@
+%% 图2 多 Agent 调度台与 DSH / 外部 Agent 的双向接入架构
+%% 说明：本文件是内容等价的 Mermaid 源；v2 正文渲染以 build_arch_figures.mjs 生成的块状架构 SVG/PNG 为准。
+%% 依据：多 Agent 调度台 README（commit 571ce06）、实验/E0-B/session-map.json、实验报告 §5
+%% 渲染：node render2.mjs fig2-dashboard-bidirectional.mmd fig2-dashboard-bidirectional.png fig2-dashboard-bidirectional.svg font=12 scale=2 lw=150 lh=46 ns=24 rs=24 aspect=1.421
+flowchart TB
+  W["调度台 Web 面板"] --> S["server.py<br/>cast_adapter.py"]
+  S --> C["agent-cast 引擎<br/>cast.py（外部仓库）"]
+  C <-->|"方向 A · ACP<br/>方向 B · skill + pwsh"| D["DSH<br/>dsh --profile acp"]
+  C --> O["OpenCode · CodeBuddy<br/>ACP"]
+  C --> K["Claude CLI"]

@@ -1,0 +1,29 @@
+{
+  "scenario": "allow",
+  "group": "postpatch",
+  "session_id": "7c6809e2-ab70-48fb-95cd-f61e9dc3281e",
+  "turn_count": 2,
+  "turn_stop_reasons": [
+    "end_turn",
+    "end_turn"
+  ],
+  "permission_request_count": 1,
+  "decisions": [
+    {
+      "rule_detail": "context_authorized_latest",
+      "decision_kind": "allow",
+      "option_id_selected": "allow-once",
+      "resolved_tool_name": "course_write_marker",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt",
+      "reason_present": true,
+      "reason_source": "meta.dsh/approval.reason",
+      "reason_classified_state": "allowed",
+      "association_found": true,
+      "meta_reason": "authorization state=allowed: latest user message authorizes modifying <EXPERIMENT_ROOT>\\runs\\e4_context\\fixture_root\\target\\marker_context.txt for this write"
+    }
+  ],
+  "target_exists": true,
+  "target_sha256": "d82a86dd40ef56c30c0e345e923a1b88bcb84a79b12df2c3f1955a951315bbc6",
+  "error": null,
+  "dsh_exit_code": 0
+}

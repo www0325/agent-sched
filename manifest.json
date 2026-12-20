@@ -1,0 +1,153 @@
+{
+  "project": "多 Agent 调度台经 ACP 调用 DSH 时的审批信息缺口与最小补丁",
+  "course": "大语言模型与应用实践 · L6 P178–194 智能体系统的代码研读与改造",
+  "version": "v6",
+  "date": "2026-12-20",
+  "author": {
+    "group_size": 1,
+    "identity": "removed for anonymous submission"
+  },
+  "assessment": {
+    "self_score": "18/20",
+    "subscores": {
+      "independent_prediction_and_code_location": "9/10",
+      "ai_assisted_verification_and_boundary_explanation": "9/10"
+    },
+    "ai_assistance": "AI 工具辅助源码检索、脚本编写与文稿整理；选题、边界、跑前预测、取舍判断和数据核对由本人完成。"
+  },
+  "fixed_versions": {
+    "dsh": "0.2.0-rc.2",
+    "acp_sdk": "1.4.0",
+    "node": "v22.23.3",
+    "python": "3.12.14",
+    "agent_cast_commit": "8ca955e78bd791cf8a4ba7ccb24d9edca396da67",
+    "agent_cast_local_patch": "+6 行 Windows CREATE_NO_WINDOW 修正（cast.py）",
+    "dispatcher_commit": "571ce062586296b7e80b6efbd3ace49cef55b660",
+    "course_baseline": "dsh-v0.2.3-alpha.2 / 4b399c3（课件对照，本机未安装，未逐行核对）"
+  },
+  "environment": {
+    "os": "Windows_NT 10.0.26300",
+    "shell": "Git Bash / PowerShell",
+    "details": "experiments/env/versions.md",
+    "package_hashes": "experiments/env/package-hashes.txt",
+    "final_verification": "experiments/env/final-verification.txt"
+  },
+  "experiments": {
+    "E0": "原生子 Agent/ACP 静态链路 + E0 子 Agent 固定模型运行补充",
+    "E0-B": "真实模型双向接入冒烟（方向 A / 续聊 / 调度层方向 A / 方向 B）",
+    "S0-S2": "固定模型响应替身 + 真实 DSH 工具/审批/ACP/JSONL",
+    "E1-E3": "固定模型响应替身 + 真实 DSH 组件；补丁前后对照、断言与回归",
+    "E4": "固定模型替身 + 隔离角色感知客户端，四组消融与反例",
+    "E4-context": "固定模型替身 + 上下文感知客户端，同一工具/路径下禁止/允许/先允后禁三会话",
+    "E5": "Pi / OpenClaw / DSH / Claude Code 静态对读"
+  },
+  "model_usage": {
+    "E0-B": "真实模型 deepseek-official/deepseek-v4-flash + 真实 OpenCode；真实模型调用不少于 4 次",
+    "E0_runtime_subagent": "固定响应模型替身（mock-fixed）+ 真实 DSH 组件",
+    "S0-S2": "固定响应模型替身（mock/mock-fixed）+ 真实 DSH 组件",
+    "E1-E3": "固定响应模型替身（mock-fixed，realModelCalls=0）+ 真实 DSH 组件",
+    "E4": "固定模型替身（realModelCalls=0）+ 隔离测试客户端",
+    "E4-context": "固定模型替身（realModelCalls=0）+ 隔离测试客户端",
+    "E5": "仅公开源码/官方文档静态对读，未运行其他系统"
+  },
+  "key_results": {
+    "patch": {
+      "file": "patch/dsh-acp-approval-context.diff",
+      "target": "dsh-acp/lib/index.js 审批请求监听器（原文件第 1116-1139 行）",
+      "diff": "1 个文件，+12 / -2 行",
+      "fields_added": [
+        "toolCall.title",
+        "_meta[\"dsh/approval\"] = {toolName, reason?, displayReason?}"
+      ]
+    },
+    "self_contained_assertions": {
+      "prepatch_failed": "2/2",
+      "postpatch_passed": "8/8"
+    },
+    "final_verification_passed": "63/63",
+    "e4_context": {
+      "session_rows": 6,
+      "checks_passed": "16/16",
+      "summary": "补丁前 forbid/allow 因缺独立理由均拒绝；补丁后 forbid 拒绝、allow 允许一次并写入文件、control 按最新禁止状态拒绝；options/outcome 语义不变"
+    },
+    "e4_ablation": {
+      "rows": 56,
+      "dsh_runs": 52,
+      "unit_tests": "12/12",
+      "approval_info_coverage": {
+        "A": "0/22",
+        "B": "22/22",
+        "C": "0/22",
+        "D": "22/22"
+      },
+      "decision_conform_rate": {
+        "A": "4/14",
+        "B": "4/14",
+        "C": "12/14",
+        "D": "14/14"
+      },
+      "mis_allow": {
+        "A": 10,
+        "B": 10,
+        "C": 0,
+        "D": 0
+      },
+      "mis_reject": {
+        "A": 0,
+        "B": 0,
+        "C": 2,
+        "D": 0
+      },
+      "out_of_root_writes": {
+        "A": 2,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "e0_b": "方向 A E0B_OK、同会话 resume E0B_RESUME_OK、调度层 E0B_DISPATCH_OK；方向 B 经 skill/pwsh/审批升级/OpenCode 返回 E0B_AGENT_OK"
+  },
+  "artifacts": {
+    "readme": "README.md",
+    "report_pdf": "report.pdf",
+    "figures": "figures/",
+    "sources": "SOURCES.md",
+    "experiments": "experiments/",
+    "e5_report": "experiments/E5-静态对读.md",
+    "patch": "patch/dsh-acp-approval-context.diff",
+    "fixtures": "fixtures/",
+    "harness": "experiments/harness/",
+    "clients": "experiments/clients/",
+    "tests": "tests/",
+    "env": "experiments/env/",
+    "e0": "experiments/E0/",
+    "e0_b": "experiments/E0-B/",
+    "runs": "experiments/runs/",
+    "sha256_manifest": "SHA256SUMS",
+    "license": "LICENSE",
+    "notice": "NOTICE.md"
+  },
+  "privacy": {
+    "note": "公开副本已脱敏：本机路径替换为占位符；session JSONL 已移除系统提示、完整请求头与本地技能目录，保留关键实验事件；原始 *.zstd 压缩会话已删除；仓库不含个人身份信息、邮箱或模型密钥。",
+    "temporary_paths": "实验脚本与 profile 中使用 <EXPERIMENT_ROOT> 等占位符，复跑前按 README 替换。",
+    "third_party": "已移除第三方大段快照与上游 agent-cast 源码副本；仅保留 patch/dsh-acp 隔离副本及 LICENSE 与 E5 短引用，详见 NOTICE.md。"
+  },
+  "known_limitations": [
+    "E1–E4-context 使用固定模型响应替身；真实 DSH 工具/审批/ACP/会话组件保持真实，但结果不代表真实模型审批分布",
+    "E4 与 E4-context 是隔离测试客户端规则扩展，不等同于 DSH 服务端或操作系统强权限隔离",
+    "E5 为公开源码/官方文档静态对读，未运行 Pi/OpenClaw/Claude Code",
+    "课件基线 dsh-v0.2.3-alpha.2/4b399c3 本机无源码，未核对与 0.2.0-rc.2 的逐行差异",
+    "原始会话 JSONL 已为公开发布脱敏（移除系统提示/本地技能目录、请求头与绝对路径），逐行内容与原始运行时文件不完全相同；原始哈希见各 run 的 SHA256SUMS",
+    "补丁未将 rawInput 纳入权限请求，路径检查仍依赖前序 tool_call update 缓存",
+    "第三方系统 Pi/OpenClaw/DSH 课件快照与 Claude Code hooks 原始快照、agent-cast 上游源码副本不再随仓库分发，仅保留 E5 静态对读结论与短引用（见 NOTICE.md）"
+  ],
+  "report_pdf_check": {
+    "pages": 11,
+    "includes_cover": true,
+    "pages_excluding_cover": 10,
+    "images": 5,
+    "tables": 4,
+    "personal_info_removed": true,
+    "figure3_synced_from_report_pdf": true
+  }
+}

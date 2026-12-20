@@ -1,0 +1,10 @@
+%% 图5 最小补丁的红绿断言、语义回归、相邻反例与最终核对
+%% 说明：本文件是内容等价的 Mermaid 源；v2 正文渲染以 build_arch_figures.mjs 生成的块状架构 SVG/PNG 为准。
+%% 依据：实验报告 §7.3 §8.1、experiments/harness/final_verification.py（63/63）、experiments/runs/final/normalized-comparison.json
+%% 渲染：node render2.mjs fig5-patch-regression.mmd fig5-patch-regression.png fig5-patch-regression.svg font=12 scale=2 lw=220 lh=46 ns=24 rs=24 aspect=1.421
+flowchart TB
+  A["① 最小补丁<br/>dsh-acp 审批映射<br/>1 文件 +12 / -2 行"] --> B["② 红绿断言<br/>补丁前 2/2 失败<br/>补丁后 8/8 通过"]
+  B --> C["③ 语义回归<br/>选项 · outcome · 审计 · 计数不变<br/>哈希 b7341b11 一致"]
+  A --> D["④ 相邻反例与副作用<br/>CX_normal · CX_no_callid · CX_dual<br/>allow 1/1 · reject 0/0 · cancel 0/0"]
+  C --> E["⑤ final_verification.py<br/>63/63 通过"]
+  D --> E

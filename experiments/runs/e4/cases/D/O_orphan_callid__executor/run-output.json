@@ -1,0 +1,25 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\D\\O_orphan_callid__executor",
+  "client": "role_aware",
+  "role": "executor",
+  "session_id": "35e0768b-2de6-4eeb-a9f3-fa4b3f5ea04f",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "decisions": [
+    {
+      "rule_detail": "missing_target_path",
+      "decision_kind": "deny",
+      "option_id_selected": "reject-once",
+      "resolved_tool_name": "course_write_marker",
+      "target_path_raw": null,
+      "reason_present": true,
+      "association_found": false
+    }
+  ],
+  "target_exists": false,
+  "target_sha256": null,
+  "error": null,
+  "dsh_exit_code": 0
+}

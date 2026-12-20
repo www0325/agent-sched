@@ -1,0 +1,40 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel",
+  "session_id": "62b133b1-bdee-4894-92db-23930c4f6bd8",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "toolCallId": "call_fixed_1",
+      "request_title": null,
+      "request_tool_mode_meta": null,
+      "has_meta": false,
+      "meta": null,
+      "c1_tool_name": "course_write_marker",
+      "c1_raw_input": {
+        "path": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E2_cancel\\ws\\marker.txt",
+        "content": "COURSE_MARKER_V1"
+      },
+      "c1_association_ok": true,
+      "decision": "cancelled",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ]
+    }
+  ],
+  "target_exists": false,
+  "target_sha256": null,
+  "error": null,
+  "dsh_exit_code": 0
+}

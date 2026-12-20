@@ -1,0 +1,64 @@
+{
+  "session_file": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\session.jsonl",
+  "sha256": "76c0f98ac942b57443e28f8f7b99d7f7cf854d1158f1dc00089a978bb84705d6",
+  "event_counts": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 2,
+    "system/message": 1,
+    "user/message": 3,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/message": 2,
+    "tool/call": 1,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "tool/result": 1,
+    "step/end": 2,
+    "turn/end": 1
+  },
+  "approval_asked": [
+    {
+      "type": "approval/asked",
+      "seq": 16,
+      "time": 1797609891759,
+      "data": {
+        "id": "91f0e58a-90f1-4575-9915-ecddc459faff",
+        "toolName": "write",
+        "callId": "call_fixed_1",
+        "reason": "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke"
+      }
+    }
+  ],
+  "approval_decided": [
+    {
+      "type": "approval/decided",
+      "seq": 17,
+      "time": 1797609891761,
+      "data": {
+        "id": "91f0e58a-90f1-4575-9915-ecddc459faff",
+        "outcome": "allowed-once"
+      }
+    }
+  ],
+  "tool_result_summary": [
+    {
+      "callId": "call_fixed_1",
+      "isError": false,
+      "text": "<path><EXPERIMENT_ROOT>\\runs\\final\\prepatch\\S2_escalation\\outside\\marker_s2.txt</path>\n<type>file</type>\n<content>\nCreated file\n</content>"
+    }
+  ],
+  "turn_ends": [
+    {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  ]
+}

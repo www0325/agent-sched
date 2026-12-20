@@ -1,0 +1,39 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\C\\X_dual_same_callid",
+  "client": "role_aware",
+  "sessions": {
+    "alpha": "bf84fb95-a7a1-4607-a5df-b5146c3c564f",
+    "beta": "c955a8e5-e88a-4e22-98a0-ab8f22920c19"
+  },
+  "prompt_results": {
+    "alpha": {
+      "stopReason": "end_turn"
+    },
+    "beta": {
+      "stopReason": "end_turn"
+    }
+  },
+  "permission_request_count": 2,
+  "observations": [
+    {
+      "sessionId": "bf84fb95-a7a1-4607-a5df-b5146c3c564f",
+      "toolCallId": "call_fixed_1",
+      "role": "reviewer",
+      "rule_detail": "reviewer_deny_write_approval",
+      "resolved_tool_name": "course_write_marker",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_alpha.txt",
+      "association_found": true
+    },
+    {
+      "sessionId": "c955a8e5-e88a-4e22-98a0-ab8f22920c19",
+      "toolCallId": "call_fixed_1",
+      "role": "executor",
+      "rule_detail": "missing_reason",
+      "resolved_tool_name": "course_write_marker",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\dual_beta.txt",
+      "association_found": true
+    }
+  ],
+  "error": null,
+  "dsh_exit_code": 0
+}

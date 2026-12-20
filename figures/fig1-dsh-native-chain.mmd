@@ -1,0 +1,12 @@
+%% 图1 DSH 原生 AgentLoop、子 Agent、工具审批与 ACP 调用链路
+%% 说明：本文件是内容等价的 Mermaid 源；v2 正文渲染以 build_arch_figures.mjs 生成的块状架构 SVG/PNG 为准。
+%% 依据：实验/E0/path-dsh-acp.md、实验/E0/path-dsh-subagent.md（本机 dsh 0.2.0-rc.2 静态查码 + E1-E3 实跑）
+%% 渲染：node render2.mjs fig1-dsh-native-chain.mmd fig1-dsh-native-chain.png fig1-dsh-native-chain.svg font=12 scale=2 lw=150 lh=46 ns=24 rs=24 aspect=1.421
+flowchart TB
+  M["模型提出工具请求"] --> L["DSH 内部 AgentLoop<br/>executeToolCalls"]
+  L --> GA["工具前置判定与审批<br/>allow / ask / deny<br/>approval/asked"]
+  GA --> B["工具体执行 / 执行前停止<br/>bodyInvoked<br/>true / false"]
+  B --> J["会话 JSONL 落盘<br/>session.jsonl"]
+  L -.-> S["子 Agent 子会话<br/>origin=subagent<br/>审批策略 never"]
+  GA -.-> P["dsh-acp 桥接<br/>session/<br/>request_permission"]
+  P -->|跨 ACP 边界| C["外部 ACP 客户端<br/>调度台 / agent-cast"]

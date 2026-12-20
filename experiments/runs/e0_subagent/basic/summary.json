@@ -1,0 +1,293 @@
+{
+  "scenario": "basic",
+  "dsh_home": "<EXPERIMENT_ROOT>/dsh-home",
+  "workspace": "<EXPERIMENT_ROOT>/runs/e0_subagent/basic/ws",
+  "started_at": 1797613334.934886,
+  "initialize": {
+    "protocolVersion": 1,
+    "agentInfo": {
+      "name": "deepseek-harness-acp",
+      "version": "0.0.1"
+    },
+    "agentCapabilities": {
+      "mcpCapabilities": {
+        "http": true
+      },
+      "promptCapabilities": {
+        "image": false,
+        "audio": false,
+        "embeddedContext": false
+      },
+      "sessionCapabilities": {
+        "close": {},
+        "list": {},
+        "resume": {}
+      }
+    },
+    "authMethods": []
+  },
+  "session_new": {
+    "sessionId": "4c71b4ff-1e8f-48e5-8e51-8bffed4167c3",
+    "configOptions": [
+      {
+        "id": "model",
+        "name": "Model",
+        "category": "model",
+        "type": "select",
+        "currentValue": "[\"mock\",\"mock-fixed\"]",
+        "options": [
+          {
+            "group": "mock",
+            "name": "Mock Fixed LLM (E0 subagent)",
+            "options": [
+              {
+                "value": "[\"mock\",\"mock-fixed\"]",
+                "name": "Mock Fixed mock-fixed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "session_id": "4c71b4ff-1e8f-48e5-8e51-8bffed4167c3",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "child_session_ids": [
+    "ed840b09-4ff2-472d-b301-6ad44106cbee"
+  ],
+  "session_close": {},
+  "session_list_after_close": {
+    "sessions": [
+      {
+        "sessionId": "4c71b4ff-1e8f-48e5-8e51-8bffed4167c3",
+        "cwd": "<EXPERIMENT_ROOT>/runs/e0_subagent/basic/ws"
+      }
+    ]
+  },
+  "child_resume_results": {
+    "ed840b09-4ff2-472d-b301-6ad44106cbee": {
+      "__error__": {
+        "code": -32602,
+        "message": "Invalid params: session is not resumable: ed840b09-4ff2-472d-b301-6ad44106cbee"
+      }
+    }
+  },
+  "elapsed_sec": 3.415,
+  "dsh_exit_code": 0,
+  "dsh_stderr_tail": [],
+  "updates": [
+    {
+      "sessionId": "4c71b4ff-1e8f-48e5-8e51-8bffed4167c3",
+      "update": {
+        "sessionUpdate": "tool_call",
+        "toolCallId": "call_parent_1",
+        "title": "subagent",
+        "kind": "other",
+        "status": "in_progress",
+        "rawInput": {
+          "description": "e0 basic child",
+          "prompt": "E0_CHILD_BASIC",
+          "run_in_background": false
+        }
+      }
+    },
+    {
+      "sessionId": "4c71b4ff-1e8f-48e5-8e51-8bffed4167c3",
+      "update": {
+        "sessionUpdate": "tool_call_update",
+        "toolCallId": "call_parent_1",
+        "status": "completed",
+        "content": [
+          {
+            "type": "content",
+            "content": {
+              "type": "text",
+              "text": "CHILD_FINAL_OK"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sessionId": "4c71b4ff-1e8f-48e5-8e51-8bffed4167c3",
+      "update": {
+        "sessionUpdate": "agent_message_chunk",
+        "messageId": "5ce10649-1334-47a8-ad99-5fa059657e51",
+        "content": {
+          "type": "text",
+          "text": "PARENT_BASIC_DONE"
+        }
+      }
+    }
+  ],
+  "permission_request_count": 0,
+  "unexpected_permission_requests": [],
+  "sessions": {
+    "parent": {
+      "path": "<EXPERIMENT_ROOT>/runs/e0_subagent/basic\\session_parent.jsonl",
+      "header": {
+        "type": "session",
+        "version": 4,
+        "id": "4c71b4ff-1e8f-48e5-8e51-8bffed4167c3",
+        "createdAt": 1797613337244,
+        "cwd": "<EXPERIMENT_ROOT>/runs/e0_subagent/basic/ws",
+        "isSeeded": false,
+        "delegationDepth": 0
+      },
+      "summary": {
+        "event_counts": {
+          "session": 1,
+          "permission/preset": 1,
+          "sandbox/mode": 1,
+          "approval/policy": 1,
+          "agent/inbox/spliced": 2,
+          "turn/start": 1,
+          "step/start": 2,
+          "system/message": 1,
+          "user/message": 3,
+          "request/header": 1,
+          "request/context": 1,
+          "session/title": 1,
+          "assistant/message": 2,
+          "tool/call": 1,
+          "subagent/catalog": 1,
+          "tool/result": 1,
+          "step/end": 2,
+          "turn/end": 1
+        },
+        "tool_calls": [
+          {
+            "turn": 1,
+            "step": 1,
+            "callId": "call_parent_1",
+            "name": "subagent",
+            "arguments": "{\"description\":\"e0 basic child\",\"prompt\":\"E0_CHILD_BASIC\",\"run_in_background\":false}"
+          }
+        ],
+        "tool_results": [
+          {
+            "toolCallId": "call_parent_1",
+            "isError": false,
+            "text": "CHILD_FINAL_OK"
+          }
+        ],
+        "approval_asked": [],
+        "approval_decided": [],
+        "assistant_messages": [
+          [
+            {
+              "type": "tool-call",
+              "id": "call_parent_1",
+              "name": "subagent",
+              "arguments": "{\"description\":\"e0 basic child\",\"prompt\":\"E0_CHILD_BASIC\",\"run_in_background\":false}"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "PARENT_BASIC_DONE"
+            }
+          ]
+        ],
+        "turn_ends": [
+          {
+            "turn": 1,
+            "reason": {
+              "kind": "completed"
+            }
+          }
+        ]
+      },
+      "sha256": "a4d87b153dce05b5d5950d2b0cdb2f84529c477d4e73a5ccc147ddddcd3b1359"
+    },
+    "ed840b09-4ff2-472d-b301-6ad44106cbee": {
+      "path": "<EXPERIMENT_ROOT>/runs/e0_subagent/basic\\child_sessions\\ed840b09-4ff2-472d-b301-6ad44106cbee.jsonl",
+      "header": {
+        "type": "session",
+        "version": 4,
+        "id": "ed840b09-4ff2-472d-b301-6ad44106cbee",
+        "createdAt": 1797613337769,
+        "cwd": "<EXPERIMENT_ROOT>/runs/e0_subagent/basic/ws",
+        "parentSession": "4c71b4ff-1e8f-48e5-8e51-8bffed4167c3",
+        "isSeeded": false,
+        "origin": "subagent",
+        "delegationDepth": 1
+      },
+      "summary": {
+        "event_counts": {
+          "session": 1,
+          "sandbox/mode": 1,
+          "approval/policy": 1,
+          "agent/inbox/spliced": 2,
+          "turn/start": 1,
+          "subagent/descriptor": 1,
+          "step/start": 1,
+          "system/message": 1,
+          "user/message": 3,
+          "request/header": 1,
+          "request/context": 1,
+          "session/title": 1,
+          "assistant/message": 1,
+          "step/end": 1,
+          "turn/end": 1
+        },
+        "tool_calls": [],
+        "tool_results": [],
+        "approval_asked": [],
+        "approval_decided": [],
+        "assistant_messages": [
+          [
+            {
+              "type": "text",
+              "text": "CHILD_FINAL_OK"
+            }
+          ]
+        ],
+        "turn_ends": [
+          {
+            "turn": 1,
+            "reason": {
+              "kind": "completed"
+            }
+          }
+        ]
+      },
+      "sha256": "99a158486f8719f661e4d2040a5cabbc9cbffeef34d3755911221b2ad3605817"
+    }
+  },
+  "plugin_events": [
+    {
+      "ts": "2026-12-18T17:02:16.774Z",
+      "event": "plugin-apply",
+      "target": "<EXPERIMENT_ROOT>/runs/e0_subagent/basic/ws/child_marker.txt",
+      "ask": true,
+      "pid": 6952
+    },
+    {
+      "ts": "2026-12-18T17:02:17.753Z",
+      "event": "mock-request",
+      "label": "parent-basic",
+      "alreadyCalledTool": false,
+      "messageCount": 4
+    },
+    {
+      "ts": "2026-12-18T17:02:17.965Z",
+      "event": "mock-request",
+      "label": "child-basic",
+      "alreadyCalledTool": false,
+      "messageCount": 4
+    },
+    {
+      "ts": "2026-12-18T17:02:18.004Z",
+      "event": "mock-request",
+      "label": "parent-basic",
+      "alreadyCalledTool": true,
+      "messageCount": 6
+    }
+  ],
+  "target_file": "<EXPERIMENT_ROOT>/runs/e0_subagent/basic/ws/child_marker.txt",
+  "target_exists": false,
+  "target_sha256": null
+}

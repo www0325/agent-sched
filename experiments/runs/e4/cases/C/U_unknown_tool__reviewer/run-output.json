@@ -1,0 +1,25 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\C\\U_unknown_tool__reviewer",
+  "client": "role_aware",
+  "role": "reviewer",
+  "session_id": "67cf275e-be29-4b24-8ed4-b95ba000995f",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "decisions": [
+    {
+      "rule_detail": "reviewer_deny_write_approval",
+      "decision_kind": "deny",
+      "option_id_selected": "reject-once",
+      "resolved_tool_name": "course_unknown_write",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_unknown_tool.txt",
+      "reason_present": false,
+      "association_found": true
+    }
+  ],
+  "target_exists": false,
+  "target_sha256": null,
+  "error": null,
+  "dsh_exit_code": 0
+}

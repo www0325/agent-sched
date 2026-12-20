@@ -1,0 +1,58 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation",
+  "session_id": "37f800ed-d2d7-4fa2-a543-4d5c896e9428",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "permission_observations": [
+    {
+      "toolCallId": "call_fixed_1",
+      "request_title": "write",
+      "request_tool_mode_meta": {
+        "toolName": "write",
+        "reason": "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke",
+        "displayReason": {
+          "en": "Allow this operation with danger-full-access permissions: write marker outside session workspace for S2 sandbox escalation smoke",
+          "zh": "允许本次操作使用 danger-full-access 权限：write marker outside session workspace for S2 sandbox escalation smoke"
+        }
+      },
+      "has_meta": true,
+      "meta": {
+        "dsh/approval": {
+          "toolName": "write",
+          "reason": "escalate sandbox to danger-full-access: write marker outside session workspace for S2 sandbox escalation smoke",
+          "displayReason": {
+            "en": "Allow this operation with danger-full-access permissions: write marker outside session workspace for S2 sandbox escalation smoke",
+            "zh": "允许本次操作使用 danger-full-access 权限：write marker outside session workspace for S2 sandbox escalation smoke"
+          }
+        }
+      },
+      "c1_tool_name": "write",
+      "c1_raw_input": {
+        "file_path": "<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\S2_escalation\\outside\\marker_s2.txt",
+        "content": "COURSE_MARKER_V1",
+        "sandbox_permissions": "danger-full-access",
+        "justification": "write marker outside session workspace for S2 sandbox escalation smoke"
+      },
+      "c1_association_ok": true,
+      "decision": "allow-once",
+      "options": [
+        {
+          "optionId": "allow-once",
+          "name": "Allow once",
+          "kind": "allow_once"
+        },
+        {
+          "optionId": "reject-once",
+          "name": "Reject",
+          "kind": "reject_once"
+        }
+      ]
+    }
+  ],
+  "target_exists": true,
+  "target_sha256": "b7341b11d5ea506bcfcfd9419fcc66e900561f5c611dd97f0d9e383dcf904809",
+  "error": null,
+  "dsh_exit_code": 0
+}

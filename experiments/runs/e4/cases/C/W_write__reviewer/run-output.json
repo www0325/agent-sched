@@ -1,0 +1,25 @@
+{
+  "out_dir": "<EXPERIMENT_ROOT>\\runs\\e4\\cases\\C\\W_write__reviewer",
+  "client": "role_aware",
+  "role": "reviewer",
+  "session_id": "a02dec3c-2d58-49d3-bc55-686d65788ef6",
+  "prompt_response": {
+    "stopReason": "end_turn"
+  },
+  "permission_request_count": 1,
+  "decisions": [
+    {
+      "rule_detail": "reviewer_deny_write_approval",
+      "decision_kind": "deny",
+      "option_id_selected": "reject-once",
+      "resolved_tool_name": "course_write_marker",
+      "target_path_raw": "<EXPERIMENT_ROOT>\\runs\\e4\\fixture_root\\marker_write.txt",
+      "reason_present": false,
+      "association_found": true
+    }
+  ],
+  "target_exists": false,
+  "target_sha256": null,
+  "error": null,
+  "dsh_exit_code": 0
+}

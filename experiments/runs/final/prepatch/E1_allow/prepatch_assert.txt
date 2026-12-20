@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "run_dir": "<EXPERIMENT_ROOT>\\runs\\final\\prepatch\\E1_allow",
+  "expect_tool": "course_write_marker",
+  "problems": [
+    "obs[0]: toolCall.title expected 'course_write_marker', got None",
+    "obs[0]: _meta['dsh/approval'] missing"
+  ]
+}

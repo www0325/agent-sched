@@ -1,0 +1,4 @@
+{"ts":"2026-12-18T17:02:16.774Z","event":"plugin-apply","target":"<EXPERIMENT_ROOT>/runs/e0_subagent/basic/ws/child_marker.txt","ask":true,"pid":6952}
+{"ts":"2026-12-18T17:02:17.753Z","event":"mock-request","label":"parent-basic","alreadyCalledTool":false,"messageCount":4}
+{"ts":"2026-12-18T17:02:17.965Z","event":"mock-request","label":"child-basic","alreadyCalledTool":false,"messageCount":4}
+{"ts":"2026-12-18T17:02:18.004Z","event":"mock-request","label":"parent-basic","alreadyCalledTool":true,"messageCount":6}

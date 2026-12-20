@@ -1,0 +1,4 @@
+{"ts":"2026-12-18T16:05:13.777Z","event":"plugin-apply","tool":"course_write_marker","target":"<EXPERIMENT_ROOT>\\runs\\final\\postpatch\\E2_cancel\\ws\\marker.txt","ask":true,"reason":"course fixture: needs approval to write marker.txt","pid":35576}
+{"ts":"2026-12-18T16:05:14.667Z","event":"mock-request","turnKind":"first","messageCount":4,"caseId":"","toolName":"course_write_marker"}
+{"ts":"2026-12-18T16:05:14.672Z","event":"pre-execute-ask","tool":"course_write_marker","callId":"call_fixed_1","reason":"course fixture: needs approval to write marker.txt"}
+{"ts":"2026-12-18T16:05:14.703Z","event":"mock-request","turnKind":"after-tool","messageCount":6,"caseId":"","toolName":"course_write_marker"}

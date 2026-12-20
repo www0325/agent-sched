@@ -1,0 +1,15 @@
+- id: acp
+  config:
+    provider: mock
+    model: mock-fixed
+- id: llm-deepseek
+  disabled: true
+- id: llm-deepseek-account
+  disabled: true
+- id: session-persistence-jsonl
+  config:
+    root: !!js dshHomePath('sessions')
+    compression: none
+- insert:
+    - id: exp-fixture-plugin
+      name: 'file:///<EXPERIMENT_ROOT>/harness/e4-context-plugin.mjs'

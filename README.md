@@ -2,8 +2,6 @@
 
 > 来源：本仓库基于 DeepSeek Harness（https://github.com/deepseek-ai/deepseek-harness）的 ACP/审批机制研究，多 Agent 调度参考 agent-cast（https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast）。
 
-《大语言模型与应用实践》L6 P178–194 期末报告与实验证据仓库。
-
 ## 摘要
 
 多 Agent 调度台经 Agent Client Protocol（ACP）调用 DeepSeek Harness（DSH）时，受权限门控的工具调用会触发 session/request_permission。之所以在 DSH 上开发多 Agent 调度台，是因为本机多种 Agent 与 Harness 的调用方式、上下文和会话彼此分散，多角色任务又需要不同模型、不同权限和可共享或独立的上下文；DSH 开源、生态丰富且具备插件装配与 ACP 能力，适合作为统一调度的后端。但接入后发现，原版 dsh-acp 发出的权限请求只包含 toolCall.toolCallId 与 allow-once、reject-once 两个选项，未携带工具名、审批理由和当前授权状态，外部客户端难以据此做出可解释的审批决定。
